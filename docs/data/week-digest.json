@@ -1,50 +1,53 @@
 {
-  "updatedAt": "2026-11-29T03:45:02.944Z",
-  "asOf": "2026-11-27",
+  "updatedAt": "2026-11-30T04:10:44.329Z",
+  "asOf": "2026-11-30",
   "trackedFrom": "2026-08-18",
   "basis": "unique-arrival-key",
-  "comparable": true,
-  "gaps": [],
+  "comparable": false,
+  "gaps": [
+    "2026-11-28",
+    "2026-11-29"
+  ],
   "current": {
-    "from": "2026-11-21",
-    "to": "2026-11-27",
-    "sale": 955,
-    "jeonse": 1718,
-    "wolse": 1898,
-    "cancelArrived": 23,
-    "cancelDated": 16,
-    "direct": 26,
-    "directShare": 2.7,
-    "records": 270,
-    "judged": 783,
+    "from": "2026-11-24",
+    "to": "2026-11-30",
+    "sale": 944,
+    "jeonse": 1762,
+    "wolse": 1954,
+    "cancelArrived": 20,
+    "cancelDated": 11,
+    "direct": 21,
+    "directShare": 2.2,
+    "records": 268,
+    "judged": 781,
     "districts": [
       "11350",
-      "11380",
-      "11500"
+      "11500",
+      "11380"
     ],
     "months": {
       "sale": {
-        "202610": 230,
-        "202611": 725
+        "202610": 210,
+        "202611": 734
       },
       "rent": {
-        "202610": 487,
-        "202611": 3129
+        "202610": 476,
+        "202611": 3240
       }
     }
   },
   "previous": {
-    "from": "2026-11-14",
-    "to": "2026-11-20",
-    "sale": 1015,
-    "jeonse": 1755,
-    "wolse": 1962,
-    "cancelArrived": 20,
-    "cancelDated": 21,
-    "direct": 29,
-    "directShare": 2.9,
-    "records": 307,
-    "judged": 852,
+    "from": "2026-11-17",
+    "to": "2026-11-23",
+    "sale": 1048,
+    "jeonse": 1766,
+    "wolse": 1999,
+    "cancelArrived": 19,
+    "cancelDated": 22,
+    "direct": 28,
+    "directShare": 2.7,
+    "records": 314,
+    "judged": 873,
     "districts": [
       "11350",
       "11500",
@@ -52,12 +55,12 @@
     ],
     "months": {
       "sale": {
-        "202610": 429,
-        "202611": 586
+        "202610": 400,
+        "202611": 648
       },
       "rent": {
-        "202610": 667,
-        "202611": 3050
+        "202610": 629,
+        "202611": 3136
       }
     }
   }
