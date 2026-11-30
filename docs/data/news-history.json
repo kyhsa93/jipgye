@@ -27126,7 +27126,8 @@
         "source": "연합뉴스 경제",
         "category": "stocks",
         "preview": "(서울=연합뉴스) 김유아 기자 = 30일 코스피가 급등세를 보이면서 유가증권시장에 프로그램 매수호가 일시효력정지(매수 사이드카)가 발동됐다.",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "KOSPI surges over 4%... buy-side car activated"
       },
       {
         "title": "전세계약 일찍 끝났다면…\"남은 보증보험료 돌려받으세요\"",
@@ -27135,7 +27136,8 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(서울=연합뉴스) 김지연 기자 = 전세계약 등 보증 대상이 되는 계약이 효력이 상실되면 잔여 보험료를 잊지 않고 찾아가도록 소비자 안내가 강화된...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "If You Finish Your Lease Agreement Early...\"Refund the Remaining Guarantee Insurance Fee"
       },
       {
         "title": "[올댓차이나] 홍콩 증시, 기술주 매수에 사흘째 상승…H주 0.06%↑",
@@ -27144,7 +27146,8 @@
         "source": "뉴시스 경제",
         "category": "stocks",
         "preview": "[서울=뉴시스]이재준 기자 = 홍콩 증시는 30일 주말 미국 반도체 등 기술주가 강세를 보인데 힘입어 저가 매수가 계속 유입하면서 3거래일째 오르고 있다. 항셍지수는 이날 지난 27일 대비 113.25 포인트, 0.…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "[AllChina] Hong Kong Market Rises for Third Consecutive Day on Tech Stock Buying... H Shares Up 0.06%"
       },
       {
         "title": "국고채 금리 대체로 하락…3년물 장중 연 3.680%",
@@ -27153,7 +27156,8 @@
         "source": "연합뉴스 경제",
         "category": "rates",
         "preview": "(서울=연합뉴스) 30일 국고채 금리가 대체로 하락하고 있다.",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Government bond rates fall overall...3-year bond hits 3.680% annually during trading"
       },
       {
         "title": "[게시판] 신한은행, 의료기기 구매 특화 기업대출 상품 출시",
@@ -27162,7 +27166,8 @@
         "source": "연합뉴스 경제",
         "category": "other",
         "preview": "▲ 신한은행은 30일 시중은행 최초로 병·의원을 운영하는 개인사업자의 의료기기 구매 전용 신용대출 상품인 '신한 의료기기 구매자금대출'을 출시했...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "[Board] Shinhan Bank Launches Specialized Corporate Loan Product for Medical Device Purchases"
       },
       {
         "title": "코스피, 증안펀드 기대감에 3%대 강세…3거래일 연속 상승",
@@ -27171,7 +27176,8 @@
         "source": "연합뉴스 경제",
         "category": "rates",
         "preview": "(서울=연합뉴스) 김유아 기자 = 코스피가 30일 증권시장안정펀드(증안펀드) 가동 기대감과 외국인 매수세에 힘입어 오름세를 이어가고 있다.",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "KOSPI rises over 3% on expectations of stimulus fund, third consecutive trading day gain"
       },
       {
         "title": "12월 전국 아파트 2만 3223가구 분양…전년 대비 49% 증가",
@@ -27180,7 +27186,20 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "다음 달 분양시장에서 서울 서초구 ‘디에이치반포124’와 전남광주통합특별시 ‘아이파크무등산스카이포레’ 등 대규모 공급이 진행된다. 30일 직방에 따르면 12월 전국 아파트 분양 예..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-seocho.html",
+            "label": "서초구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "서초구 apartment sale (scaled to 84㎡)",
+            "value": "26억 2,637만원",
+            "valueEn": "₩2,626M",
+            "note": "전 면적 평균 · 11/9~11/30 들어온 신고 89건",
+            "noteEn": "All-size average · 89 filings arrived Nov 9–30"
+          }
+        ],
+        "titleEn": "December nationwide apartment 20,000 3223 units sold...49% increase compared to last year"
       },
       {
         "title": "서울 주택 인허가 44% 늘었지만 준공은 15% 감소",
@@ -27189,7 +27208,20 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "국토부 10월 주택통계 발표올해 서울의 주택 인허가가 지난해 대비 44% 늘었지만, 입주 물량과 직결되는 준공 실적은 15% 감소한 것으로 나타났다. 당분간 서울의 주택 공급 부족..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-sale.html",
+            "label": "서울 전체 아파트 매매 (84㎡ 환산)",
+            "labelEn": "Seoul apartment sale (scaled to 84㎡)",
+            "value": "14억 415만원",
+            "valueEn": "₩1,404M",
+            "note": "전 면적 평균 · 11/30 들어온 신고 181건",
+            "noteEn": "All-size average · 181 filings arrived Nov 30"
+          }
+        ],
+        "titleEn": "Seoul housing permits up 44% but completions down 15%"
       },
       {
         "title": "원주시, 2027∼2031년 사회연대경제 발전계획 수립 추진",
@@ -27198,7 +27230,8 @@
         "source": "연합뉴스 경제",
         "category": "other",
         "preview": "(원주=연합뉴스) 임보연 기자 = 강원 원주시가 사회연대경제조직의 자립과 성장을 지원하고 지역사회 문제 해결을 위한 중장기 발전계획 수립에 나섰...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Wonju City to Promote Development Plan for Social Solidarity Economy for 2027-2031"
       },
       {
         "title": "[올댓차이나] 中 증시, 주말 급등에 반동으로 혼조 개장…창업판 0.59%↓",
@@ -27207,7 +27240,8 @@
         "source": "뉴시스 경제",
         "category": "stocks",
         "preview": "[서울=뉴시스]이재준 기자 = 중국 증시는 30일 주말 대폭 상승한데 대한 반동으로 대기 매물이 출회하면서 혼조세로 개장했다. 상하이 종합지수는 이날 지난 27일 대비 5.95 포인트, 0.16% 반락한 3600.5…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "[AllChina] China's stock market opens mixed after weekend surge; Start-up board down 0.59%"
       },
       {
         "title": "국힘 \"李대통령, 집값 전망에 장밋빛 딴세상…후안무치 궤변\"",
@@ -27216,7 +27250,8 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(서울=연합뉴스) 박수윤 이율립 기자 = 국민의힘은 30일 이재명 대통령이 전날 기자간담회에서 주택시장 동향에 대해 \"핵심 지역이라고 불리는 지...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "KDP: Lee President's rosy housing price outlook is a delusional fantasy; baseless sophistry"
       },
       {
         "title": "DL이앤씨, 광명 하안주공9단지 재건축 수주… 올해 도시정비 4.2조 넘어",
@@ -27225,7 +27260,8 @@
         "source": "조선비즈 부동산",
         "category": "realestate",
         "preview": "DL이앤씨가 경기 광명시 하안주공9단지 재건축사업 시공사로 선정되며 올해 도시정비 누적 수주액을 4조2314억원으로 늘렸다. DL이앤씨는 지난 29일 조합 총회를 거쳐 하안주공9단지 재건축 시공사로 최종 확정됐다고…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "DL E&C wins reconstruction project for Gwangmyeong Haanju Gong9 Complex... urban redevelopment exceeds 4,200,000,000,000 this year"
       },
       {
         "title": "[인사]한국농촌경제연구원",
@@ -27240,7 +27276,8 @@
             "link": "https://www.yna.co.kr/view/AKR20261130074100030",
             "source": "연합뉴스 경제"
           }
-        ]
+        ],
+        "titleEn": "[Appointment] Korea Rural Economic Institute"
       },
       {
         "title": "중견주택업계 12월 9731가구 분양…전월보다 64% 증가",
@@ -27249,7 +27286,8 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스]이연희 기자 = 중견주택업계가 다음 달 전국에서 아파트, 다세대, 연립 등 공동주택 9731가구를 분양한다. 30일 대한주택건설협회(주건협)가 회원사를 대상으로 12월 주택분양계획을 집계한 결과 14개…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Mid-sized housing industry delivers 9,731 units in December, up 64% from previous month"
       },
       {
         "title": "LH, 2030년까지 공공주택 182조원 발주…수도권 50만호 착공",
@@ -27258,7 +27296,8 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스]이종성 기자 = 한국토지주택공사(LH)가 2030년까지 수도권 공공주택 약 50만호 착공을 목표로 총 182조원 규모의 건설공사와 관련 용역을 발주한다. 공공주택 공급을 확대하는 동시에 건설업계에 지속…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "LH to Order 182,000,000,000,000 Won in Public Housing by 2030... Start Construction on 500,000 Units in Seoul Area"
       },
       {
         "title": "“옆집 전세는 10억인데 나는 15억”…올파포 세입자들의 엇갈린 운명, 왜?",
@@ -27267,7 +27306,20 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "입주 2년 둔촌주공 첫 전세 만기 갱신 9.7억 vs 신규 14.9억 격차 집주인 조합원·일반분양 따라 갈려입주 2년 만에 첫 전세 만기를 맞은 서울 강동구 둔촌동 대단지 올림픽파..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-gangdong.html",
+            "label": "강동구 아파트 전세 (84㎡ 환산)",
+            "labelEn": "강동구 apartment jeonse (scaled to 84㎡)",
+            "value": "8억 1,845만원",
+            "valueEn": "₩818M",
+            "note": "전 면적 평균 · 11/9~11/30 들어온 신고 190건",
+            "noteEn": "All-size average · 190 filings arrived Nov 9–30"
+          }
+        ],
+        "titleEn": "Neighbor's deposit is 1,000,000,000 but mine is 1,500,000,000\"... Why the diverging fates of Ollpafo tenants?"
       },
       {
         "title": "DL이앤씨, 9천309억원 규모 광명 하안주공9단지 재건축 수주",
@@ -27276,7 +27328,8 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(서울=연합뉴스) 임기창 기자 = DL이앤씨는 경기 광명시 하안주공9단지 재건축사업 시공사로 최종 선정됐다고 30일 공시했다.",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "DL이앤씨, 9천309억원 규모 광명 하안주공9단지 재건축 수주"
       },
       {
         "title": "외국인 보유 주택 11만 가구… 중국인은 부천·안산, 미국인은 강남·평택",
@@ -27291,7 +27344,20 @@
             "link": "https://www.newsis.com/view/NISX20261130_0003888136",
             "source": "뉴시스 경제"
           }
-        ]
+        ],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-gangnam.html",
+            "label": "강남구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "강남구 apartment sale (scaled to 84㎡)",
+            "value": "28억 7,742만원",
+            "valueEn": "₩2,877M",
+            "note": "전 면적 평균 · 11/9~11/30 들어온 신고 122건",
+            "noteEn": "All-size average · 122 filings arrived Nov 9–30"
+          }
+        ],
+        "titleEn": "Foreigners own 110,000 housing units... Chinese in Bucheon and Ansan, Americans in Gangnam and Pyeongtaek"
       },
       {
         "title": "“관리비 0원? 실제로는 청소비 6만 원”…국토부, 대학가 불법 부동산 광고 227건 적발",
@@ -27300,7 +27366,8 @@
         "source": "조선비즈 부동산",
         "category": "realestate",
         "preview": "온라인에는 ‘관리비 0원’이라고 올려놓고 실제로는 청소비로 매달 6만 원을 요구하거나, 두 달 뒤에나 들어갈 수 있는 방을 ‘즉시입주’로 둔갑시킨 미끼 광고가 무더기로 적발됐다. 전세보증보험 가입이 거절될 수 있는…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Management fee 0 won? Actually cleaning fee 60,000 won\"... Ministry of Land, Transport and Housing detects 227 illegal real estate ads in university areas"
       },
       {
         "title": "산본·분당 9743가구로 재건축…LH 시행 3곳 시공사 찾는다",
@@ -27309,7 +27376,20 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스]이종성 기자 = 한국토지주택공사(LH)가 사업시행자로 참여하는 경기 군포 산본과 성남 분당의 1기 신도시 선도지구 3곳이 모두 시공사 선정 절차에 들어갔다. 세 구역의 재건축 후 계획 가구 수는 총 9…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-guro.html",
+            "label": "구로구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "구로구 apartment sale (scaled to 84㎡)",
+            "value": "9억 5,160만원",
+            "valueEn": "₩952M",
+            "note": "전 면적 평균 · 11/9~11/30 들어온 신고 148건",
+            "noteEn": "All-size average · 148 filings arrived Nov 9–30"
+          }
+        ],
+        "titleEn": "Sambong, Bundang to be redeveloped with 9743 households...LH to select three construction companies for the project"
       },
       {
         "title": "매년 분당신도시 하나씩 짓는다…LH, 5년간 182조 규모 공공주택 발주",
@@ -27318,7 +27398,8 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "한국토지주택공사(LH)가 향후 5년간 수도권에 공공주택 49만 7000호를 착공하고 총 182조 원 규모의 건설공사와 관련 용역을 발주한다고 30일 밝혔다. LH 창립 이래 최대 ..",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Building one new city every year in Bundang...LH to launch public housing projects worth 182,000,000,000,000 won over five years"
       },
       {
         "title": "호반건설, 안산 주공4단지 재건축 따내…올해 정비사업 수주 1.5조 돌파",
@@ -27327,7 +27408,8 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "호반건설이 경기도 안산 주공4단지아파트 재건축정비사업 시공권을 따냈다. 지난 1월 안산 단원구 고잔연립6구역 재건축에 이은 올해 안산 지역 두 번째 수주다. 호반건설은 지난 29일..",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Hoan Construction secures Ansan Jukkong 4-danji redevelopment... this year's revitalization project contracts exceed 1,500,000,000,000 won"
       },
       {
         "title": "220억 아파트 살던 김우리, 종부세 폭탄 맞았나",
@@ -27336,7 +27418,8 @@
         "source": "한국경제 부동산",
         "category": "realestate",
         "preview": null,
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Kim Uri, who lived in a 22,000,000,000 won apartment, hit by property tax bomb?"
       },
       {
         "title": "엔화, 주말 美 증시 강세에 1달러=159엔대 중반 하락 출발",
@@ -27345,7 +27428,8 @@
         "source": "뉴시스 경제",
         "category": "stocks",
         "preview": "[서울=뉴시스]이재준 기자 = 엔화 환율은 30일 주말 뉴욕 증시 강세에 투자 리스크 선호 심리가 회복하면서 엔 매도, 달러 매수로 1달러=159엔대 중반으로 내려 시작했다. 도쿄 외환시장에서 엔화 환율은 이날 오전…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Yen falls to mid-159 yen per dollar as weekend U.S. market rally begins"
       }
     ]
   }
