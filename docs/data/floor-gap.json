@@ -1,207 +1,153 @@
 {
-  "updatedAt": "2026-11-30T04:10:34.974Z",
+  "updatedAt": "2026-12-01T11:45:26.364Z",
   "months": 6,
   "sale": {
     "low": {
-      "cells": 483,
-      "median": -7.1,
-      "cheaperShare": 91.5,
-      "deals": 622
+      "cells": 346,
+      "median": -6.7,
+      "cheaperShare": 91.3,
+      "deals": 441
     },
     "top": {
-      "cells": 1450,
-      "median": 0.5,
-      "cheaperShare": 42.5,
+      "cells": 1070,
+      "median": 0.6,
+      "cheaperShare": 42.1,
       "deals": null
     }
   },
   "jeonse": {
     "low": {
-      "cells": 1002,
+      "cells": 799,
       "median": -5.2,
-      "cheaperShare": 67.6,
-      "deals": 1542
+      "cheaperShare": 65.6,
+      "deals": 1193
     },
     "top": {
-      "cells": 2891,
+      "cells": 2407,
       "median": 0,
-      "cheaperShare": 44,
+      "cheaperShare": 43.3,
       "deals": null
     }
   },
   "districts": [
     {
-      "district": "성북구",
-      "cells": 28,
-      "median": -10.6,
-      "band": {
-        "low": -9,
-        "high": -5.2
-      },
-      "distinct": true,
-      "jeonse": {
-        "cells": 36,
-        "median": -3.2,
-        "band": {
-          "low": -9.1,
-          "high": -1.7
-        }
-      }
-    },
-    {
       "district": "강서구",
-      "cells": 28,
-      "median": -10,
-      "band": {
-        "low": -9,
-        "high": -5.2
-      },
-      "distinct": true,
-      "jeonse": {
-        "cells": 60,
-        "median": -4.8,
-        "band": {
-          "low": -8.4,
-          "high": -2.7
-        }
-      }
-    },
-    {
-      "district": "중랑구",
-      "cells": 22,
-      "median": -8.7,
-      "band": {
-        "low": -9.4,
-        "high": -4.9
-      },
-      "distinct": false,
-      "jeonse": {
-        "cells": 27,
-        "median": -4.2,
-        "band": {
-          "low": -9.7,
-          "high": -1
-        }
-      }
-    },
-    {
-      "district": "서대문구",
       "cells": 21,
-      "median": -7.9,
+      "median": -9.1,
       "band": {
-        "low": -9.5,
+        "low": -9.2,
         "high": -4.9
       },
       "distinct": false,
       "jeonse": {
-        "cells": 28,
-        "median": -7.8,
-        "band": {
-          "low": -9.5,
-          "high": -1.3
-        }
-      }
-    },
-    {
-      "district": "노원구",
-      "cells": 113,
-      "median": -7.4,
-      "band": {
-        "low": -8,
-        "high": -6
-      },
-      "distinct": false,
-      "jeonse": {
-        "cells": 113,
-        "median": -9.6,
+        "cells": 52,
+        "median": -3.8,
         "band": {
           "low": -7.6,
-          "high": -3.5
-        },
-        "distinct": true
+          "high": -2
+        }
       }
     },
     {
       "district": "구로구",
-      "cells": 33,
-      "median": -7,
+      "cells": 22,
+      "median": -7.7,
       "band": {
         "low": -9,
-        "high": -5.2
+        "high": -5
       },
       "distinct": false,
       "jeonse": {
-        "cells": 30,
+        "cells": 23,
         "median": -7.5,
         "band": {
-          "low": -9.4,
-          "high": -1.6
+          "low": -9.1,
+          "high": 0
         }
       }
     },
     {
       "district": "도봉구",
-      "cells": 44,
-      "median": -6.9,
+      "cells": 35,
+      "median": -7.2,
       "band": {
-        "low": -8.7,
-        "high": -5.5
+        "low": -8.4,
+        "high": -5.4
       },
       "distinct": false,
       "jeonse": {
-        "cells": 39,
-        "median": -5.8,
+        "cells": 30,
+        "median": -5.9,
         "band": {
-          "low": -9.1,
-          "high": -1.6
+          "low": -8.5,
+          "high": -0.9
         }
       }
     },
     {
-      "district": "은평구",
-      "cells": 28,
-      "median": -4.7,
+      "district": "노원구",
+      "cells": 81,
+      "median": -6.8,
       "band": {
-        "low": -9,
-        "high": -5.2
+        "low": -7.8,
+        "high": -5.8
+      },
+      "distinct": false,
+      "jeonse": {
+        "cells": 90,
+        "median": -8.7,
+        "band": {
+          "low": -6.8,
+          "high": -2.9
+        },
+        "distinct": true
+      }
+    },
+    {
+      "district": "은평구",
+      "cells": 20,
+      "median": -4.8,
+      "band": {
+        "low": -8.9,
+        "high": -4.9
       },
       "distinct": true,
       "jeonse": {
-        "cells": 45,
-        "median": -4.6,
+        "cells": 36,
+        "median": -3.5,
         "band": {
-          "low": -8.8,
-          "high": -2.2
+          "low": -8.2,
+          "high": -1.1
         }
       }
     },
     {
       "district": "강남구",
-      "cells": 10,
+      "cells": 8,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 82,
-        "median": -4.5,
+        "cells": 67,
+        "median": -5.1,
         "band": {
-          "low": -8.2,
-          "high": -3.2
+          "low": -7.4,
+          "high": -2.4
         }
       }
     },
     {
       "district": "강동구",
-      "cells": 10,
+      "cells": 5,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 49,
-        "median": -7.8,
+        "cells": 39,
+        "median": -4.1,
         "band": {
-          "low": -8.8,
-          "high": -2.4
+          "low": -8.1,
+          "high": -1.5
         }
       }
     },
@@ -212,80 +158,71 @@
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 16,
+        "cells": 11,
         "median": null,
         "band": null
       }
     },
     {
       "district": "관악구",
-      "cells": 16,
+      "cells": 13,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 23,
-        "median": -8.3,
-        "band": {
-          "low": -9.8,
-          "high": -0.7
-        }
+        "cells": 16,
+        "median": null,
+        "band": null
       }
     },
     {
       "district": "광진구",
-      "cells": 4,
+      "cells": 1,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 21,
-        "median": -7.1,
-        "band": {
-          "low": -10,
-          "high": -0.2
-        }
+        "cells": 14,
+        "median": null,
+        "band": null
       }
     },
     {
       "district": "금천구",
-      "cells": 15,
+      "cells": 12,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 8,
+        "cells": 7,
         "median": null,
         "band": null
       }
     },
     {
       "district": "동대문구",
-      "cells": 17,
+      "cells": 8,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 22,
-        "median": -4.8,
-        "band": {
-          "low": -9.6,
-          "high": -0.9
-        }
+        "cells": 18,
+        "median": null,
+        "band": null
       }
     },
     {
       "district": "동작구",
-      "cells": 14,
+      "cells": 10,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 51,
-        "median": -3.9,
+        "cells": 38,
+        "median": -6.4,
         "band": {
-          "low": -8.8,
-          "high": -2.4
+          "low": -8,
+          "high": -1.1
         }
       }
     },
@@ -296,88 +233,118 @@
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 42,
-        "median": -6,
+        "cells": 33,
+        "median": -6.8,
+        "band": {
+          "low": -8.2,
+          "high": -0.7
+        }
+      }
+    },
+    {
+      "district": "서대문구",
+      "cells": 16,
+      "median": null,
+      "band": null,
+      "distinct": false,
+      "jeonse": {
+        "cells": 23,
+        "median": -6.2,
         "band": {
           "low": -9.1,
-          "high": -2.1
+          "high": 0
         }
       }
     },
     {
       "district": "서초구",
-      "cells": 4,
+      "cells": 2,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 43,
-        "median": -0.7,
+        "cells": 37,
+        "median": -1.4,
         "band": {
-          "low": -9.1,
-          "high": -2.2
-        },
-        "distinct": true
+          "low": -8.2,
+          "high": -1.2
+        }
       }
     },
     {
       "district": "성동구",
-      "cells": 10,
+      "cells": 5,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 41,
-        "median": -7,
+        "cells": 30,
+        "median": -5.6,
         "band": {
-          "low": -9.1,
-          "high": -1.9
+          "low": -8.5,
+          "high": -0.9
+        }
+      }
+    },
+    {
+      "district": "성북구",
+      "cells": 19,
+      "median": null,
+      "band": null,
+      "distinct": false,
+      "jeonse": {
+        "cells": 28,
+        "median": -1.7,
+        "band": {
+          "low": -8.5,
+          "high": -0.8
         }
       }
     },
     {
       "district": "송파구",
-      "cells": 18,
+      "cells": 11,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 85,
-        "median": -4.5,
+        "cells": 70,
+        "median": -5.2,
         "band": {
-          "low": -8.1,
-          "high": -3.2
+          "low": -7.3,
+          "high": -2.5
         }
       }
     },
     {
       "district": "양천구",
-      "cells": 13,
+      "cells": 8,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 68,
-        "median": -3.9,
+        "cells": 59,
+        "median": -2.4,
         "band": {
-          "low": -8.4,
-          "high": -2.9
+          "low": -7.7,
+          "high": -2.3
         }
       }
     },
     {
       "district": "영등포구",
-      "cells": 14,
+      "cells": 10,
       "median": null,
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 40,
-        "median": -2.5,
+        "cells": 33,
+        "median": 0,
         "band": {
-          "low": -9,
-          "high": -1.9
-        }
+          "low": -8.2,
+          "high": -0.7
+        },
+        "distinct": true
       }
     },
     {
@@ -387,7 +354,7 @@
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 18,
+        "cells": 14,
         "median": null,
         "band": null
       }
@@ -399,7 +366,7 @@
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 4,
+        "cells": 1,
         "median": null,
         "band": null
       }
@@ -411,9 +378,25 @@
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 11,
+        "cells": 9,
         "median": null,
         "band": null
+      }
+    },
+    {
+      "district": "중랑구",
+      "cells": 18,
+      "median": null,
+      "band": null,
+      "distinct": false,
+      "jeonse": {
+        "cells": 21,
+        "median": -9.5,
+        "band": {
+          "low": -9.1,
+          "high": 0
+        },
+        "distinct": true
       }
     }
   ],
@@ -445,15 +428,15 @@
     "강동구": "gangdong"
   },
   "lead": {
-    "ko": "같은 단지 같은 평형에서 1층은 3층 이상보다 7.1% 싸게 팔립니다. 맞물린 483칸의 중간값이고, 그 가운데 91.5%에서 1층이 더 쌌습니다. 전세는 같은 1층을 5.2%만 깎습니다 — 1층의 불리함은 사는 것보다 되파는 데 더 크게 얹힙니다.",
-    "en": "In the same complex and the same unit type, a first-floor apartment sells for 7.1% less than the third floor and up — the median across 483 matched unit types, and it comes out cheaper in 91.5% of them. Jeonse discounts the same floor by only 5.2% — the disadvantage of a first floor shows up more in reselling than in living there."
+    "ko": "같은 단지 같은 평형에서 1층은 3층 이상보다 6.7% 싸게 팔립니다. 맞물린 346칸의 중간값이고, 그 가운데 91.3%에서 1층이 더 쌌습니다. 전세는 같은 1층을 5.2%만 깎습니다 — 1층의 불리함은 사는 것보다 되파는 데 더 크게 얹힙니다.",
+    "en": "In the same complex and the same unit type, a first-floor apartment sells for 6.7% less than the third floor and up — the median across 346 matched unit types, and it comes out cheaper in 91.3% of them. Jeonse discounts the same floor by only 5.2% — the disadvantage of a first floor shows up more in reselling than in living there."
   },
   "topLead": {
-    "ko": "최상층에는 웃돈이 붙지 않습니다. 같은 평형의 아래층들과 견주면 최상층은 중간값 +0.5% 차이입니다. 맞물린 1,450칸이고, 그 가운데 42.5%는 오히려 더 쌌습니다. 최상층에 값어치가 있든 없든 신고된 가격에는 그것이 더 비싼 값으로 나타나지 않습니다 — 1층은 나타나는데 말입니다.",
-    "en": "The top floor carries no premium. Against the floors below it in the same unit type, the top floor differs by a median +0.5% across 1,450 matched unit types, and 42.5% of them came in cheaper. Whatever a top floor is worth, the filings do not show it as a higher price — unlike the first floor, which they do show."
+    "ko": "최상층에는 웃돈이 붙지 않습니다. 같은 평형의 아래층들과 견주면 최상층은 중간값 +0.6% 차이입니다. 맞물린 1,070칸이고, 그 가운데 42.1%는 오히려 더 쌌습니다. 최상층에 값어치가 있든 없든 신고된 가격에는 그것이 더 비싼 값으로 나타나지 않습니다 — 1층은 나타나는데 말입니다.",
+    "en": "The top floor carries no premium. Against the floors below it in the same unit type, the top floor differs by a median +0.6% across 1,070 matched unit types, and 42.1% of them came in cheaper. Whatever a top floor is worth, the filings do not show it as a higher price — unlike the first floor, which they do show."
   },
   "districtLead": {
-    "ko": "자치구 25곳 가운데 3곳만 서울(7.1%)과 다르다고 말할 수 있습니다 — 성북구 10.6%, 강서구 10.0%는 더 크게 깎이고, 은평구 4.7%는 덜 깎입니다. 나머지는 서울과 갈라 볼 수 없습니다. 이 화면이 스물다섯 줄을 순위로 적지 않는 것은 그래서입니다. 전세는 값을 낸 20곳 가운데 2곳만 서울(5.2%)과 다릅니다 — 노원구 9.6%는 더 크게 깎이고, 서초구 0.7%는 덜 깎입니다.",
-    "en": "Of 25 districts, 3 sit outside the range a district identical to Seoul could produce at their sample size — 성북구 10.6%, 강서구 10.0% discount it more, while 은평구 4.7% discount it less. The rest cannot be told apart from Seoul, and this page says so instead of ranking them. For jeonse, 2 of the 20 districts with a figure differ from Seoul (5.2%) — 노원구 9.6% discounts it more, while 서초구 0.7% discounts it less."
+    "ko": "자치구 25곳 가운데 1곳만 서울(6.7%)과 다르다고 말할 수 있습니다 — 은평구 4.8%는 덜 깎입니다. 나머지는 서울과 갈라 볼 수 없습니다. 이 화면이 스물다섯 줄을 순위로 적지 않는 것은 그래서입니다. 전세는 값을 낸 17곳 가운데 3곳만 서울(5.2%)과 다릅니다 — 노원구 8.7%, 중랑구 9.5%는 더 크게 깎이고, 영등포구 0.0%는 덜 깎입니다.",
+    "en": "Of 25 districts, 1 sit outside the range a district identical to Seoul could produce at their sample size — 은평구 4.8% discount it less. The rest cannot be told apart from Seoul, and this page says so instead of ranking them. For jeonse, 3 of the 17 districts with a figure differ from Seoul (5.2%) — 노원구 8.7%, 중랑구 9.5% discount it more, while 영등포구 0.0% discounts it less."
   }
 }
