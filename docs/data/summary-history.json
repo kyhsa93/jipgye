@@ -10957,5 +10957,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 금리·예금·투자상품: 국채금리가 리스크로 인해 재차 상승하며 AI주에 영향을 미치고 있다. 5대 은행의 예대금리차는 4년 만에 최소 수준으로 축소됐다. 금감원은 PRS의 위험과 보상이 양도자에게 남을 경우 대출채권 인식을 요구했다. 미국 국채와 유가 상승으로 인해 국고채 금리가 일제히 오르며 3년물은 연 3.739%를 기록했다. 젠슨 황의 발언이 AI주에 대한 투자 심리에 영향을 주고 있다는 분석이 나왔다.\n- 증시·환율: 뉴욕증시는 혼조 출발했고, 홍콩 증시는 중국 경기선행 불안으로 인해 하락 마감했으며, 중국 증시는 반도체주 강세로 반등 마감했고, 경제계와 재외공관장은 수출 1조달러시대 새 시장 모색을 위해 한자리에 모였다.\n- 부동산: 부동산: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5\n- 기타 경제 소식: 이형일은 잠재성장률 3% 실천방안을 내년 경제정책방향에 담겠다고 밝혔고, 농협중앙회와 농협경제지주에 인사가 있었으며, 청년 취업 문제로 인해 정년 65세 못 박자 경제계가 반발하고 있으며, PRS가 대출로 간주되면서 25조 자금조달 시장이 막히는 문제가 발생하고 있으며, 한국과 대만의 경제계는 반도체와 AI 협력 강화를 제안했다.",
+      "en": "- Rates, Deposits & Investment Products: Rising bond yields due to risks are affecting AI stocks again. The interest rate spread between deposits and loans at the five major banks has narrowed to its lowest level in four years. The Financial Supervisory Service requires the recognition of loan receivables when the risks and rewards of PRS remain with the transferor. Due to rising U.S. Treasury bonds and oil prices, government bond yields have risen uniformly, with the three-year bond reaching 3.739% annually. Analysis suggests that Jensen Huang's statements are influencing investment sentiment toward AI stocks.\n- Stocks & FX: The New York stock market opened mixed, the Hong Kong stock market closed lower due to concerns over China's leading economic indicators, the Chinese stock market closed higher due to a strong performance in semiconductor stocks, and officials from the economic community and overseas embassies gathered together to explore a new market for the era of 1,000,000,000,000 dollars in exports.\n- Real Estate: Real Estate: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5\n- Other Economic News: Lee Hyung-il announced that he will include practical measures to achieve a potential growth rate of 3% in next year's economic policy direction, there were personnel changes at the National Agricultural Cooperative Federation and the Agricultural Cooperative Economic Holding Company, the economic community is opposing the proposal to set the retirement age at 65 due to youth employment issues, and a problem has arisen where the 25,000,000,000,000 funding market is being blocked because PRS is considered a loan, and the economic communities of South Korea and Taiwan proposed strengthening cooperation in semiconductors and AI."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "국채금리가 리스크로 인해 재차 상승하며 AI주에 영향을 미치고 있다. 5대 은행의 예대금리차는 4년 만에 최소 수준으로 축소됐다. 금감원은 PRS의 위험과 보상이 양도자에게 남을 경우 대출채권 인식을 요구했다. 미국 국채와 유가 상승으로 인해 국고채 금리가 일제히 오르며 3년물은 연 3.739%를 기록했다. 젠슨 황의 발언이 AI주에 대한 투자 심리에 영향을 주고 있다는 분석이 나왔다.",
+        "lineEn": "Rising bond yields due to risks are affecting AI stocks again. The interest rate spread between deposits and loans at the five major banks has narrowed to its lowest level in four years. The Financial Supervisory Service requires the recognition of loan receivables when the risks and rewards of PRS remain with the transferor. Due to rising U.S. Treasury bonds and oil prices, government bond yields have risen uniformly, with the three-year bond reaching 3.739% annually. Analysis suggests that Jensen Huang's statements are influencing investment sentiment toward AI stocks.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
+            "link": "https://www.hankyung.com/article/202612025894i",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "예금 경쟁에…5대 은행 예대금리차 4년來 최소",
+            "link": "https://www.hankyung.com/article/2026120254141",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "금감원 \"PRS 위험·보상 양도자에 남으면 대출채권 인식\"",
+            "link": "https://www.yna.co.kr/view/AKR20261202162900002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "美국채·유가 상승에 국고채 금리 일제히↑…3년물 연 3.739%(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261202156651008",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "뉴욕증시는 혼조 출발했고, 홍콩 증시는 중국 경기선행 불안으로 인해 하락 마감했으며, 중국 증시는 반도체주 강세로 반등 마감했고, 경제계와 재외공관장은 수출 1조달러시대 새 시장 모색을 위해 한자리에 모였다.",
+        "lineEn": "The New York stock market opened mixed, the Hong Kong stock market closed lower due to concerns over China's leading economic indicators, the Chinese stock market closed higher due to a strong performance in semiconductor stocks, and officials from the economic community and overseas embassies gathered together to explore a new market for the era of 1,000,000,000,000 dollars in exports.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "[속보]뉴욕증시 혼조 출발…젠슨 황 의회 증언 여파에 AI주 약세",
+            "link": "https://www.newsis.com/view/NISX20261202_0003893347",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[올댓차이나] 홍콩 증시, 中 경기선행 불안에 속락 마감…H주 0.92%↓",
+            "link": "https://www.newsis.com/view/NISX20261202_0003893258",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[올댓차이나] 中 증시, 반도체주 강세에 반등 마감…창업판 0.62%↑",
+            "link": "https://www.newsis.com/view/NISX20261202_0003893207",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "경제계·재외공관장 한자리에…수출 1조달러시대 새 시장 모색(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261202116151003",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "부동산: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5",
+        "lineEn": "Real Estate: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5",
+        "isFallback": true,
+        "fallbackReason": "unverified-number",
+        "degraded": false,
+        "items": [
+          {
+            "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261202184651001",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "[올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓",
+            "link": "https://www.newsis.com/view/NISX20261202_0003893281",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년",
+            "link": "https://www.mk.co.kr/news/realestate/12224324",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "등록임대주택, LH에 팔면 양도세 2억 감면",
+            "link": "https://www.hankyung.com/article/2026120254411",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "노원구 첫 모아주택 조합 … 상계동에 아파트 347가구",
+            "link": "https://www.mk.co.kr/news/realestate/12224238",
+            "source": "매일경제 부동산"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "이형일은 잠재성장률 3% 실천방안을 내년 경제정책방향에 담겠다고 밝혔고, 농협중앙회와 농협경제지주에 인사가 있었으며, 청년 취업 문제로 인해 정년 65세 못 박자 경제계가 반발하고 있으며, PRS가 대출로 간주되면서 25조 자금조달 시장이 막히는 문제가 발생하고 있으며, 한국과 대만의 경제계는 반도체와 AI 협력 강화를 제안했다.",
+        "lineEn": "Lee Hyung-il announced that he will include practical measures to achieve a potential growth rate of 3% in next year's economic policy direction, there were personnel changes at the National Agricultural Cooperative Federation and the Agricultural Cooperative Economic Holding Company, the economic community is opposing the proposal to set the retirement age at 65 due to youth employment issues, and a problem has arisen where the 25,000,000,000,000 funding market is being blocked because PRS is considered a loan, and the economic communities of South Korea and Taiwan proposed strengthening cooperation in semiconductors and AI.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "이형일 \"잠재성장률 3% 실천방안 내년 경제정책방향에 담겠다\"",
+            "link": "https://www.hankyung.com/article/2026120257297",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "[인사] 농협중앙회·농협경제지주",
+            "link": "https://www.yna.co.kr/view/AKR20261202185900030",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "\"청년들 취업 어쩌려고…\" 정년 65세 못 박자 경제계 '발끈'",
+            "link": "https://www.hankyung.com/article/202612024720g",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "\"PRS는 대출\"…25조 자금조달 시장 막히나",
+            "link": "https://www.hankyung.com/article/2026120254121",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "韓·대만 경제계 \"반도체·AI 협력 강화\"",
+            "link": "https://www.hankyung.com/article/2026120253831",
+            "source": "한국경제 경제"
+          }
+        ]
+      }
+    ]
   }
 ]

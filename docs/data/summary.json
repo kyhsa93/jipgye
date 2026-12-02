@@ -1,46 +1,73 @@
 {
-  "updatedAt": "2026-12-01T11:48:34.765Z",
+  "updatedAt": "2026-12-02T18:23:09.942Z",
   "model": "qwen3:14b",
   "summary": {
-    "ko": "- 증시·환율: 대만 증시는 미국 반도체주 강세에 힘입어 나흘째 상승 마감하며 1.02% 올랐다. 홍콩 증시는 기술주 차익매물로 인해 나흘 만에 하락 마감하며 H주가 0.42% 내렸다. 위안화 환율은 1달러=6.6474위안으로 1개월 만에 최고치를 기록했다. 코스피에 악재가 될 수 있는 '젠슨 황 다시 물러날 것'이라는 전망이 나왔다. 중국 증시는 상하이지수가 0.58% 하락하며 하락 마감했다.\n- 부동산: 서울 한남더힐 아파트가 27억 원으로 상승한 반면, 원베일리 아파트는 18억 원으로 하락했다. 분당 지역에서는 집값이 25억 원을 넘어서며 일부 지역에서는 주민들이 집값 상승에 눈물로 반응하고 있다. 매주 발표되는 집값 통계에 대해 시세 왜곡 우려와 전 국민의 시장 정보 알권리 요구가 동시에 제기되고 있다. 일산 정비구역에서는 재건축이 전혀 진행되지 않아 양극화 현상이 심화되고 있다. 내년 부동산 개발시장은 먹구름이 감돌고 있으며 수요자 규제 완화가 시급하다는 분석이 나왔다.\n- 기타 경제 소식: 중국 경제 회복이 세계 물가 상승으로 이어질 수 있다는 경고가 나왔다. 오늘 경제 관련 뉴스는 중국 경제 상황에 초점을 맞추고 있다. BIS는 중국 경제가 살아나면 글로벌 물가에 영향을 줄 수 있다고 분석했다. 해당 분석은 글로벌 머니 X파일에서 김주완이 작성한 글을 인용했다. 오늘의 주요 경제 소식은 중국과 관련된 경고 메시지였다.\n- 금리·예금·투자상품: 국고채 금리가 증시 상승 속에 일제히 올랐으며, 3년물 금리는 연 3.693%를 기록했다. 명륜당은 돈을 대주고 원리금을 받는 방식으로 운영되며, 공정위는 점주에게 18% 금리를 적용한 것에 대해 면죄부를 주었다. 신한증권은 12월 코스피가 4,600∼6,100 사이에서 움직일 것으로 전망했다. DB저축은 파킹통장의 최고금리 적용 한도를 2억 원으로 확대했다. 각 기사는 서로 다른 주제로, 별개의 사실을 다루고 있다.",
-    "en": "- Stocks & FX: Taiwan's stock market rose 1.02% for the fourth consecutive day, driven by strong performance in U.S. semiconductor stocks. Hong Kong's stock market fell for the first time in four days, with H-shares down 0.42%, due to profit-taking in technology stocks. The yuan exchange rate reached a one-month high at 6.6474 yuan per dollar. A forecast emerged that \"Jenson Huang may step down again,\" which could be a negative factor for the KOSPI. China's stock market closed lower, with the Shanghai index down 0.58%.\n- Real Estate: While the Hanam Deheil apartment in Seoul rose to 2,700,000,000 won, the One Bailey apartment fell to 1,800,000,000 won. In the Bundang area, housing prices have exceeded 2,500,000,000 won, and in some areas, residents are responding to the rising prices with tears. Concerns about price distortions in the weekly released housing price statistics and demands for the right of all citizens to access market information are being raised simultaneously. In the Ilsan redevelopment area, reconstruction has not progressed at all, deepening the polarization phenomenon. Analysis indicates that the real estate development market next year is clouded with uncertainty, and there is an urgent need to ease regulations on demand-side.\n- Other Economic News: A warning has been issued that a recovery in the Chinese economy could lead to rising global prices. Today's economic news focuses on the situation in China. The BIS analyzed that a recovery in the Chinese economy could affect global prices. This analysis cited an article written by Kim Joo-wan on Global Money XFile. Today's main economic news was a warning message related to China.\n- Rates, Deposits & Investment Products: The government bond rates rose uniformly amid the stock market rise, with the three-year rate reaching 3.693% annually. Myeongryeong Party operates by providing money and receiving principal and interest, and the Fair Trade Commission gave a pass for applying an 18% interest rate to franchisees. Shinhan Securities forecasts that the KOSPI will fluctuate between 4,600 and 6,100 in December. DB Savings Bank expanded the maximum interest rate applicable to parking accounts to 200,000,000 won. Each news article covers different topics and deals with separate facts."
+    "ko": "- 금리·예금·투자상품: 국채금리가 리스크로 인해 재차 상승하며 AI주에 영향을 미치고 있다. 5대 은행의 예대금리차는 4년 만에 최소 수준으로 축소됐다. 금감원은 PRS의 위험과 보상이 양도자에게 남을 경우 대출채권 인식을 요구했다. 미국 국채와 유가 상승으로 인해 국고채 금리가 일제히 오르며 3년물은 연 3.739%를 기록했다. 젠슨 황의 발언이 AI주에 대한 투자 심리에 영향을 주고 있다는 분석이 나왔다.\n- 증시·환율: 뉴욕증시는 혼조 출발했고, 홍콩 증시는 중국 경기선행 불안으로 인해 하락 마감했으며, 중국 증시는 반도체주 강세로 반등 마감했고, 경제계와 재외공관장은 수출 1조달러시대 새 시장 모색을 위해 한자리에 모였다.\n- 부동산: 부동산: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5\n- 기타 경제 소식: 이형일은 잠재성장률 3% 실천방안을 내년 경제정책방향에 담겠다고 밝혔고, 농협중앙회와 농협경제지주에 인사가 있었으며, 청년 취업 문제로 인해 정년 65세 못 박자 경제계가 반발하고 있으며, PRS가 대출로 간주되면서 25조 자금조달 시장이 막히는 문제가 발생하고 있으며, 한국과 대만의 경제계는 반도체와 AI 협력 강화를 제안했다.",
+    "en": "- Rates, Deposits & Investment Products: Rising bond yields due to risks are affecting AI stocks again. The interest rate spread between deposits and loans at the five major banks has narrowed to its lowest level in four years. The Financial Supervisory Service requires the recognition of loan receivables when the risks and rewards of PRS remain with the transferor. Due to rising U.S. Treasury bonds and oil prices, government bond yields have risen uniformly, with the three-year bond reaching 3.739% annually. Analysis suggests that Jensen Huang's statements are influencing investment sentiment toward AI stocks.\n- Stocks & FX: The New York stock market opened mixed, the Hong Kong stock market closed lower due to concerns over China's leading economic indicators, the Chinese stock market closed higher due to a strong performance in semiconductor stocks, and officials from the economic community and overseas embassies gathered together to explore a new market for the era of 1,000,000,000,000 dollars in exports.\n- Real Estate: Real Estate: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5\n- Other Economic News: Lee Hyung-il announced that he will include practical measures to achieve a potential growth rate of 3% in next year's economic policy direction, there were personnel changes at the National Agricultural Cooperative Federation and the Agricultural Cooperative Economic Holding Company, the economic community is opposing the proposal to set the retirement age at 65 due to youth employment issues, and a problem has arisen where the 25,000,000,000,000 funding market is being blocked because PRS is considered a loan, and the economic communities of South Korea and Taiwan proposed strengthening cooperation in semiconductors and AI."
   },
   "highlights": [],
   "categories": [
     {
-      "key": "stocks",
-      "name": "증시·환율",
-      "nameEn": "Stocks & FX",
-      "lineKo": "대만 증시는 미국 반도체주 강세에 힘입어 나흘째 상승 마감하며 1.02% 올랐다. 홍콩 증시는 기술주 차익매물로 인해 나흘 만에 하락 마감하며 H주가 0.42% 내렸다. 위안화 환율은 1달러=6.6474위안으로 1개월 만에 최고치를 기록했다. 코스피에 악재가 될 수 있는 '젠슨 황 다시 물러날 것'이라는 전망이 나왔다. 중국 증시는 상하이지수가 0.58% 하락하며 하락 마감했다.",
-      "lineEn": "Taiwan's stock market rose 1.02% for the fourth consecutive day, driven by strong performance in U.S. semiconductor stocks. Hong Kong's stock market fell for the first time in four days, with H-shares down 0.42%, due to profit-taking in technology stocks. The yuan exchange rate reached a one-month high at 6.6474 yuan per dollar. A forecast emerged that \"Jenson Huang may step down again,\" which could be a negative factor for the KOSPI. China's stock market closed lower, with the Shanghai index down 0.58%.",
+      "key": "rates",
+      "name": "금리·예금·투자상품",
+      "nameEn": "Rates, Deposits & Investment Products",
+      "lineKo": "국채금리가 리스크로 인해 재차 상승하며 AI주에 영향을 미치고 있다. 5대 은행의 예대금리차는 4년 만에 최소 수준으로 축소됐다. 금감원은 PRS의 위험과 보상이 양도자에게 남을 경우 대출채권 인식을 요구했다. 미국 국채와 유가 상승으로 인해 국고채 금리가 일제히 오르며 3년물은 연 3.739%를 기록했다. 젠슨 황의 발언이 AI주에 대한 투자 심리에 영향을 주고 있다는 분석이 나왔다.",
+      "lineEn": "Rising bond yields due to risks are affecting AI stocks again. The interest rate spread between deposits and loans at the five major banks has narrowed to its lowest level in four years. The Financial Supervisory Service requires the recognition of loan receivables when the risks and rewards of PRS remain with the transferor. Due to rising U.S. Treasury bonds and oil prices, government bond yields have risen uniformly, with the three-year bond reaching 3.739% annually. Analysis suggests that Jensen Huang's statements are influencing investment sentiment toward AI stocks.",
       "isFallback": false,
       "fallbackReason": null,
       "degraded": false,
       "items": [
         {
-          "title": "[올댓차이나] 대만 증시, 美 반도체주 강세에 나흘째 상승 마감…1.02%↑",
-          "link": "https://www.newsis.com/view/NISX20261201_0003891419",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "[올댓차이나] 홍콩 증시, 기술주 차익매물로 나흘 만에 반락 마감…H주 0.42%↓",
-          "link": "https://www.newsis.com/view/NISX20261201_0003891379",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "[올댓차이나] 위안화 환율, 1개월 만에 최고치…일시 1달러=6.6474위안",
-          "link": "https://www.newsis.com/view/NISX20261201_0003891311",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "\"젠슨 황 다시 물러날 것\" 전망 '파장'…코스피에도 '악재' [분석+]",
-          "link": "https://www.hankyung.com/article/202612011209g",
+          "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
+          "link": "https://www.hankyung.com/article/202612025894i",
           "source": "한국경제 경제"
         },
         {
-          "title": "[올댓차이나] 중국 증시 하락 마감…상하이지수 0.58%↓",
-          "link": "https://www.newsis.com/view/NISX20261201_0003891094",
+          "title": "예금 경쟁에…5대 은행 예대금리차 4년來 최소",
+          "link": "https://www.hankyung.com/article/2026120254141",
+          "source": "한국경제 경제"
+        },
+        {
+          "title": "금감원 \"PRS 위험·보상 양도자에 남으면 대출채권 인식\"",
+          "link": "https://www.yna.co.kr/view/AKR20261202162900002",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "美국채·유가 상승에 국고채 금리 일제히↑…3년물 연 3.739%(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261202156651008",
+          "source": "연합뉴스 경제"
+        }
+      ]
+    },
+    {
+      "key": "stocks",
+      "name": "증시·환율",
+      "nameEn": "Stocks & FX",
+      "lineKo": "뉴욕증시는 혼조 출발했고, 홍콩 증시는 중국 경기선행 불안으로 인해 하락 마감했으며, 중국 증시는 반도체주 강세로 반등 마감했고, 경제계와 재외공관장은 수출 1조달러시대 새 시장 모색을 위해 한자리에 모였다.",
+      "lineEn": "The New York stock market opened mixed, the Hong Kong stock market closed lower due to concerns over China's leading economic indicators, the Chinese stock market closed higher due to a strong performance in semiconductor stocks, and officials from the economic community and overseas embassies gathered together to explore a new market for the era of 1,000,000,000,000 dollars in exports.",
+      "isFallback": false,
+      "fallbackReason": null,
+      "degraded": true,
+      "items": [
+        {
+          "title": "[속보]뉴욕증시 혼조 출발…젠슨 황 의회 증언 여파에 AI주 약세",
+          "link": "https://www.newsis.com/view/NISX20261202_0003893347",
           "source": "뉴시스 경제"
+        },
+        {
+          "title": "[올댓차이나] 홍콩 증시, 中 경기선행 불안에 속락 마감…H주 0.92%↓",
+          "link": "https://www.newsis.com/view/NISX20261202_0003893258",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "[올댓차이나] 中 증시, 반도체주 강세에 반등 마감…창업판 0.62%↑",
+          "link": "https://www.newsis.com/view/NISX20261202_0003893207",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "경제계·재외공관장 한자리에…수출 1조달러시대 새 시장 모색(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261202116151003",
+          "source": "연합뉴스 경제"
         }
       ]
     },
@@ -48,36 +75,36 @@
       "key": "realestate",
       "name": "부동산",
       "nameEn": "Real Estate",
-      "lineKo": "서울 한남더힐 아파트가 27억 원으로 상승한 반면, 원베일리 아파트는 18억 원으로 하락했다. 분당 지역에서는 집값이 25억 원을 넘어서며 일부 지역에서는 주민들이 집값 상승에 눈물로 반응하고 있다. 매주 발표되는 집값 통계에 대해 시세 왜곡 우려와 전 국민의 시장 정보 알권리 요구가 동시에 제기되고 있다. 일산 정비구역에서는 재건축이 전혀 진행되지 않아 양극화 현상이 심화되고 있다. 내년 부동산 개발시장은 먹구름이 감돌고 있으며 수요자 규제 완화가 시급하다는 분석이 나왔다.",
-      "lineEn": "While the Hanam Deheil apartment in Seoul rose to 2,700,000,000 won, the One Bailey apartment fell to 1,800,000,000 won. In the Bundang area, housing prices have exceeded 2,500,000,000 won, and in some areas, residents are responding to the rising prices with tears. Concerns about price distortions in the weekly released housing price statistics and demands for the right of all citizens to access market information are being raised simultaneously. In the Ilsan redevelopment area, reconstruction has not progressed at all, deepening the polarization phenomenon. Analysis indicates that the real estate development market next year is clouded with uncertainty, and there is an urgent need to ease regulations on demand-side.",
-      "isFallback": false,
-      "fallbackReason": null,
+      "lineKo": "부동산: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5",
+      "lineEn": "Real Estate: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5",
+      "isFallback": true,
+      "fallbackReason": "unverified-number",
       "degraded": false,
       "items": [
         {
-          "title": "원베일리 18억 ‘뚝’ 한남더힐 27억 ‘쑥’…극과 극 서울 집값 [손품브리핑]",
-          "link": "https://www.mk.co.kr/news/realestate/12223202",
+          "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261202184651001",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "[올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓",
+          "link": "https://www.newsis.com/view/NISX20261202_0003893281",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년",
+          "link": "https://www.mk.co.kr/news/realestate/12224324",
           "source": "매일경제 부동산"
         },
         {
-          "title": "'분당은 25억 뚫는데…' 집값 뒷걸음질에 눈물 쏟아진 동네",
-          "link": "https://www.hankyung.com/article/2026120126801",
+          "title": "등록임대주택, LH에 팔면 양도세 2억 감면",
+          "link": "https://www.hankyung.com/article/2026120254411",
           "source": "한국경제 부동산"
         },
         {
-          "title": "\"매주 집값 통계 발표 땐 시세 왜곡\" vs \"전 국민 시장 변화 알권리\"",
-          "link": "https://www.hankyung.com/article/2026120126311",
-          "source": "한국경제 부동산"
-        },
-        {
-          "title": "재건축도 양극화…일산 정비구역 '0'",
-          "link": "https://www.hankyung.com/article/2026120126281",
-          "source": "한국경제 부동산"
-        },
-        {
-          "title": "내년 부동산개발시장은 '먹구름'…\"수요자 규제 완화 시급\"",
-          "link": "https://www.yna.co.kr/view/AKR20261201161700003",
-          "source": "연합뉴스 경제"
+          "title": "노원구 첫 모아주택 조합 … 상계동에 아파트 347가구",
+          "link": "https://www.mk.co.kr/news/realestate/12224238",
+          "source": "매일경제 부동산"
         }
       ]
     },
@@ -85,48 +112,36 @@
       "key": "other",
       "name": "기타 경제 소식",
       "nameEn": "Other Economic News",
-      "lineKo": "중국 경제 회복이 세계 물가 상승으로 이어질 수 있다는 경고가 나왔다. 오늘 경제 관련 뉴스는 중국 경제 상황에 초점을 맞추고 있다. BIS는 중국 경제가 살아나면 글로벌 물가에 영향을 줄 수 있다고 분석했다. 해당 분석은 글로벌 머니 X파일에서 김주완이 작성한 글을 인용했다. 오늘의 주요 경제 소식은 중국과 관련된 경고 메시지였다.",
-      "lineEn": "A warning has been issued that a recovery in the Chinese economy could lead to rising global prices. Today's economic news focuses on the situation in China. The BIS analyzed that a recovery in the Chinese economy could affect global prices. This analysis cited an article written by Kim Joo-wan on Global Money XFile. Today's main economic news was a warning message related to China.",
+      "lineKo": "이형일은 잠재성장률 3% 실천방안을 내년 경제정책방향에 담겠다고 밝혔고, 농협중앙회와 농협경제지주에 인사가 있었으며, 청년 취업 문제로 인해 정년 65세 못 박자 경제계가 반발하고 있으며, PRS가 대출로 간주되면서 25조 자금조달 시장이 막히는 문제가 발생하고 있으며, 한국과 대만의 경제계는 반도체와 AI 협력 강화를 제안했다.",
+      "lineEn": "Lee Hyung-il announced that he will include practical measures to achieve a potential growth rate of 3% in next year's economic policy direction, there were personnel changes at the National Agricultural Cooperative Federation and the Agricultural Cooperative Economic Holding Company, the economic community is opposing the proposal to set the retirement age at 65 due to youth employment issues, and a problem has arisen where the 25,000,000,000,000 funding market is being blocked because PRS is considered a loan, and the economic communities of South Korea and Taiwan proposed strengthening cooperation in semiconductors and AI.",
       "isFallback": false,
       "fallbackReason": null,
-      "degraded": false,
+      "degraded": true,
       "items": [
         {
-          "title": "중국 경제 살아나면 세계 물가가 뛴다…BIS의 경고 [김주완의 글로벌머니 X파일]",
-          "link": "https://www.hankyung.com/article/202612011919i",
+          "title": "이형일 \"잠재성장률 3% 실천방안 내년 경제정책방향에 담겠다\"",
+          "link": "https://www.hankyung.com/article/2026120257297",
           "source": "한국경제 경제"
-        }
-      ]
-    },
-    {
-      "key": "rates",
-      "name": "금리·예금·투자상품",
-      "nameEn": "Rates, Deposits & Investment Products",
-      "lineKo": "국고채 금리가 증시 상승 속에 일제히 올랐으며, 3년물 금리는 연 3.693%를 기록했다. 명륜당은 돈을 대주고 원리금을 받는 방식으로 운영되며, 공정위는 점주에게 18% 금리를 적용한 것에 대해 면죄부를 주었다. 신한증권은 12월 코스피가 4,600∼6,100 사이에서 움직일 것으로 전망했다. DB저축은 파킹통장의 최고금리 적용 한도를 2억 원으로 확대했다. 각 기사는 서로 다른 주제로, 별개의 사실을 다루고 있다.",
-      "lineEn": "The government bond rates rose uniformly amid the stock market rise, with the three-year rate reaching 3.693% annually. Myeongryeong Party operates by providing money and receiving principal and interest, and the Fair Trade Commission gave a pass for applying an 18% interest rate to franchisees. Shinhan Securities forecasts that the KOSPI will fluctuate between 4,600 and 6,100 in December. DB Savings Bank expanded the maximum interest rate applicable to parking accounts to 200,000,000 won. Each news article covers different topics and deals with separate facts.",
-      "isFallback": false,
-      "fallbackReason": null,
-      "degraded": false,
-      "items": [
+        },
         {
-          "title": "증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261201159351008",
+          "title": "[인사] 농협중앙회·농협경제지주",
+          "link": "https://www.yna.co.kr/view/AKR20261202185900030",
           "source": "연합뉴스 경제"
         },
         {
-          "title": "돈 대주고 원리금 거둔 명륜당…공정위, '점주 18% 금리'엔 면죄부 왜",
-          "link": "https://www.newsis.com/view/NISX20261201_0003890867",
-          "source": "뉴시스 경제"
+          "title": "\"청년들 취업 어쩌려고…\" 정년 65세 못 박자 경제계 '발끈'",
+          "link": "https://www.hankyung.com/article/202612024720g",
+          "source": "한국경제 경제"
         },
         {
-          "title": "신한증권, 12월 코스피 4,600∼6,100 전망…\"증안펀드, 악순환 멈출 계기\"",
-          "link": "https://www.yna.co.kr/view/AKR20261201140700008",
-          "source": "연합뉴스 경제"
+          "title": "\"PRS는 대출\"…25조 자금조달 시장 막히나",
+          "link": "https://www.hankyung.com/article/2026120254121",
+          "source": "한국경제 경제"
         },
         {
-          "title": "[게시판] DB저축, 파킹통장 최고금리 적용 한도 2억으로 확대",
-          "link": "https://www.yna.co.kr/view/AKR20261201141200002",
-          "source": "연합뉴스 경제"
+          "title": "韓·대만 경제계 \"반도체·AI 협력 강화\"",
+          "link": "https://www.hankyung.com/article/2026120253831",
+          "source": "한국경제 경제"
         }
       ]
     }
