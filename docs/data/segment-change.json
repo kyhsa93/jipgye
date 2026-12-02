@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:45:51.063Z",
+  "updatedAt": "2026-12-02T18:12:31.075Z",
   "periods": {
     "base": [
       "202508",
@@ -15,7 +15,7 @@
   },
   "minCells": 30,
   "ageRefYear": 2025,
-  "cells": 3241,
+  "cells": 3246,
   "noBuildYear": 0,
   "price": [
     {
@@ -40,7 +40,7 @@
       "key": "upTo15",
       "ko": "9억~15억",
       "en": "₩0.9–1.5B",
-      "cells": 977,
+      "cells": 979,
       "change": 21.8,
       "low": 21.2,
       "high": 22.6
@@ -49,18 +49,18 @@
       "key": "upTo25",
       "ko": "15억~25억",
       "en": "₩1.5–2.5B",
-      "cells": 485,
+      "cells": 486,
       "change": 12.2,
       "low": 11.8,
-      "high": 12.8
+      "high": 12.9
     },
     {
       "key": "over25",
       "ko": "25억 초과",
       "en": "above ₩2.5B",
-      "cells": 183,
-      "change": -1,
-      "low": -1.7,
+      "cells": 185,
+      "change": -1.1,
+      "low": -1.8,
       "high": -0.4
     }
   ],
@@ -69,28 +69,28 @@
       "key": "under10",
       "ko": "10년 미만",
       "en": "under 10 years",
-      "cells": 512,
-      "change": 15,
+      "cells": 513,
+      "change": 15.1,
       "low": 14.2,
-      "high": 16.2
+      "high": 16.6
     },
     {
       "key": "y10to29",
       "ko": "10~29년",
       "en": "10–29 years",
-      "cells": 1846,
+      "cells": 1847,
       "change": 18,
       "low": 17.3,
-      "high": 18.5
+      "high": 18.4
     },
     {
       "key": "over30",
       "ko": "30년 이상",
       "en": "30 years or more",
-      "cells": 883,
+      "cells": 886,
       "change": 20.6,
-      "low": 19.7,
-      "high": 21.7
+      "low": 19.6,
+      "high": 22
     }
   ],
   "area": [
@@ -107,16 +107,16 @@
       "key": "a60to85",
       "ko": "60~85㎡",
       "en": "60–85㎡",
-      "cells": 1448,
-      "change": 16.9,
-      "low": 16,
-      "high": 17.4
+      "cells": 1450,
+      "change": 16.8,
+      "low": 16.1,
+      "high": 17.3
     },
     {
       "key": "a85to135",
       "ko": "85~135㎡",
       "en": "85–135㎡",
-      "cells": 382,
+      "cells": 383,
       "change": 13.2,
       "low": 12,
       "high": 14.1
@@ -125,9 +125,9 @@
       "key": "over135",
       "ko": "135㎡ 초과",
       "en": "over 135㎡",
-      "cells": 71,
-      "change": 5.4,
-      "low": 2.7,
+      "cells": 73,
+      "change": 5.3,
+      "low": 1.8,
       "high": 7.9
     }
   ],
@@ -168,19 +168,19 @@
         229
       ],
       "upTo15": [
-        204,
-        613,
+        205,
+        614,
         160
       ],
       "upTo25": [
         153,
         235,
-        97
+        98
       ],
       "over25": [
         37,
         74,
-        72
+        74
       ]
     }
   }
