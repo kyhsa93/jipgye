@@ -11106,5 +11106,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 증시·환율: 뉴욕증시는 젠슨 황 청문회와 AI 관련 보안 우려로 혼조세를 보이며 마감했다. 나스닥은 0.3% 상승했으나, 엔비디아 약세와 암호 기술 보안 우려로 다우는 0.9% 하락했다. 대만 증시는 저가 매수세 유입으로 1.92% 상승하며 반등 마감했다. 홍콩 증시는 미중 반도체 갈등 우려로 사흘째 하락하며 H주가 0.97% 내렸다. 원·엔 환율은 820원으로 마감하며 19년여 만에 최저 수준을 기록했다.\n- 부동산: 서울대 교수는 GTX가 부동산 투자에 중요한 요소가 되고 있다고 분석했다. 올림픽선수촌 재건축은 9년 준비 끝에 22일 총회에서 상가 통합이 공식화됐다. 노도강 지역에서는 전세와 월세 모두 없어지는 상황으로 월세 300만원 시대가 도래했다. 구미 지역주택조합에서 조합장 등 7명이 120억 원을 빼돌린 혐의로 기소됐다. 국토연구원은 부동산원의 매주 집값 통계가 시장 왜곡을 키운다고 지적했다.\n- 금리·예금·투자상품: 증시 급락으로 증권사 3분기 순익이 60% 감소해 3.1조원 줄어들었고, 세금과 금리의 영향으로 서울 집값이 142주 만에 하락세를 보이며 하락장이 시작됐고, 국고채 금리가 일제히 상승했으며, 증시 반등과 외인 선물 매도가 동시에 발생했다.\n- 기타 경제 소식: 오늘 경제 관련 주요일정이 발표되었다. 한미 간 경제 현안을 논의하기 위해 경제부처가 총출동한 NSC 회의가 열렸다. 김정은이 톈진을 방문하며 중국 지역경제 발전에 관심을 보였다. 경제단체는 AI로봇 공공보급 예산에 대해 환영의 입장을 밝혔다. 해당 예산의 첫 구매자로 나서겠다는 의지가 드러났다.",
+      "en": "- Stocks & FX: The New York stock market closed mixed amid concerns over the Jensen Huang hearing and AI-related security issues. The Nasdaq rose 0.3%, but the Dow fell 0.9% due to weakness in Nvidia and concerns over cryptocurrency technology security. The Taiwan stock market closed up 1.92% as low-price buying surged. The Hong Kong stock market fell for the third consecutive day amid concerns over U.S.-China semiconductor tensions, with H-shares down 0.97%. The won-yen exchange rate closed at 820 won, recording its lowest level in over 19 years.\n- Real Estate: A professor from Seoul National University analyzed that GTX is becoming an important factor in real estate investment. The reconstruction of the Olympic Athletes' Village was officially announced at a general meeting on the 22nd, after nine years of preparation, with the integration of commercial facilities. In the Nodokang area, the situation has reached a point where both deposit and monthly rent contracts are disappearing, marking the arrival of the era of 3,000,000 won monthly rent. Seven people, including the chairman of the Gumi Housing Cooperative, were indicted for embezzling 12,000,000,000 won. The Korea Land and Housing Research Institute pointed out that the real estate agency's weekly price statistics are exacerbating market distortions.\n- Rates, Deposits & Investment Products: The stock market crash caused securities companies' third-quarter profits to drop by 60%, decreasing by 3,100,000,000,000 won, and the housing prices in Seoul started to decline, showing a downward trend for the first time in 142 weeks due to the effects of taxes and interest rates, government bond rates rose universally, and a stock market rebound and foreign investors' futures selling occurred simultaneously.\n- Other Economic News: Today, major economic schedules were announced. An NSC meeting was held, with economic agencies fully mobilized to discuss economic issues between South Korea and the U.S. Kim Jong-un showed interest in China's regional economic development by visiting Tianjin. Economic organizations expressed approval of the budget for public supply of AI robots. Their willingness to be the first buyer of the budget was revealed."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "뉴욕증시는 젠슨 황 청문회와 AI 관련 보안 우려로 혼조세를 보이며 마감했다. 나스닥은 0.3% 상승했으나, 엔비디아 약세와 암호 기술 보안 우려로 다우는 0.9% 하락했다. 대만 증시는 저가 매수세 유입으로 1.92% 상승하며 반등 마감했다. 홍콩 증시는 미중 반도체 갈등 우려로 사흘째 하락하며 H주가 0.97% 내렸다. 원·엔 환율은 820원으로 마감하며 19년여 만에 최저 수준을 기록했다.",
+        "lineEn": "The New York stock market closed mixed amid concerns over the Jensen Huang hearing and AI-related security issues. The Nasdaq rose 0.3%, but the Dow fell 0.9% due to weakness in Nvidia and concerns over cryptocurrency technology security. The Taiwan stock market closed up 1.92% as low-price buying surged. The Hong Kong stock market fell for the third consecutive day amid concerns over U.S.-China semiconductor tensions, with H-shares down 0.97%. The won-yen exchange rate closed at 820 won, recording its lowest level in over 19 years.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "뉴욕증시, 젠슨 황 청문회·AI發 보안 우려 혼조 마감…나스닥 0.3%↑",
+            "link": "https://www.newsis.com/view/NISX20261204_0003895254",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[속보]뉴욕증시, 엔비디아 약세·암호 기술 보안 우려에 하락 출발…다우 0.9% ↓",
+            "link": "https://www.newsis.com/view/NISX20261203_0003895225",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[올댓차이나] 대만 증시, 저가 매수세 유입에 반등 마감…1.92%↑",
+            "link": "https://www.newsis.com/view/NISX20261203_0003895152",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[올댓차이나] 홍콩 증시, 미중 반도체 갈등 우려에 사흘째 속락 마감…H주 0.97%↓",
+            "link": "https://www.newsis.com/view/NISX20261203_0003895120",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "원·엔 환율 820원…19년여 만에 최저",
+            "link": "https://www.hankyung.com/article/2026120382161",
+            "source": "한국경제 경제"
+          }
+        ]
+      },
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "서울대 교수는 GTX가 부동산 투자에 중요한 요소가 되고 있다고 분석했다. 올림픽선수촌 재건축은 9년 준비 끝에 22일 총회에서 상가 통합이 공식화됐다. 노도강 지역에서는 전세와 월세 모두 없어지는 상황으로 월세 300만원 시대가 도래했다. 구미 지역주택조합에서 조합장 등 7명이 120억 원을 빼돌린 혐의로 기소됐다. 국토연구원은 부동산원의 매주 집값 통계가 시장 왜곡을 키운다고 지적했다.",
+        "lineEn": "A professor from Seoul National University analyzed that GTX is becoming an important factor in real estate investment. The reconstruction of the Olympic Athletes' Village was officially announced at a general meeting on the 22nd, after nine years of preparation, with the integration of commercial facilities. In the Nodokang area, the situation has reached a point where both deposit and monthly rent contracts are disappearing, marking the arrival of the era of 3,000,000 won monthly rent. Seven people, including the chairman of the Gumi Housing Cooperative, were indicted for embezzling 12,000,000,000 won. The Korea Land and Housing Research Institute pointed out that the real estate agency's weekly price statistics are exacerbating market distortions.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "\"2호선·한강권 지나 이제는 GTX\"…서울대 교수가 짚은 부동산 투자 핵심",
+            "link": "https://www.newsis.com/view/NISX20261203_0003894052",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[단독] 9년 준비한 올림픽선수촌 재건축 ‘흔들’… 상가, 22일 총회서 통합 공식화",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/04/B62QFZOINFHDHOJ3IRF7OXSRTE/",
+            "source": "조선비즈 부동산"
+          },
+          {
+            "title": "\"전세도 월세도 없다\"…노도강으로 번진 월세 300만원 시대",
+            "link": "https://www.newsis.com/view/NISX20261203_0003894829",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소",
+            "link": "https://www.yna.co.kr/view/AKR20261203189900053",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "국토연구원 “매주 발표하는 부동산원 집값 통계, 시장 왜곡 키운다”",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/03/DVWFLE47ZFHJPNNGTWCKO35QZE/",
+            "source": "조선비즈 부동산"
+          }
+        ]
+      },
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "증시 급락으로 증권사 3분기 순익이 60% 감소해 3.1조원 줄어들었고, 세금과 금리의 영향으로 서울 집값이 142주 만에 하락세를 보이며 하락장이 시작됐고, 국고채 금리가 일제히 상승했으며, 증시 반등과 외인 선물 매도가 동시에 발생했다.",
+        "lineEn": "The stock market crash caused securities companies' third-quarter profits to drop by 60%, decreasing by 3,100,000,000,000 won, and the housing prices in Seoul started to decline, showing a downward trend for the first time in 142 weeks due to the effects of taxes and interest rates, government bond rates rose universally, and a stock market rebound and foreign investors' futures selling occurred simultaneously.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+            "link": "https://www.yna.co.kr/view/AKR20261203185300002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "세금·금리에 꺾인 서울 집값…하락장 시작됐나",
+            "link": "https://www.newsis.com/view/NISX20261203_0003895058",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "‘세제·대출·금리’ 삼중 압박, 142주 만에 서울 집값 꺾었다",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/03/QELHNNDMVVCA5K6RPMIWFKUOAM/",
+            "source": "조선비즈 부동산"
+          },
+          {
+            "title": "국고채 금리 일제히 상승…증시 반등·외인 선물 매도(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261203165051008",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "오늘 경제 관련 주요일정이 발표되었다. 한미 간 경제 현안을 논의하기 위해 경제부처가 총출동한 NSC 회의가 열렸다. 김정은이 톈진을 방문하며 중국 지역경제 발전에 관심을 보였다. 경제단체는 AI로봇 공공보급 예산에 대해 환영의 입장을 밝혔다. 해당 예산의 첫 구매자로 나서겠다는 의지가 드러났다.",
+        "lineEn": "Today, major economic schedules were announced. An NSC meeting was held, with economic agencies fully mobilized to discuss economic issues between South Korea and the U.S. Kim Jong-un showed interest in China's regional economic development by visiting Tianjin. Economic organizations expressed approval of the budget for public supply of AI robots. Their willingness to be the first buyer of the budget was revealed.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "[오늘의 주요일정]경제(12월4일금요일)",
+            "link": "https://www.newsis.com/view/NISX20261203_0003893477",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "“관세·반도체·쿠팡까지”… 경제부처 총출동한 ‘韓美 현안 NSC’ 개최",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/03/XM5ERVUP6NHXBGFC4HJPU263XM/",
+            "source": "조선비즈 부동산"
+          },
+          {
+            "title": "톈진 찾은 김정은, 中 지역경제 발전 관심",
+            "link": "https://www.hankyung.com/article/2026120382071",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "경제단체 \"AI로봇 공공보급 예산 환영…첫 구매자로 나서줘\"",
+            "link": "https://www.yna.co.kr/view/AKR20261203170300003",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]

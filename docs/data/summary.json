@@ -1,73 +1,46 @@
 {
-  "updatedAt": "2026-12-02T18:23:09.942Z",
+  "updatedAt": "2026-12-03T22:10:07.963Z",
   "model": "qwen3:14b",
   "summary": {
-    "ko": "- 금리·예금·투자상품: 국채금리가 리스크로 인해 재차 상승하며 AI주에 영향을 미치고 있다. 5대 은행의 예대금리차는 4년 만에 최소 수준으로 축소됐다. 금감원은 PRS의 위험과 보상이 양도자에게 남을 경우 대출채권 인식을 요구했다. 미국 국채와 유가 상승으로 인해 국고채 금리가 일제히 오르며 3년물은 연 3.739%를 기록했다. 젠슨 황의 발언이 AI주에 대한 투자 심리에 영향을 주고 있다는 분석이 나왔다.\n- 증시·환율: 뉴욕증시는 혼조 출발했고, 홍콩 증시는 중국 경기선행 불안으로 인해 하락 마감했으며, 중국 증시는 반도체주 강세로 반등 마감했고, 경제계와 재외공관장은 수출 1조달러시대 새 시장 모색을 위해 한자리에 모였다.\n- 부동산: 부동산: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5\n- 기타 경제 소식: 이형일은 잠재성장률 3% 실천방안을 내년 경제정책방향에 담겠다고 밝혔고, 농협중앙회와 농협경제지주에 인사가 있었으며, 청년 취업 문제로 인해 정년 65세 못 박자 경제계가 반발하고 있으며, PRS가 대출로 간주되면서 25조 자금조달 시장이 막히는 문제가 발생하고 있으며, 한국과 대만의 경제계는 반도체와 AI 협력 강화를 제안했다.",
-    "en": "- Rates, Deposits & Investment Products: Rising bond yields due to risks are affecting AI stocks again. The interest rate spread between deposits and loans at the five major banks has narrowed to its lowest level in four years. The Financial Supervisory Service requires the recognition of loan receivables when the risks and rewards of PRS remain with the transferor. Due to rising U.S. Treasury bonds and oil prices, government bond yields have risen uniformly, with the three-year bond reaching 3.739% annually. Analysis suggests that Jensen Huang's statements are influencing investment sentiment toward AI stocks.\n- Stocks & FX: The New York stock market opened mixed, the Hong Kong stock market closed lower due to concerns over China's leading economic indicators, the Chinese stock market closed higher due to a strong performance in semiconductor stocks, and officials from the economic community and overseas embassies gathered together to explore a new market for the era of 1,000,000,000,000 dollars in exports.\n- Real Estate: Real Estate: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5\n- Other Economic News: Lee Hyung-il announced that he will include practical measures to achieve a potential growth rate of 3% in next year's economic policy direction, there were personnel changes at the National Agricultural Cooperative Federation and the Agricultural Cooperative Economic Holding Company, the economic community is opposing the proposal to set the retirement age at 65 due to youth employment issues, and a problem has arisen where the 25,000,000,000,000 funding market is being blocked because PRS is considered a loan, and the economic communities of South Korea and Taiwan proposed strengthening cooperation in semiconductors and AI."
+    "ko": "- 증시·환율: 뉴욕증시는 젠슨 황 청문회와 AI 관련 보안 우려로 혼조세를 보이며 마감했다. 나스닥은 0.3% 상승했으나, 엔비디아 약세와 암호 기술 보안 우려로 다우는 0.9% 하락했다. 대만 증시는 저가 매수세 유입으로 1.92% 상승하며 반등 마감했다. 홍콩 증시는 미중 반도체 갈등 우려로 사흘째 하락하며 H주가 0.97% 내렸다. 원·엔 환율은 820원으로 마감하며 19년여 만에 최저 수준을 기록했다.\n- 부동산: 서울대 교수는 GTX가 부동산 투자에 중요한 요소가 되고 있다고 분석했다. 올림픽선수촌 재건축은 9년 준비 끝에 22일 총회에서 상가 통합이 공식화됐다. 노도강 지역에서는 전세와 월세 모두 없어지는 상황으로 월세 300만원 시대가 도래했다. 구미 지역주택조합에서 조합장 등 7명이 120억 원을 빼돌린 혐의로 기소됐다. 국토연구원은 부동산원의 매주 집값 통계가 시장 왜곡을 키운다고 지적했다.\n- 금리·예금·투자상품: 증시 급락으로 증권사 3분기 순익이 60% 감소해 3.1조원 줄어들었고, 세금과 금리의 영향으로 서울 집값이 142주 만에 하락세를 보이며 하락장이 시작됐고, 국고채 금리가 일제히 상승했으며, 증시 반등과 외인 선물 매도가 동시에 발생했다.\n- 기타 경제 소식: 오늘 경제 관련 주요일정이 발표되었다. 한미 간 경제 현안을 논의하기 위해 경제부처가 총출동한 NSC 회의가 열렸다. 김정은이 톈진을 방문하며 중국 지역경제 발전에 관심을 보였다. 경제단체는 AI로봇 공공보급 예산에 대해 환영의 입장을 밝혔다. 해당 예산의 첫 구매자로 나서겠다는 의지가 드러났다.",
+    "en": "- Stocks & FX: The New York stock market closed mixed amid concerns over the Jensen Huang hearing and AI-related security issues. The Nasdaq rose 0.3%, but the Dow fell 0.9% due to weakness in Nvidia and concerns over cryptocurrency technology security. The Taiwan stock market closed up 1.92% as low-price buying surged. The Hong Kong stock market fell for the third consecutive day amid concerns over U.S.-China semiconductor tensions, with H-shares down 0.97%. The won-yen exchange rate closed at 820 won, recording its lowest level in over 19 years.\n- Real Estate: A professor from Seoul National University analyzed that GTX is becoming an important factor in real estate investment. The reconstruction of the Olympic Athletes' Village was officially announced at a general meeting on the 22nd, after nine years of preparation, with the integration of commercial facilities. In the Nodokang area, the situation has reached a point where both deposit and monthly rent contracts are disappearing, marking the arrival of the era of 3,000,000 won monthly rent. Seven people, including the chairman of the Gumi Housing Cooperative, were indicted for embezzling 12,000,000,000 won. The Korea Land and Housing Research Institute pointed out that the real estate agency's weekly price statistics are exacerbating market distortions.\n- Rates, Deposits & Investment Products: The stock market crash caused securities companies' third-quarter profits to drop by 60%, decreasing by 3,100,000,000,000 won, and the housing prices in Seoul started to decline, showing a downward trend for the first time in 142 weeks due to the effects of taxes and interest rates, government bond rates rose universally, and a stock market rebound and foreign investors' futures selling occurred simultaneously.\n- Other Economic News: Today, major economic schedules were announced. An NSC meeting was held, with economic agencies fully mobilized to discuss economic issues between South Korea and the U.S. Kim Jong-un showed interest in China's regional economic development by visiting Tianjin. Economic organizations expressed approval of the budget for public supply of AI robots. Their willingness to be the first buyer of the budget was revealed."
   },
   "highlights": [],
   "categories": [
     {
-      "key": "rates",
-      "name": "금리·예금·투자상품",
-      "nameEn": "Rates, Deposits & Investment Products",
-      "lineKo": "국채금리가 리스크로 인해 재차 상승하며 AI주에 영향을 미치고 있다. 5대 은행의 예대금리차는 4년 만에 최소 수준으로 축소됐다. 금감원은 PRS의 위험과 보상이 양도자에게 남을 경우 대출채권 인식을 요구했다. 미국 국채와 유가 상승으로 인해 국고채 금리가 일제히 오르며 3년물은 연 3.739%를 기록했다. 젠슨 황의 발언이 AI주에 대한 투자 심리에 영향을 주고 있다는 분석이 나왔다.",
-      "lineEn": "Rising bond yields due to risks are affecting AI stocks again. The interest rate spread between deposits and loans at the five major banks has narrowed to its lowest level in four years. The Financial Supervisory Service requires the recognition of loan receivables when the risks and rewards of PRS remain with the transferor. Due to rising U.S. Treasury bonds and oil prices, government bond yields have risen uniformly, with the three-year bond reaching 3.739% annually. Analysis suggests that Jensen Huang's statements are influencing investment sentiment toward AI stocks.",
+      "key": "stocks",
+      "name": "증시·환율",
+      "nameEn": "Stocks & FX",
+      "lineKo": "뉴욕증시는 젠슨 황 청문회와 AI 관련 보안 우려로 혼조세를 보이며 마감했다. 나스닥은 0.3% 상승했으나, 엔비디아 약세와 암호 기술 보안 우려로 다우는 0.9% 하락했다. 대만 증시는 저가 매수세 유입으로 1.92% 상승하며 반등 마감했다. 홍콩 증시는 미중 반도체 갈등 우려로 사흘째 하락하며 H주가 0.97% 내렸다. 원·엔 환율은 820원으로 마감하며 19년여 만에 최저 수준을 기록했다.",
+      "lineEn": "The New York stock market closed mixed amid concerns over the Jensen Huang hearing and AI-related security issues. The Nasdaq rose 0.3%, but the Dow fell 0.9% due to weakness in Nvidia and concerns over cryptocurrency technology security. The Taiwan stock market closed up 1.92% as low-price buying surged. The Hong Kong stock market fell for the third consecutive day amid concerns over U.S.-China semiconductor tensions, with H-shares down 0.97%. The won-yen exchange rate closed at 820 won, recording its lowest level in over 19 years.",
       "isFallback": false,
       "fallbackReason": null,
       "degraded": false,
       "items": [
         {
-          "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
-          "link": "https://www.hankyung.com/article/202612025894i",
+          "title": "뉴욕증시, 젠슨 황 청문회·AI發 보안 우려 혼조 마감…나스닥 0.3%↑",
+          "link": "https://www.newsis.com/view/NISX20261204_0003895254",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "[속보]뉴욕증시, 엔비디아 약세·암호 기술 보안 우려에 하락 출발…다우 0.9% ↓",
+          "link": "https://www.newsis.com/view/NISX20261203_0003895225",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "[올댓차이나] 대만 증시, 저가 매수세 유입에 반등 마감…1.92%↑",
+          "link": "https://www.newsis.com/view/NISX20261203_0003895152",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "[올댓차이나] 홍콩 증시, 미중 반도체 갈등 우려에 사흘째 속락 마감…H주 0.97%↓",
+          "link": "https://www.newsis.com/view/NISX20261203_0003895120",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "원·엔 환율 820원…19년여 만에 최저",
+          "link": "https://www.hankyung.com/article/2026120382161",
           "source": "한국경제 경제"
-        },
-        {
-          "title": "예금 경쟁에…5대 은행 예대금리차 4년來 최소",
-          "link": "https://www.hankyung.com/article/2026120254141",
-          "source": "한국경제 경제"
-        },
-        {
-          "title": "금감원 \"PRS 위험·보상 양도자에 남으면 대출채권 인식\"",
-          "link": "https://www.yna.co.kr/view/AKR20261202162900002",
-          "source": "연합뉴스 경제"
-        },
-        {
-          "title": "美국채·유가 상승에 국고채 금리 일제히↑…3년물 연 3.739%(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261202156651008",
-          "source": "연합뉴스 경제"
-        }
-      ]
-    },
-    {
-      "key": "stocks",
-      "name": "증시·환율",
-      "nameEn": "Stocks & FX",
-      "lineKo": "뉴욕증시는 혼조 출발했고, 홍콩 증시는 중국 경기선행 불안으로 인해 하락 마감했으며, 중국 증시는 반도체주 강세로 반등 마감했고, 경제계와 재외공관장은 수출 1조달러시대 새 시장 모색을 위해 한자리에 모였다.",
-      "lineEn": "The New York stock market opened mixed, the Hong Kong stock market closed lower due to concerns over China's leading economic indicators, the Chinese stock market closed higher due to a strong performance in semiconductor stocks, and officials from the economic community and overseas embassies gathered together to explore a new market for the era of 1,000,000,000,000 dollars in exports.",
-      "isFallback": false,
-      "fallbackReason": null,
-      "degraded": true,
-      "items": [
-        {
-          "title": "[속보]뉴욕증시 혼조 출발…젠슨 황 의회 증언 여파에 AI주 약세",
-          "link": "https://www.newsis.com/view/NISX20261202_0003893347",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "[올댓차이나] 홍콩 증시, 中 경기선행 불안에 속락 마감…H주 0.92%↓",
-          "link": "https://www.newsis.com/view/NISX20261202_0003893258",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "[올댓차이나] 中 증시, 반도체주 강세에 반등 마감…창업판 0.62%↑",
-          "link": "https://www.newsis.com/view/NISX20261202_0003893207",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "경제계·재외공관장 한자리에…수출 1조달러시대 새 시장 모색(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261202116151003",
-          "source": "연합뉴스 경제"
         }
       ]
     },
@@ -75,36 +48,68 @@
       "key": "realestate",
       "name": "부동산",
       "nameEn": "Real Estate",
-      "lineKo": "부동산: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5",
-      "lineEn": "Real Estate: 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합), [올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓, 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년 +5",
-      "isFallback": true,
-      "fallbackReason": "unverified-number",
+      "lineKo": "서울대 교수는 GTX가 부동산 투자에 중요한 요소가 되고 있다고 분석했다. 올림픽선수촌 재건축은 9년 준비 끝에 22일 총회에서 상가 통합이 공식화됐다. 노도강 지역에서는 전세와 월세 모두 없어지는 상황으로 월세 300만원 시대가 도래했다. 구미 지역주택조합에서 조합장 등 7명이 120억 원을 빼돌린 혐의로 기소됐다. 국토연구원은 부동산원의 매주 집값 통계가 시장 왜곡을 키운다고 지적했다.",
+      "lineEn": "A professor from Seoul National University analyzed that GTX is becoming an important factor in real estate investment. The reconstruction of the Olympic Athletes' Village was officially announced at a general meeting on the 22nd, after nine years of preparation, with the integration of commercial facilities. In the Nodokang area, the situation has reached a point where both deposit and monthly rent contracts are disappearing, marking the arrival of the era of 3,000,000 won monthly rent. Seven people, including the chairman of the Gumi Housing Cooperative, were indicted for embezzling 12,000,000,000 won. The Korea Land and Housing Research Institute pointed out that the real estate agency's weekly price statistics are exacerbating market distortions.",
+      "isFallback": false,
+      "fallbackReason": null,
       "degraded": false,
       "items": [
         {
-          "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261202184651001",
-          "source": "연합뉴스 경제"
-        },
-        {
-          "title": "[올댓차이나] 대만 증시, 이익확정 매물로 닷새 만에 반락 마감…0.69%↓",
-          "link": "https://www.newsis.com/view/NISX20261202_0003893281",
+          "title": "\"2호선·한강권 지나 이제는 GTX\"…서울대 교수가 짚은 부동산 투자 핵심",
+          "link": "https://www.newsis.com/view/NISX20261203_0003894052",
           "source": "뉴시스 경제"
         },
         {
-          "title": "안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년",
-          "link": "https://www.mk.co.kr/news/realestate/12224324",
-          "source": "매일경제 부동산"
+          "title": "[단독] 9년 준비한 올림픽선수촌 재건축 ‘흔들’… 상가, 22일 총회서 통합 공식화",
+          "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/04/B62QFZOINFHDHOJ3IRF7OXSRTE/",
+          "source": "조선비즈 부동산"
         },
         {
-          "title": "등록임대주택, LH에 팔면 양도세 2억 감면",
-          "link": "https://www.hankyung.com/article/2026120254411",
-          "source": "한국경제 부동산"
+          "title": "\"전세도 월세도 없다\"…노도강으로 번진 월세 300만원 시대",
+          "link": "https://www.newsis.com/view/NISX20261203_0003894829",
+          "source": "뉴시스 경제"
         },
         {
-          "title": "노원구 첫 모아주택 조합 … 상계동에 아파트 347가구",
-          "link": "https://www.mk.co.kr/news/realestate/12224238",
-          "source": "매일경제 부동산"
+          "title": "구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소",
+          "link": "https://www.yna.co.kr/view/AKR20261203189900053",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "국토연구원 “매주 발표하는 부동산원 집값 통계, 시장 왜곡 키운다”",
+          "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/03/DVWFLE47ZFHJPNNGTWCKO35QZE/",
+          "source": "조선비즈 부동산"
+        }
+      ]
+    },
+    {
+      "key": "rates",
+      "name": "금리·예금·투자상품",
+      "nameEn": "Rates, Deposits & Investment Products",
+      "lineKo": "증시 급락으로 증권사 3분기 순익이 60% 감소해 3.1조원 줄어들었고, 세금과 금리의 영향으로 서울 집값이 142주 만에 하락세를 보이며 하락장이 시작됐고, 국고채 금리가 일제히 상승했으며, 증시 반등과 외인 선물 매도가 동시에 발생했다.",
+      "lineEn": "The stock market crash caused securities companies' third-quarter profits to drop by 60%, decreasing by 3,100,000,000,000 won, and the housing prices in Seoul started to decline, showing a downward trend for the first time in 142 weeks due to the effects of taxes and interest rates, government bond rates rose universally, and a stock market rebound and foreign investors' futures selling occurred simultaneously.",
+      "isFallback": false,
+      "fallbackReason": null,
+      "degraded": true,
+      "items": [
+        {
+          "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+          "link": "https://www.yna.co.kr/view/AKR20261203185300002",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "세금·금리에 꺾인 서울 집값…하락장 시작됐나",
+          "link": "https://www.newsis.com/view/NISX20261203_0003895058",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "‘세제·대출·금리’ 삼중 압박, 142주 만에 서울 집값 꺾었다",
+          "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/03/QELHNNDMVVCA5K6RPMIWFKUOAM/",
+          "source": "조선비즈 부동산"
+        },
+        {
+          "title": "국고채 금리 일제히 상승…증시 반등·외인 선물 매도(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261203165051008",
+          "source": "연합뉴스 경제"
         }
       ]
     },
@@ -112,36 +117,31 @@
       "key": "other",
       "name": "기타 경제 소식",
       "nameEn": "Other Economic News",
-      "lineKo": "이형일은 잠재성장률 3% 실천방안을 내년 경제정책방향에 담겠다고 밝혔고, 농협중앙회와 농협경제지주에 인사가 있었으며, 청년 취업 문제로 인해 정년 65세 못 박자 경제계가 반발하고 있으며, PRS가 대출로 간주되면서 25조 자금조달 시장이 막히는 문제가 발생하고 있으며, 한국과 대만의 경제계는 반도체와 AI 협력 강화를 제안했다.",
-      "lineEn": "Lee Hyung-il announced that he will include practical measures to achieve a potential growth rate of 3% in next year's economic policy direction, there were personnel changes at the National Agricultural Cooperative Federation and the Agricultural Cooperative Economic Holding Company, the economic community is opposing the proposal to set the retirement age at 65 due to youth employment issues, and a problem has arisen where the 25,000,000,000,000 funding market is being blocked because PRS is considered a loan, and the economic communities of South Korea and Taiwan proposed strengthening cooperation in semiconductors and AI.",
+      "lineKo": "오늘 경제 관련 주요일정이 발표되었다. 한미 간 경제 현안을 논의하기 위해 경제부처가 총출동한 NSC 회의가 열렸다. 김정은이 톈진을 방문하며 중국 지역경제 발전에 관심을 보였다. 경제단체는 AI로봇 공공보급 예산에 대해 환영의 입장을 밝혔다. 해당 예산의 첫 구매자로 나서겠다는 의지가 드러났다.",
+      "lineEn": "Today, major economic schedules were announced. An NSC meeting was held, with economic agencies fully mobilized to discuss economic issues between South Korea and the U.S. Kim Jong-un showed interest in China's regional economic development by visiting Tianjin. Economic organizations expressed approval of the budget for public supply of AI robots. Their willingness to be the first buyer of the budget was revealed.",
       "isFallback": false,
       "fallbackReason": null,
-      "degraded": true,
+      "degraded": false,
       "items": [
         {
-          "title": "이형일 \"잠재성장률 3% 실천방안 내년 경제정책방향에 담겠다\"",
-          "link": "https://www.hankyung.com/article/2026120257297",
+          "title": "[오늘의 주요일정]경제(12월4일금요일)",
+          "link": "https://www.newsis.com/view/NISX20261203_0003893477",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "“관세·반도체·쿠팡까지”… 경제부처 총출동한 ‘韓美 현안 NSC’ 개최",
+          "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/03/XM5ERVUP6NHXBGFC4HJPU263XM/",
+          "source": "조선비즈 부동산"
+        },
+        {
+          "title": "톈진 찾은 김정은, 中 지역경제 발전 관심",
+          "link": "https://www.hankyung.com/article/2026120382071",
           "source": "한국경제 경제"
         },
         {
-          "title": "[인사] 농협중앙회·농협경제지주",
-          "link": "https://www.yna.co.kr/view/AKR20261202185900030",
+          "title": "경제단체 \"AI로봇 공공보급 예산 환영…첫 구매자로 나서줘\"",
+          "link": "https://www.yna.co.kr/view/AKR20261203170300003",
           "source": "연합뉴스 경제"
-        },
-        {
-          "title": "\"청년들 취업 어쩌려고…\" 정년 65세 못 박자 경제계 '발끈'",
-          "link": "https://www.hankyung.com/article/202612024720g",
-          "source": "한국경제 경제"
-        },
-        {
-          "title": "\"PRS는 대출\"…25조 자금조달 시장 막히나",
-          "link": "https://www.hankyung.com/article/2026120254121",
-          "source": "한국경제 경제"
-        },
-        {
-          "title": "韓·대만 경제계 \"반도체·AI 협력 강화\"",
-          "link": "https://www.hankyung.com/article/2026120253831",
-          "source": "한국경제 경제"
         }
       ]
     }
