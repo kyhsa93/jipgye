@@ -11230,5 +11230,139 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 부동산: 서울 집값이 일주일 만에 급등한 반면, 군포와 수원 권선 지역에서는 가격이 하락했다. 경기북부 아파트값은 의정부가 상승했고, 고양과 파주에서는 하락했으며, 전세는 상승세를 보였다. '내 생애 재건축 될까 했는데'라는 제목의 기사에서는 지역별 분위기 변화를 다루었다. 부동산에 갇힌 노후자산 문제로 '집 부자, 현금 빈곤' 현상이 지적되고 있다. 내주에는 세종스마트시티 엘 수자인 등 9천666가구가 분양에 들어간다.\n- 금리·예금·투자상품: 주담대 금리가 7%를 넘을 수 있다는 전망이 나왔다. 미국은 다음주 연준 금리 결정을 앞두고 트럼프가 금리 인상에 반대하는 입장을 밝혔다. 미국 11월 고용 상황이 예상보다 부진한 것으로 나타나 금리 인상 압력이 줄어들 수 있다는 분석이 제기되고 있다. 국고채 금리는 하락 전환했고, 코스피는 급락하며 위험회피가 진행되고 있다. 내년 서울 집값이 하락할 수 있다는 전망이 제기되며 주담대 금리 상승에 대한 우려가 커지고 있다.\n- 증시·환율: 증시·환율: \"엔비디아 보고서 제출 연기\" 소식에 뉴욕 증시 하락, 뉴욕증시, 엔비디아 부진에 혼조 출발…나스닥 2%↓, 키옥시아 18조원 자사주 매입…美증시 ADS 상장도 '속도' +1\n- 기타 경제 소식: 전 세계 억만장자 수가 3천명을 넘어서는 성장세를 보이고 있다. 이는 부의 집중 현상이 가속화되고 있음을 보여주는 데이터다. 관련 보도는 특정 지역이 부를 가장 많이 끌어모은 곳이라고 밝혔다. 해당 지역은 부의 싹쓸이가 가장 두드러진 것으로 나타났다. 보도 내용은 부의 분포와 관련된 국제적 경향을 강조하고 있다.",
+      "en": "- Real Estate: While Seoul's housing prices sharply rose within a week, prices fell in Gunpo and Suwon Gwonseon areas. In northern Gyeonggi, apartment prices rose in Uijeongbu, fell in Goyang and Pyeongtaek, and rental prices showed an upward trend. An article titled \"I Wondered If My Lifetime Reconstruction Would Happen\" discussed changes in regional atmosphere. The issue of elderly assets trapped in real estate has been pointed out as a phenomenon of \"home-rich, cash-poor.\" Next week, 9,666 units, including Sejong Smart City El Suzain, will start sales.\n- Rates, Deposits & Investment Products: A forecast emerged that the prime rate of housing loans could exceed 7%. Ahead of the Federal Reserve's interest rate decision next week, Trump expressed opposition to raising interest rates. The employment situation in the US for November turned out to be worse than expected, prompting analysis suggesting that pressure to raise interest rates could ease. The government bond yield has turned downward, and the Kospi is sharply declining as risk aversion progresses. A forecast that housing prices in Seoul could fall next year has raised concerns over rising prime rates for housing loans.\n- Stocks & FX: Stocks & FX: \"엔비디아 보고서 제출 연기\" 소식에 뉴욕 증시 하락, 뉴욕증시, 엔비디아 부진에 혼조 출발…나스닥 2%↓, 키옥시아 18조원 자사주 매입…美증시 ADS 상장도 '속도' +1\n- Other Economic News: The number of billionaires worldwide is growing, surpassing 3,000. This data shows that the concentration of wealth is accelerating. Related reports stated that a particular region has attracted the most wealth. That region showed the most pronounced wealth accumulation. The report content emphasizes international trends related to the distribution of wealth."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "서울 집값이 일주일 만에 급등한 반면, 군포와 수원 권선 지역에서는 가격이 하락했다. 경기북부 아파트값은 의정부가 상승했고, 고양과 파주에서는 하락했으며, 전세는 상승세를 보였다. '내 생애 재건축 될까 했는데'라는 제목의 기사에서는 지역별 분위기 변화를 다루었다. 부동산에 갇힌 노후자산 문제로 '집 부자, 현금 빈곤' 현상이 지적되고 있다. 내주에는 세종스마트시티 엘 수자인 등 9천666가구가 분양에 들어간다.",
+        "lineEn": "While Seoul's housing prices sharply rose within a week, prices fell in Gunpo and Suwon Gwonseon areas. In northern Gyeonggi, apartment prices rose in Uijeongbu, fell in Goyang and Pyeongtaek, and rental prices showed an upward trend. An article titled \"I Wondered If My Lifetime Reconstruction Would Happen\" discussed changes in regional atmosphere. The issue of elderly assets trapped in real estate has been pointed out as a phenomenon of \"home-rich, cash-poor.\" Next week, 9,666 units, including Sejong Smart City El Suzain, will start sales.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "\"내 생애 재건축 될까 했는데\"…요즘 분위기 확 달라진 동네 [이슬기의 새집다오]",
+            "link": "https://www.hankyung.com/article/2026120377776",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일?",
+            "link": "https://www.mk.co.kr/news/realestate/12226792",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "부동산에 갇힌 노후자산…'집 부자, 현금 빈곤'의 덫",
+            "link": "https://www.hankyung.com/article/202611233585i",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "경기북부 아파트값 희비 '의정부↑·고양·파주↓'…전세는 '상승'",
+            "link": "https://www.newsis.com/view/NISX20261204_0003896235",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
+            "link": "https://www.yna.co.kr/view/AKR20261204140400003",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "주담대 금리가 7%를 넘을 수 있다는 전망이 나왔다. 미국은 다음주 연준 금리 결정을 앞두고 트럼프가 금리 인상에 반대하는 입장을 밝혔다. 미국 11월 고용 상황이 예상보다 부진한 것으로 나타나 금리 인상 압력이 줄어들 수 있다는 분석이 제기되고 있다. 국고채 금리는 하락 전환했고, 코스피는 급락하며 위험회피가 진행되고 있다. 내년 서울 집값이 하락할 수 있다는 전망이 제기되며 주담대 금리 상승에 대한 우려가 커지고 있다.",
+        "lineEn": "A forecast emerged that the prime rate of housing loans could exceed 7%. Ahead of the Federal Reserve's interest rate decision next week, Trump expressed opposition to raising interest rates. The employment situation in the US for November turned out to be worse than expected, prompting analysis suggesting that pressure to raise interest rates could ease. The government bond yield has turned downward, and the Kospi is sharply declining as risk aversion progresses. A forecast that housing prices in Seoul could fall next year has raised concerns over rising prime rates for housing loans.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "\"주담대 금리 7% 넘을 수도\"…내년 서울 집값 하락하나",
+            "link": "https://www.newsis.com/view/NISX20261205_0003896925",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
+            "link": "https://www.yna.co.kr/view/AKR20261205016000002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+            "link": "https://www.yna.co.kr/view/AKR20261205007500071",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
+            "link": "https://www.hankyung.com/article/2026120408851",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "국고채 금리 하락 전환…코스피 급락속 위험회피(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261204140651008",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "증시·환율: \"엔비디아 보고서 제출 연기\" 소식에 뉴욕 증시 하락, 뉴욕증시, 엔비디아 부진에 혼조 출발…나스닥 2%↓, 키옥시아 18조원 자사주 매입…美증시 ADS 상장도 '속도' +1",
+        "lineEn": "Stocks & FX: \"엔비디아 보고서 제출 연기\" 소식에 뉴욕 증시 하락, 뉴욕증시, 엔비디아 부진에 혼조 출발…나스닥 2%↓, 키옥시아 18조원 자사주 매입…美증시 ADS 상장도 '속도' +1",
+        "isFallback": true,
+        "fallbackReason": "unverified-number",
+        "degraded": false,
+        "items": [
+          {
+            "title": "\"엔비디아 보고서 제출 연기\" 소식에 뉴욕 증시 하락",
+            "link": "https://www.newsis.com/view/NISX20261205_0003896866",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "뉴욕증시, 엔비디아 부진에 혼조 출발…나스닥 2%↓",
+            "link": "https://www.newsis.com/view/NISX20261205_0003896850",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "키옥시아 18조원 자사주 매입…美증시 ADS 상장도 '속도'",
+            "link": "https://www.hankyung.com/article/2026120407691",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "[올댓차이나] 홍콩 증시, 美 반도체 수출 강화 우려에 나흘째 속락…H주 0.97%↓",
+            "link": "https://www.newsis.com/view/NISX20261204_0003896685",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "전 세계 억만장자 수가 3천명을 넘어서는 성장세를 보이고 있다. 이는 부의 집중 현상이 가속화되고 있음을 보여주는 데이터다. 관련 보도는 특정 지역이 부를 가장 많이 끌어모은 곳이라고 밝혔다. 해당 지역은 부의 싹쓸이가 가장 두드러진 것으로 나타났다. 보도 내용은 부의 분포와 관련된 국제적 경향을 강조하고 있다.",
+        "lineEn": "The number of billionaires worldwide is growing, surpassing 3,000. This data shows that the concentration of wealth is accelerating. Related reports stated that a particular region has attracted the most wealth. That region showed the most pronounced wealth accumulation. The report content emphasizes international trends related to the distribution of wealth.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "전세계 억만장자 3천명 돌파…부를 싹쓸이한 '이곳'",
+            "link": "https://www.hankyung.com/article/2026120404377",
+            "source": "한국경제 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
