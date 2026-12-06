@@ -11364,5 +11364,129 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 부동산: 이현훈 대표는 부동산 시장의 미래에 대해 빚을 내서 집을 사는 시대가 달라질 것이라고 경고했다. 서울 집값은 95주 만에 하락하며 만기 앞선 세입자들이 비상 상황에 처했다. 내년 개포·은마 지역에서는 6000가구가 이주할 예정으로 강남 전세시장이 긴장하고 있다. 경제학자는 새 아파트 입주까지 10년이 걸릴 수 있는 공급 공백을 경고했다. 내년 서울 전세 만기 물량은 3만4483건이며, 재계약 시 1억7250만원 더 지출해야 한다.\n- 금리·예금·투자상품: 은행 정기예금 금리가 상승하면서 연 4%대 상품이 속속 등장했다. 2억원을 넣어도 고금리가 제공되는 파킹통장이 주목받고 있다. 양자컴퓨팅과 미국 금리 인상 우려로 인해 알트코인 시장이 급락했다. 저축은행의 실적은 증시 조정으로 인해 상위 10곳의 3분기 순익이 73% 감소했다. 증시 안정과 개혁 투트랙 전략이 본격화되며 증안펀드 출자사에 대한 규제 완화가 고심되고 있다.\n- 기타 경제 소식: NH농협금융은 소상공인을 대상으로 2조3천725억원 규모의 보증부 대출을 공급했다. 한국은행은 내년 한국 경제 성장률을 4.1%로 전망했다. 노무라는 내년 한국 경제 성장률을 2.9%로 예측했다. 두 기관의 전망은 서로 다르게 나타났다. 오늘 발표된 소식들은 경제 관련 다양한 주제를 다루고 있다.\n- 증시·환율: 오픈AI발 악재로 인해 코스피가 하락세를 보이고 있다.",
+      "en": "- Real Estate: Lee Hyun-hoon warned that the era of buying homes by taking on debt will change in the future of the real estate market. Seoul housing prices fell for the first time in 95 weeks, putting tenants facing lease expirations in a crisis. Next year, 6,000 households are expected to relocate from Gaepo and Eunma areas, causing tension in the Gangnam rental market. Economists warned of a supply gap that could last up to 10 years until new apartment units are completed. The number of lease expirations in Seoul next year will be 30,0004483, and tenants will have to pay an additional 172,500,000 won if they renew their leases.\n- Rates, Deposits & Investment Products: With the rise in bank time deposit interest rates, products offering annual returns of over 4% have been emerging. A parking account offering high interest rates has drawn attention, even with deposits of 200,000,000 won. The altcoin market has sharply declined due to concerns over quantum computing and rising U.S. interest rates. The performance of savings banks has suffered, with the top 10 institutions' third-quarter profits decreasing by 73% due to market adjustments. As the stock market stabilizes and the two-track reform strategy is fully implemented, there is careful consideration regarding easing regulations on investment companies of the Korea Stability Fund.\n- Other Economic News: NH Nonghyup Financial provided a guaranteed loan of 2,372,500,000,000 won to small business owners. The Bank of Korea forecasts Korea's economic growth rate for next year at 4.1%. Nomura predicts Korea's economic growth rate for next year at 2.9%. The forecasts from the two institutions differ. The news announced today covers various economic topics.\n- Stocks & FX: The KOSPI is showing a downward trend due to the adverse effects from OpenAI."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "이현훈 대표는 부동산 시장의 미래에 대해 빚을 내서 집을 사는 시대가 달라질 것이라고 경고했다. 서울 집값은 95주 만에 하락하며 만기 앞선 세입자들이 비상 상황에 처했다. 내년 개포·은마 지역에서는 6000가구가 이주할 예정으로 강남 전세시장이 긴장하고 있다. 경제학자는 새 아파트 입주까지 10년이 걸릴 수 있는 공급 공백을 경고했다. 내년 서울 전세 만기 물량은 3만4483건이며, 재계약 시 1억7250만원 더 지출해야 한다.",
+        "lineEn": "Lee Hyun-hoon warned that the era of buying homes by taking on debt will change in the future of the real estate market. Seoul housing prices fell for the first time in 95 weeks, putting tenants facing lease expirations in a crisis. Next year, 6,000 households are expected to relocate from Gaepo and Eunma areas, causing tension in the Gangnam rental market. Economists warned of a supply gap that could last up to 10 years until new apartment units are completed. The number of lease expirations in Seoul next year will be 30,0004483, and tenants will have to pay an additional 172,500,000 won if they renew their leases.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "\"빚내서 집 사는 시대 달라진다\"…이현훈 대표가 경고한 부동산의 미래",
+            "link": "https://www.newsis.com/view/NISX20261206_0003897277",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "서울 집값 95주만에 꺾였다…만기 앞둔 세입자 '비상' [이송렬의 부동산한입]",
+            "link": "https://www.hankyung.com/article/2026120250146",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "내년 개포·은마 6000가구 이주 예고… 강남 전세시장 긴장",
+            "link": "https://www.mk.co.kr/news/realestate/12227050",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "\"새 아파트 입주까지 10년 걸린다\"…경제학자가 경고한 공급 공백",
+            "link": "https://www.newsis.com/view/NISX20261206_0003897375",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "내년 서울 전세 만기 3만4483건… 재계약시 1억7250만원 더 든다",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/06/L7AEXYAU6VAXTA42A34VO5DBFQ/",
+            "source": "조선비즈 부동산"
+          }
+        ]
+      },
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "은행 정기예금 금리가 상승하면서 연 4%대 상품이 속속 등장했다. 2억원을 넣어도 고금리가 제공되는 파킹통장이 주목받고 있다. 양자컴퓨팅과 미국 금리 인상 우려로 인해 알트코인 시장이 급락했다. 저축은행의 실적은 증시 조정으로 인해 상위 10곳의 3분기 순익이 73% 감소했다. 증시 안정과 개혁 투트랙 전략이 본격화되며 증안펀드 출자사에 대한 규제 완화가 고심되고 있다.",
+        "lineEn": "With the rise in bank time deposit interest rates, products offering annual returns of over 4% have been emerging. A parking account offering high interest rates has drawn attention, even with deposits of 200,000,000 won. The altcoin market has sharply declined due to concerns over quantum computing and rising U.S. interest rates. The performance of savings banks has suffered, with the top 10 institutions' third-quarter profits decreasing by 73% due to market adjustments. As the stock market stabilizes and the two-track reform strategy is fully implemented, there is careful consideration regarding easing regulations on investment companies of the Korea Stability Fund.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
+            "link": "https://www.yna.co.kr/view/AKR20261205042600002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "이자 쏠쏠하네…2억원 넣어도 고금리 주는 파킹통장",
+            "link": "https://www.hankyung.com/article/202612040537i",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "양자컴퓨팅·美금리 인상 우려에 알트코인 급락…추가 하락 가능성",
+            "link": "https://www.hankyung.com/article/202612040340i",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "증시 조정에 저축은행 실적 급랭…상위 10곳 3분기 순익 73%↓",
+            "link": "https://www.yna.co.kr/view/AKR20261205043100002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "증시 안정·개혁 투트랙 본격화…증안펀드 출자사 규제완화 고심",
+            "link": "https://www.yna.co.kr/view/AKR20261205047900002",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "NH농협금융은 소상공인을 대상으로 2조3천725억원 규모의 보증부 대출을 공급했다. 한국은행은 내년 한국 경제 성장률을 4.1%로 전망했다. 노무라는 내년 한국 경제 성장률을 2.9%로 예측했다. 두 기관의 전망은 서로 다르게 나타났다. 오늘 발표된 소식들은 경제 관련 다양한 주제를 다루고 있다.",
+        "lineEn": "NH Nonghyup Financial provided a guaranteed loan of 2,372,500,000,000 won to small business owners. The Bank of Korea forecasts Korea's economic growth rate for next year at 4.1%. Nomura predicts Korea's economic growth rate for next year at 2.9%. The forecasts from the two institutions differ. The news announced today covers various economic topics.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "NH농협금융, 소상공인에 2조3천725억원 보증부 대출 공급",
+            "link": "https://www.yna.co.kr/view/AKR20261206014700002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+            "link": "https://www.yna.co.kr/view/AKR20261205040600002",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "오픈AI발 악재로 인해 코스피가 하락세를 보이고 있다.",
+        "lineEn": "The KOSPI is showing a downward trend due to the adverse effects from OpenAI.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
+            "link": "https://www.yna.co.kr/view/AKR20261205028400008",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
