@@ -11488,5 +11488,139 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 금리·예금·투자상품: 10대 그룹사 중 9곳이 올해 회사채를 순상환하며 금리 상승으로 인한 조달 부담을 느끼고 있다. 국고채 금리는 대체로 하락하며 3년물이 장중 연 3.738%를 기록했다. 일본은행은 기준금리를 연 1.50%로 인상 방침을 발표하며 31년 만에 최고 수준을 기록했다. 주간 뉴욕증시는 연준 기준금리와 CPI, AI 실적에 주목하며 산타랠리의 분수령이 될 것으로 보인다. 각 기사는 별개의 사실을 다루고 있으며, 구체적인 수치와 내용만을 기반으로 작성되었다.\n- 기타 경제 소식: 국힘은 대출 총량제의 법적 근거가 없음을 강조하며 '내집 마련' 권리 보호를 약속했다. 한국경제은 내년 한국 경제 성장률을 3.9%로 전망했으며, 반도체 제외 시 1.6% 성장이 예상된다고 분석했다. LG엔솔은 전 세계 공장이 멈춰선 사태로 하루 200억 원의 손실을 입을 것으로 보인다. 각 기사는 서로 다른 주제를 다루고 있으며, 법적 논란, 경제 전망, 기업 피해로 나뉜다. 오늘의 뉴스는 경제 정책, 성장 전망, 기업 실적에 대한 다양한 관점을 보여준다.\n- 부동산: 11월 아파트 경매는 올해 최다를 기록했으며, 서울 응찰자는 4년 만에 최저 수준을 보였다. 11월 서울 아파트 상승거래 비중은 50% 아래로 떨어져 5개월 연속 감소세를 이어갔다. 용인 동일하이빌 파크밸리 2단지 견본주택은 1만명이 방문하는 등 높은 관심을 받았다. 서울에서 아파트를 처음 사는 ‘생애최초’ 매수 비중은 역대 최대를 기록했다. 서울 아파트 상승거래 비중은 48.9%로, 6개월 만에 50%를 하회했다.\n- 증시·환율: 중국 증시는 오늘 하락 출발했다. 상하이지수는 0.35% 하락했다. 미국 증시는 오늘부터 23시간 거래가 시작됐다. 미국 증시에서는 초대형 IPO가 진행되고 있다. 자사주 매입은 급격히 감소하는 것으로 나타났다.",
+      "en": "- Rates, Deposits & Investment Products: Nine out of the 10 affiliated companies are repaying corporate bonds this year, feeling the burden of raising funds due to rising interest rates. The government bond interest rate has generally fallen, with the 3-year bond reaching 3.738% during the day. The Bank of Japan announced a plan to raise the benchmark interest rate to 1.50%, recording the highest level in 31 years. The weekly New York stock market is expected to be a turning point for the Santa rally, focusing on the Fed's benchmark interest rate, CPI, and AI performance. Each article covers separate facts and is based only on specific figures and content.\n- Other Economic News: The People Power Party emphasized that there is no legal basis for the loan cap, and promised to protect the \"right to own a home.\" The Korea Economic Daily forecasts that South Korea's economic growth rate next year will be 3.9%, and analyzes that growth is expected to be 1.6% if semiconductors are excluded. LG Energy Solution is expected to suffer losses of 20,000,000,000 won per day due to a situation where all its global factories have stopped operating. Each article covers different topics, divided into legal controversy, economic forecasts, and corporate losses. Today's news presents various perspectives on economic policy, growth forecasts, and corporate performance.\n- Real Estate: The November apartment auction set a record for the highest number this year, and the number of bidders in Seoul reached its lowest level in four years. The proportion of rising apartment transactions in Seoul fell below 50%, continuing its declining trend for the fifth consecutive month. The model homes of the Dongil Haebill Park Valley 2nd Phase in Yongin attracted high interest, with 10,000 visitors. The proportion of first-time buyers purchasing apartments in Seoul reached a record high. The proportion of rising apartment transactions in Seoul was 48.9%, falling below 50% for the first time in six months.\n- Stocks & FX: China's stock market opened lower today. The Shanghai index fell 0.35%. The U.S. stock market began trading for 23 hours starting today. A large-scale IPO is underway in the U.S. stock market. Share repurchases have sharply decreased."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "10대 그룹사 중 9곳이 올해 회사채를 순상환하며 금리 상승으로 인한 조달 부담을 느끼고 있다. 국고채 금리는 대체로 하락하며 3년물이 장중 연 3.738%를 기록했다. 일본은행은 기준금리를 연 1.50%로 인상 방침을 발표하며 31년 만에 최고 수준을 기록했다. 주간 뉴욕증시는 연준 기준금리와 CPI, AI 실적에 주목하며 산타랠리의 분수령이 될 것으로 보인다. 각 기사는 별개의 사실을 다루고 있으며, 구체적인 수치와 내용만을 기반으로 작성되었다.",
+        "lineEn": "Nine out of the 10 affiliated companies are repaying corporate bonds this year, feeling the burden of raising funds due to rising interest rates. The government bond interest rate has generally fallen, with the 3-year bond reaching 3.738% during the day. The Bank of Japan announced a plan to raise the benchmark interest rate to 1.50%, recording the highest level in 31 years. The weekly New York stock market is expected to be a turning point for the Santa rally, focusing on the Fed's benchmark interest rate, CPI, and AI performance. Each article covers separate facts and is based only on specific figures and content.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
+            "link": "https://www.yna.co.kr/view/AKR20261207083700008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "국고채 금리 대체로 하락…3년물 장중 연 3.738%",
+            "link": "https://www.yna.co.kr/view/AKR20261207080500008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "일본은행, 기준금리 연 1.50%로 인상 방침…31년 만에 최고 수준",
+            "link": "https://www.newsis.com/view/NISX20261207_0003897970",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
+            "link": "https://www.newsis.com/view/NISX20261207_0003897986",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "국힘은 대출 총량제의 법적 근거가 없음을 강조하며 '내집 마련' 권리 보호를 약속했다. 한국경제은 내년 한국 경제 성장률을 3.9%로 전망했으며, 반도체 제외 시 1.6% 성장이 예상된다고 분석했다. LG엔솔은 전 세계 공장이 멈춰선 사태로 하루 200억 원의 손실을 입을 것으로 보인다. 각 기사는 서로 다른 주제를 다루고 있으며, 법적 논란, 경제 전망, 기업 피해로 나뉜다. 오늘의 뉴스는 경제 정책, 성장 전망, 기업 실적에 대한 다양한 관점을 보여준다.",
+        "lineEn": "The People Power Party emphasized that there is no legal basis for the loan cap, and promised to protect the \"right to own a home.\" The Korea Economic Daily forecasts that South Korea's economic growth rate next year will be 3.9%, and analyzes that growth is expected to be 1.6% if semiconductors are excluded. LG Energy Solution is expected to suffer losses of 20,000,000,000 won per day due to a situation where all its global factories have stopped operating. Each article covers different topics, divided into legal controversy, economic forecasts, and corporate losses. Today's news presents various perspectives on economic policy, growth forecasts, and corporate performance.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "국힘 \"대출 총량제 법적 근거 없어…'내집 마련' 권리 지킬 것\"",
+            "link": "https://www.yna.co.kr/view/AKR20261207077800001",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 제외시 1.6%\"(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261206026301003",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "전세계 공장 멈춘 LG엔솔, 하루 200억 날릴 판…'초유의 사태'",
+            "link": "https://www.hankyung.com/article/202612073631g",
+            "source": "한국경제 경제"
+          }
+        ]
+      },
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "11월 아파트 경매는 올해 최다를 기록했으며, 서울 응찰자는 4년 만에 최저 수준을 보였다. 11월 서울 아파트 상승거래 비중은 50% 아래로 떨어져 5개월 연속 감소세를 이어갔다. 용인 동일하이빌 파크밸리 2단지 견본주택은 1만명이 방문하는 등 높은 관심을 받았다. 서울에서 아파트를 처음 사는 ‘생애최초’ 매수 비중은 역대 최대를 기록했다. 서울 아파트 상승거래 비중은 48.9%로, 6개월 만에 50%를 하회했다.",
+        "lineEn": "The November apartment auction set a record for the highest number this year, and the number of bidders in Seoul reached its lowest level in four years. The proportion of rising apartment transactions in Seoul fell below 50%, continuing its declining trend for the fifth consecutive month. The model homes of the Dongil Haebill Park Valley 2nd Phase in Yongin attracted high interest, with 10,000 visitors. The proportion of first-time buyers purchasing apartments in Seoul reached a record high. The proportion of rising apartment transactions in Seoul was 48.9%, falling below 50% for the first time in six months.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "11월 아파트 경매 올해 최다 … 서울 응찰자는 4년 만에 최저",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/07/ZMY7IVCJANE3NNJBLNCLAR46BE/",
+            "source": "조선비즈 부동산"
+          },
+          {
+            "title": "11월 서울 아파트 상승거래 비중 절반 아래로...5개월 연속 감소",
+            "link": "https://www.mk.co.kr/news/realestate/12227574",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "용인 동일하이빌 파크밸리 2단지 견본주택 1만명 방문",
+            "link": "https://www.newsis.com/view/NISX20261207_0003898341",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "대통령은 집 팔고, 무주택자는 집 사고…서울 매수 ‘생애최초’ 비중 역대 최대",
+            "link": "https://www.mk.co.kr/news/realestate/12227540",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "서울 아파트 상승거래 비중 48.9%…6개월 만에 50% 하회",
+            "link": "https://www.newsis.com/view/NISX20261207_0003898287",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "중국 증시는 오늘 하락 출발했다. 상하이지수는 0.35% 하락했다. 미국 증시는 오늘부터 23시간 거래가 시작됐다. 미국 증시에서는 초대형 IPO가 진행되고 있다. 자사주 매입은 급격히 감소하는 것으로 나타났다.",
+        "lineEn": "China's stock market opened lower today. The Shanghai index fell 0.35%. The U.S. stock market began trading for 23 hours starting today. A large-scale IPO is underway in the U.S. stock market. Share repurchases have sharply decreased.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "[올댓차이나] 중국 증시 하락 출발…상하이지수 0.35%↓",
+            "link": "https://www.newsis.com/view/NISX20261207_0003898355",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "美증시 밤낮없이 거래한다…오늘부터 '23시간 거래' 개막",
+            "link": "https://www.newsis.com/view/NISX20261207_0003898051",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "초대형 IPO에 자사주 매입도 급감…美 증시 주식 공급 과잉 경고",
+            "link": "https://www.hankyung.com/article/202612072901i",
+            "source": "한국경제 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
