@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:54:11.252Z",
+  "updatedAt": "2026-12-07T04:12:31.623Z",
   "periods": [
     "202610",
     "202611",
@@ -9,7 +9,7 @@
     {
       "min10k": 0,
       "max10k": 30000,
-      "count": 588,
+      "count": 587,
       "districts": [
         {
           "name": "동대문구",
@@ -29,7 +29,7 @@
         },
         {
           "name": "구로구",
-          "count": 31
+          "count": 29
         }
       ],
       "deals": [
@@ -42,17 +42,6 @@
           "amount10k": 16000,
           "date": "2026-12-01",
           "buildYear": 2013,
-          "direct": false
-        },
-        {
-          "district": "구로구",
-          "dong": "오류동",
-          "apt": "썬앤빌",
-          "area": 14.06,
-          "floor": 11,
-          "amount10k": 7300,
-          "date": "2026-12-01",
-          "buildYear": 2014,
           "direct": false
         },
         {
@@ -164,10 +153,21 @@
           "date": "2026-11-27",
           "buildYear": 2012,
           "direct": false
+        },
+        {
+          "district": "동대문구",
+          "dong": "답십리동",
+          "apt": "청계푸르지오시티",
+          "area": 18.92,
+          "floor": 17,
+          "amount10k": 12000,
+          "date": "2026-11-27",
+          "buildYear": 2015,
+          "direct": false
         }
       ],
       "facts": {
-        "total": 588,
+        "total": 587,
         "span": {
           "min": {
             "district": "강북구",
@@ -190,14 +190,14 @@
           "max": 90
         },
         "smallHeavy": {
-          "share": 0.9931972789115646
+          "share": 0.9931856899488927
         },
         "fresh": {
-          "share": 0.6156462585034014,
+          "share": 0.616695059625213,
           "years": 5
         },
         "directHeavy": {
-          "share": 0.6394557823129252
+          "share": 0.6405451448040886
         }
       },
       "direct": 376
