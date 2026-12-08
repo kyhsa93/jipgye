@@ -11622,5 +11622,144 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 금리·예금·투자상품: 국고채 금리가 외인의 순매수와 내년 발행 비중 대기로 하락했다. 3년물 국고채 금리는 연 3.682%로 일제히 하락했다. 금리 인상으로 인해 자금 조달 부담이 커졌다. 아파트 분양 전망은 금리 상승으로 악화되고 있다. 이는 자금 조달 비용 증가로 인한 영향이다.\n- 증시·환율: 중국 증시는 상하이지수가 1.08% 상승하며 상승 마감했다. 원/달러 환율은 5.8원 오른 1,320.2원으로 마감되며 미국 FOMC에 대한 경계감이 나타났다. 코스피는 하락세를 끊어냈지만 외인 순매도가 지속되며 거래대금은 최저 수준을 기록했다. 일본 증시는 혼조세를 보이며 닛케이지수가 3거래일 만에 6만선을 회복했다. 외신들은 미국 증시 야간장 첫 날이 잠잠했지만 아시아 수요가 늘어난 것으로 보고했다.\n- 부동산: 아파트와 오피스텔을 물려받은 10명 중 7명은 50대 이상 고령층이다. 의정부시는 아이파크현대산업개발과 공동주택 건설 상생 협약을 체결했다. 서울의 아파트 매매가에 대해 엇갈린 통계가 발표되며 시장 혼란을 빚고 있다. 서울 전셋값은 2022년 전고점을 돌파하며 내년 전세시장 불안을 예고하고 있다. 서천특화시장은 화재 아픔을 딛고 재건축 사업을 시작하는 첫 삽을 떴다.\n- 기타 경제 소식: 해외경제정보드림 포털 연 방문자 2천만명 돌파, 하나은행-경기도경제과학진흥원이 외국인투자기업 퇴직연금 지원, 일본 경제 4분기 만에 역성장하며 3분기 GDP 연율 0.8%↓.",
+      "en": "- Rates, Deposits & Investment Products: The government bond rate fell due to foreign investors' net purchases and anticipation of next year's issuance ratio. The 3-year government bond rate fell uniformly to 3.682% annually. The burden of raising funds has increased due to the interest rate hike. The outlook for apartment pre-sales is worsening due to rising interest rates. This is due to the impact of increased funding costs.\n- Stocks & FX: China's stock market closed higher, with the Shanghai index rising 1.08%. The won/dollar exchange rate closed at 1,320.2 won, up 5.8 won, showing caution ahead of the U.S. FOMC. The KOSPI broke its downward trend, but continued foreign institutional selling led to the lowest trading volume. Japan's stock market showed a mixed performance, with the Nikkei index recovering to the 60,000 level for the first time in three trading days. Foreign media reported that the first day of U.S. overnight trading was quiet, but Asian demand increased.\n- Real Estate: Of the 10 people who inherited apartments and office hotels, 7 are over the age of 50. The city of Uijeongbu signed a joint venture agreement for the construction of residential buildings with Aipark Hyundai Industrial Development. Contradictory statistics on apartment sales prices in Seoul have been released, causing market confusion. Seoul's rental prices have surpassed the previous high of 2022, signaling uncertainty in the rental market next year. Seocheon's specialized market has taken its first step in starting a reconstruction project after overcoming the pain of a fire.\n- Other Economic News: Overseas Economic Information Dream Portal hits 20,000,000 visitors, Hana Bank and Gyeonggi Economic Science Promotion Institute support foreign-invested companies' pension plans, Japan's economy records a reversal in growth for the first time in four quarters, with Q3 GDP annual rate down 0.8%."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "국고채 금리가 외인의 순매수와 내년 발행 비중 대기로 하락했다. 3년물 국고채 금리는 연 3.682%로 일제히 하락했다. 금리 인상으로 인해 자금 조달 부담이 커졌다. 아파트 분양 전망은 금리 상승으로 악화되고 있다. 이는 자금 조달 비용 증가로 인한 영향이다.",
+        "lineEn": "The government bond rate fell due to foreign investors' net purchases and anticipation of next year's issuance ratio. The 3-year government bond rate fell uniformly to 3.682% annually. The burden of raising funds has increased due to the interest rate hike. The outlook for apartment pre-sales is worsening due to rising interest rates. This is due to the impact of increased funding costs.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "국고채 금리, 외인 순매수·내년 발행 비중 대기에 하락(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261208153151008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "국고채 금리 일제히 하락…3년물 연 3.682%",
+            "link": "https://www.yna.co.kr/view/AKR20261208153100008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "금리 인상에 자금 조달 부담 커져…아파트 분양전망 악화",
+            "link": "https://www.newsis.com/view/NISX20261208_0003899669",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "중국 증시는 상하이지수가 1.08% 상승하며 상승 마감했다. 원/달러 환율은 5.8원 오른 1,320.2원으로 마감되며 미국 FOMC에 대한 경계감이 나타났다. 코스피는 하락세를 끊어냈지만 외인 순매도가 지속되며 거래대금은 최저 수준을 기록했다. 일본 증시는 혼조세를 보이며 닛케이지수가 3거래일 만에 6만선을 회복했다. 외신들은 미국 증시 야간장 첫 날이 잠잠했지만 아시아 수요가 늘어난 것으로 보고했다.",
+        "lineEn": "China's stock market closed higher, with the Shanghai index rising 1.08%. The won/dollar exchange rate closed at 1,320.2 won, up 5.8 won, showing caution ahead of the U.S. FOMC. The KOSPI broke its downward trend, but continued foreign institutional selling led to the lowest trading volume. Japan's stock market showed a mixed performance, with the Nikkei index recovering to the 60,000 level for the first time in three trading days. Foreign media reported that the first day of U.S. overnight trading was quiet, but Asian demand increased.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "[올댓차이나] 중국 증시 상승 마감…상하이지수 1.08%↑",
+            "link": "https://www.newsis.com/view/NISX20261208_0003900760",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+            "link": "https://www.yna.co.kr/view/AKR20261208144400002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "코스피 하락세 끊어냈지만…외인 순매도 지속·거래대금 '바닥'",
+            "link": "https://www.yna.co.kr/view/AKR20261208146600008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "日증시 혼조 마감…닛케이지수 3거래일 만에 6만선 회복",
+            "link": "https://www.newsis.com/view/NISX20261208_0003900557",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "외신들 \"美증시 야간장 첫 날 잠잠…亞 수요 늘었지만 유동성 과제\"",
+            "link": "https://www.newsis.com/view/NISX20261208_0003899742",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "아파트와 오피스텔을 물려받은 10명 중 7명은 50대 이상 고령층이다. 의정부시는 아이파크현대산업개발과 공동주택 건설 상생 협약을 체결했다. 서울의 아파트 매매가에 대해 엇갈린 통계가 발표되며 시장 혼란을 빚고 있다. 서울 전셋값은 2022년 전고점을 돌파하며 내년 전세시장 불안을 예고하고 있다. 서천특화시장은 화재 아픔을 딛고 재건축 사업을 시작하는 첫 삽을 떴다.",
+        "lineEn": "Of the 10 people who inherited apartments and office hotels, 7 are over the age of 50. The city of Uijeongbu signed a joint venture agreement for the construction of residential buildings with Aipark Hyundai Industrial Development. Contradictory statistics on apartment sales prices in Seoul have been released, causing market confusion. Seoul's rental prices have surpassed the previous high of 2022, signaling uncertainty in the rental market next year. Seocheon's specialized market has taken its first step in starting a reconstruction project after overcoming the pain of a fire.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "아파트·오피스텔 물려받은 10명 중 7명은 50대 이상 고령층",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/08/WZ7QSH3AVVET5JNJMJA4V7EVWE/",
+            "source": "조선비즈 부동산"
+          },
+          {
+            "title": "의정부시, 아이파크현대산업개발과 공동주택 건설 상생 협약",
+            "link": "https://www.yna.co.kr/view/AKR20261208140000060",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "“지금 아파트값 떨어졌어요? 올라갔어요?”…엇갈린 서울 매매가 통계 왜",
+            "link": "https://www.mk.co.kr/news/realestate/12228884",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "서울 전셋값 2022년 전고점 돌파…내년 전세시장 더 불안",
+            "link": "https://www.newsis.com/view/NISX20261208_0003900319",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "화재 아픔 딛고 새 희망 꽃피운다…서천특화시장 재건축 첫 삽",
+            "link": "https://www.yna.co.kr/view/AKR20261208062800063",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "해외경제정보드림 포털 연 방문자 2천만명 돌파, 하나은행-경기도경제과학진흥원이 외국인투자기업 퇴직연금 지원, 일본 경제 4분기 만에 역성장하며 3분기 GDP 연율 0.8%↓.",
+        "lineEn": "Overseas Economic Information Dream Portal hits 20,000,000 visitors, Hana Bank and Gyeonggi Economic Science Promotion Institute support foreign-invested companies' pension plans, Japan's economy records a reversal in growth for the first time in four quarters, with Q3 GDP annual rate down 0.8%.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "[게시판] 해외경제정보드림 포털 연 방문자 2천만명 돌파",
+            "link": "https://www.yna.co.kr/view/AKR20261208134100003",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "[게시판] 하나은행-경기도경제과학진흥원, 외국인투자기업 퇴직연금 지원",
+            "link": "https://www.yna.co.kr/view/AKR20261208121500002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "일본 경제 4분기 만에 역성장…3분기 GDP 연율 0.8%↓",
+            "link": "https://www.newsis.com/view/NISX20261208_0003899754",
+            "source": "뉴시스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
