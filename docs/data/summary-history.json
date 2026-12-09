@@ -11761,5 +11761,117 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 증시·환율: 일본 증시가 반도체주 약세로 인해 일제히 하락했고, 원/달러 환율은 1,319.9원으로 내려갔으며, 고환율 효과가 빠지는 수출이 내년에도 1조 넘을지 주목받고 있다.\n- 부동산: 서울의 특정 지역에서 집값 상승률이 강남이나 분당보다 두 배 이상 높은 것으로 나타났다. 부동산원은 집값 담합과 허위 매물 대응을 위해 지자체와 업무 기준을 공유하기로 했다. 소형 아파트 청약 경쟁률은 평균의 2.8배에 달하는 것으로 조사됐다. 세종 스마트시티와 부산 센텀시티에 브랜드 아파트가 집중적으로 공급될 예정이다. 트리븐 가흥은 영주에 29층 규모의 전매제한 없는 새 아파트를 공급한다.\n- 금리·예금·투자상품: 투자자들은 물가가 지속적으로 하락하지 않자 주요국이 2029년까지 고금리를 유지할 것이라고 예측하고 있다. 원/달러 환율은 미국 금리 결정을 앞두고 1,319.9원으로 소폭 하락했다. '트럼프 측근'인 하프 보좌관은 연준 이사들에게 금리 인하를 요구하는 서한을 보냈다. 미국 증시는 금리와 AI 관련 악재로 인해 2018년 12월 폭락장이 재연될 수 있다는 우려를 낳고 있다. 국고채 금리는 3년물이 장중 연 3.683%까지 상승했다.",
+      "en": "- Stocks & FX: Japan's stock market fell sharply due to weakness in semiconductor stocks, the won/dollar exchange rate dropped to 1,319.9 won, and exports, which are expected to exceed 1,000,000,000,000 even next year as the high exchange rate effect fades, are drawing attention.\n- Real Estate: In certain areas of Seoul, the rate of increase in housing prices was more than twice as high as in Gangnam or Bundang. The Korea Real Estate Agency decided to share operational standards with local governments to address housing price collusion and false listings. The subscription competition rate for small apartments was found to be 2.8 times the average. Brand apartments are expected to be concentratedly supplied in Sejong Smart City and Busan Centum City. Trevan Gahyeong will supply a new apartment with no resale restrictions in Yongju, consisting of 29 floors.\n- Rates, Deposits & Investment Products: Investors are predicting that major countries will maintain high interest rates until 2029, as inflation has not continued to fall. The won/dollar exchange rate slightly declined to 1,319.9 won ahead of the U.S. interest rate decision. Halper, an aide close to Trump, sent a letter to Federal Reserve directors demanding a rate cut. The U.S. stock market is raising concerns that the 2018 December crash could reoccur due to interest rate and AI-related bad news. The 3-year government bond yield rose to 3.683% during the day."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "일본 증시가 반도체주 약세로 인해 일제히 하락했고, 원/달러 환율은 1,319.9원으로 내려갔으며, 고환율 효과가 빠지는 수출이 내년에도 1조 넘을지 주목받고 있다.",
+        "lineEn": "Japan's stock market fell sharply due to weakness in semiconductor stocks, the won/dollar exchange rate dropped to 1,319.9 won, and exports, which are expected to exceed 1,000,000,000,000 even next year as the high exchange rate effect fades, are drawing attention.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "日증시 일제히 하락…반도체주 약세에 닛케이 1.1%↓",
+            "link": "https://www.newsis.com/view/NISX20261209_0003902195",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "1559원→1310원대…'고환율 효과' 빠지는 수출, 내년에도 1조弗 넘을까",
+            "link": "https://www.newsis.com/view/NISX20261209_0003901149",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[외환] 원/달러 환율 0.3원 내린 1,319.9원(15:30 기준가)",
+            "link": "https://www.yna.co.kr/view/AKR20261209132800002",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "서울의 특정 지역에서 집값 상승률이 강남이나 분당보다 두 배 이상 높은 것으로 나타났다. 부동산원은 집값 담합과 허위 매물 대응을 위해 지자체와 업무 기준을 공유하기로 했다. 소형 아파트 청약 경쟁률은 평균의 2.8배에 달하는 것으로 조사됐다. 세종 스마트시티와 부산 센텀시티에 브랜드 아파트가 집중적으로 공급될 예정이다. 트리븐 가흥은 영주에 29층 규모의 전매제한 없는 새 아파트를 공급한다.",
+        "lineEn": "In certain areas of Seoul, the rate of increase in housing prices was more than twice as high as in Gangnam or Bundang. The Korea Real Estate Agency decided to share operational standards with local governments to address housing price collusion and false listings. The subscription competition rate for small apartments was found to be 2.8 times the average. Brand apartments are expected to be concentratedly supplied in Sejong Smart City and Busan Centum City. Trevan Gahyeong will supply a new apartment with no resale restrictions in Yongju, consisting of 29 floors.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "“강남도 분당도 아닌데”…서울 집값 상승률 두 배 넘어선 ‘이 동네’",
+            "link": "https://www.mk.co.kr/news/realestate/12230034",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "집값 담합·허위 매물 대응…부동산원, 지자체 업무 기준 공유",
+            "link": "https://www.newsis.com/view/NISX20261209_0003902201",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "자금 부담에 '작은 집' 선호…소형 아파트 청약 경쟁률 평균의 2.8배",
+            "link": "https://www.newsis.com/view/NISX20261209_0003902183",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "세종 스마트시티·부산 센텀시티에 '브랜드 아파트' 쏟아진다",
+            "link": "https://www.hankyung.com/article/2026120983931",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "트리븐 가흥, 영주에 29층 새 아파트…전매제한 없어",
+            "link": "https://www.hankyung.com/article/2026120984011",
+            "source": "한국경제 부동산"
+          }
+        ]
+      },
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "투자자들은 물가가 지속적으로 하락하지 않자 주요국이 2029년까지 고금리를 유지할 것이라고 예측하고 있다. 원/달러 환율은 미국 금리 결정을 앞두고 1,319.9원으로 소폭 하락했다. '트럼프 측근'인 하프 보좌관은 연준 이사들에게 금리 인하를 요구하는 서한을 보냈다. 미국 증시는 금리와 AI 관련 악재로 인해 2018년 12월 폭락장이 재연될 수 있다는 우려를 낳고 있다. 국고채 금리는 3년물이 장중 연 3.683%까지 상승했다.",
+        "lineEn": "Investors are predicting that major countries will maintain high interest rates until 2029, as inflation has not continued to fall. The won/dollar exchange rate slightly declined to 1,319.9 won ahead of the U.S. interest rate decision. Halper, an aide close to Trump, sent a letter to Federal Reserve directors demanding a rate cut. The U.S. stock market is raising concerns that the 2018 December crash could reoccur due to interest rate and AI-related bad news. The 3-year government bond yield rose to 3.683% during the day.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "물가 안 꺾이자…투자자들 \"주요국 2029년까지 고금리\" 베팅",
+            "link": "https://www.newsis.com/view/NISX20261209_0003902147",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+            "link": "https://www.yna.co.kr/view/AKR20261209143600002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "'트럼프 측근' 하프 보좌관, 연준 이사들에 금리 인하 압박 서한",
+            "link": "https://www.newsis.com/view/NISX20261209_0003901987",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "금리·AI 악재 겹친 美증시, 2018년 12월 폭락장 재연하나",
+            "link": "https://www.newsis.com/view/NISX20261209_0003901760",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "국고채 금리 대체로 상승…3년물 장중 연 3.683%",
+            "link": "https://www.yna.co.kr/view/AKR20261209089000008",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
