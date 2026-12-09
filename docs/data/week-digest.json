@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T08:11:47.973Z",
-  "asOf": "2026-12-08",
+  "updatedAt": "2026-12-09T07:42:27.783Z",
+  "asOf": "2026-12-09",
   "trackedFrom": "2026-08-18",
   "basis": "unique-arrival-key",
   "comparable": false,
@@ -10,60 +10,60 @@
     "2026-12-02"
   ],
   "current": {
-    "from": "2026-12-02",
-    "to": "2026-12-08",
-    "sale": 834,
-    "jeonse": 1806,
-    "wolse": 1934,
-    "cancelArrived": 19,
-    "cancelDated": 9,
-    "direct": 62,
-    "directShare": 7.4,
-    "records": 182,
-    "judged": 650,
+    "from": "2026-12-03",
+    "to": "2026-12-09",
+    "sale": 991,
+    "jeonse": 2266,
+    "wolse": 2416,
+    "cancelArrived": 24,
+    "cancelDated": 12,
+    "direct": 71,
+    "directShare": 7.2,
+    "records": 210,
+    "judged": 771,
     "districts": [
       "11350",
       "11500",
-      "11200"
+      "11230"
     ],
     "months": {
       "sale": {
         "202610": 12,
-        "202611": 724,
-        "202612": 98
+        "202611": 828,
+        "202612": 151
       },
       "rent": {
         "202610": 61,
-        "202611": 1766,
-        "202612": 1913
+        "202611": 1956,
+        "202612": 2665
       }
     }
   },
   "previous": {
-    "from": "2026-11-25",
-    "to": "2026-12-01",
-    "sale": 994,
-    "jeonse": 1834,
-    "wolse": 2138,
-    "cancelArrived": 22,
-    "cancelDated": 22,
-    "direct": 76,
-    "directShare": 7.6,
-    "records": 264,
-    "judged": 771,
+    "from": "2026-11-26",
+    "to": "2026-12-02",
+    "sale": 808,
+    "jeonse": 1543,
+    "wolse": 1804,
+    "cancelArrived": 17,
+    "cancelDated": 19,
+    "direct": 70,
+    "directShare": 8.7,
+    "records": 213,
+    "judged": 622,
     "districts": [
       "11350",
       "11740",
-      "11500"
+      "11710"
     ],
     "months": {
       "sale": {
-        "202610": 166,
-        "202611": 828
+        "202610": 120,
+        "202611": 688
       },
       "rent": {
-        "202610": 463,
-        "202611": 3509
+        "202610": 382,
+        "202611": 2965
       }
     }
   }
