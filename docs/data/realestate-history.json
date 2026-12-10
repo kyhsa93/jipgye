@@ -58784,5 +58784,692 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "window": {
+      "basis": "arrival",
+      "from": "2026-12-07",
+      "to": "2026-12-10",
+      "until": "2026-12-14",
+      "weeks": 1,
+      "districtFrom": "2026-11-16",
+      "districtWeeks": 4
+    },
+    "rentContract": "신규",
+    "overall": {
+      "sale": {
+        "avgPricePerM2": 16457917.204155054,
+        "avgPricePerPyeong10k": 5441,
+        "transactionCount": 506
+      },
+      "saleNational84": {
+        "avgPricePerM2": 17110086.83980408,
+        "avgPricePerPyeong10k": 5656,
+        "transactionCount": 145
+      },
+      "jeonse": {
+        "avgDepositPerM2": 9067618.356361017,
+        "avgDepositPerPyeong10k": 2998,
+        "transactionCount": 713
+      },
+      "wolse": {
+        "avgConvertedPerPyeong10k": 3248,
+        "avgDeposit10k": 26145,
+        "avgMonthlyRent10k": 143,
+        "transactionCount": 735
+      }
+    },
+    "districts": [
+      {
+        "code": "11110",
+        "name": "종로구",
+        "sale": {
+          "avgPricePerM2": 14983919.17212173,
+          "avgPricePerPyeong10k": 4953,
+          "transactionCount": 21
+        },
+        "saleNational84": {
+          "avgPricePerM2": 14246596.316012625,
+          "avgPricePerPyeong10k": 4710,
+          "transactionCount": 6
+        },
+        "jeonse": {
+          "avgDepositPerM2": 10046445.000467457,
+          "avgDepositPerPyeong10k": 3321,
+          "transactionCount": 17
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 3677,
+          "avgDeposit10k": 19933,
+          "avgMonthlyRent10k": 122,
+          "transactionCount": 54
+        }
+      },
+      {
+        "code": "11140",
+        "name": "중구",
+        "sale": {
+          "avgPricePerM2": 19291237.164952382,
+          "avgPricePerPyeong10k": 6377,
+          "transactionCount": 32
+        },
+        "saleNational84": {
+          "avgPricePerM2": 18349933.75400476,
+          "avgPricePerPyeong10k": 6066,
+          "transactionCount": 8
+        },
+        "jeonse": {
+          "avgDepositPerM2": 10317521.28350428,
+          "avgDepositPerPyeong10k": 3411,
+          "transactionCount": 41
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 3615,
+          "avgDeposit10k": 16632,
+          "avgMonthlyRent10k": 169,
+          "transactionCount": 71
+        }
+      },
+      {
+        "code": "11170",
+        "name": "용산구",
+        "sale": {
+          "avgPricePerM2": 27711557.075181864,
+          "avgPricePerPyeong10k": 9161,
+          "transactionCount": 56
+        },
+        "saleNational84": {
+          "avgPricePerM2": 23117615.719239753,
+          "avgPricePerPyeong10k": 7642,
+          "transactionCount": 16
+        },
+        "jeonse": {
+          "avgDepositPerM2": 11114162.708783383,
+          "avgDepositPerPyeong10k": 3674,
+          "transactionCount": 73
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 3566,
+          "avgDeposit10k": 23876,
+          "avgMonthlyRent10k": 173,
+          "transactionCount": 264
+        }
+      },
+      {
+        "code": "11200",
+        "name": "성동구",
+        "sale": {
+          "avgPricePerM2": 23785994.652840454,
+          "avgPricePerPyeong10k": 7863,
+          "transactionCount": 138,
+          "concentration": {
+            "rows": 63,
+            "share": 0.4565,
+            "without": {
+              "avgPricePerPyeong10k": 8550,
+              "transactionCount": 75
+            }
+          }
+        },
+        "saleNational84": {
+          "avgPricePerM2": 20722753.2507764,
+          "avgPricePerPyeong10k": 6851,
+          "transactionCount": 22
+        },
+        "jeonse": {
+          "avgDepositPerM2": 10005322.128012968,
+          "avgDepositPerPyeong10k": 3308,
+          "transactionCount": 118
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 4183,
+          "avgDeposit10k": 29006,
+          "avgMonthlyRent10k": 263,
+          "transactionCount": 145
+        }
+      },
+      {
+        "code": "11215",
+        "name": "광진구",
+        "sale": {
+          "avgPricePerM2": 19630413.20189831,
+          "avgPricePerPyeong10k": 6489,
+          "transactionCount": 41
+        },
+        "saleNational84": {
+          "avgPricePerM2": 21193104.470711436,
+          "avgPricePerPyeong10k": 7006,
+          "transactionCount": 21
+        },
+        "jeonse": {
+          "avgDepositPerM2": 10403550.840467311,
+          "avgDepositPerPyeong10k": 3439,
+          "transactionCount": 53
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 3690,
+          "avgDeposit10k": 32444,
+          "avgMonthlyRent10k": 170,
+          "transactionCount": 95
+        }
+      },
+      {
+        "code": "11230",
+        "name": "동대문구",
+        "sale": {
+          "avgPricePerM2": 14633906.68295441,
+          "avgPricePerPyeong10k": 4838,
+          "transactionCount": 150
+        },
+        "saleNational84": {
+          "avgPricePerM2": 13321408.671912985,
+          "avgPricePerPyeong10k": 4404,
+          "transactionCount": 44
+        },
+        "jeonse": {
+          "avgDepositPerM2": 8681294.037257329,
+          "avgDepositPerPyeong10k": 2870,
+          "transactionCount": 153
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 3011,
+          "avgDeposit10k": 19641,
+          "avgMonthlyRent10k": 112,
+          "transactionCount": 169
+        }
+      },
+      {
+        "code": "11260",
+        "name": "중랑구",
+        "sale": {
+          "avgPricePerM2": 10397761.085200047,
+          "avgPricePerPyeong10k": 3437,
+          "transactionCount": 99
+        },
+        "saleNational84": {
+          "avgPricePerM2": 10303968.7068397,
+          "avgPricePerPyeong10k": 3406,
+          "transactionCount": 29
+        },
+        "jeonse": {
+          "avgDepositPerM2": 7042380.583415154,
+          "avgDepositPerPyeong10k": 2328,
+          "transactionCount": 51
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 2075,
+          "avgDeposit10k": 9906,
+          "avgMonthlyRent10k": 51,
+          "transactionCount": 165
+        }
+      },
+      {
+        "code": "11290",
+        "name": "성북구",
+        "sale": {
+          "avgPricePerM2": 13389376.296880608,
+          "avgPricePerPyeong10k": 4426,
+          "transactionCount": 166,
+          "concentration": {
+            "rows": 22,
+            "share": 0.1325,
+            "without": {
+              "avgPricePerPyeong10k": 4475,
+              "transactionCount": 144
+            }
+          }
+        },
+        "saleNational84": {
+          "avgPricePerM2": 12956191.96773421,
+          "avgPricePerPyeong10k": 4283,
+          "transactionCount": 49
+        },
+        "jeonse": {
+          "avgDepositPerM2": 8357365.793876761,
+          "avgDepositPerPyeong10k": 2763,
+          "transactionCount": 99
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 2979,
+          "avgDeposit10k": 22540,
+          "avgMonthlyRent10k": 132,
+          "transactionCount": 139
+        }
+      },
+      {
+        "code": "11305",
+        "name": "강북구",
+        "sale": {
+          "avgPricePerM2": 10898596.510466933,
+          "avgPricePerPyeong10k": 3603,
+          "transactionCount": 81
+        },
+        "saleNational84": {
+          "avgPricePerM2": 10382132.773488708,
+          "avgPricePerPyeong10k": 3432,
+          "transactionCount": 26
+        },
+        "jeonse": {
+          "avgDepositPerM2": 7428337.5749802245,
+          "avgDepositPerPyeong10k": 2456,
+          "transactionCount": 39
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 2750,
+          "avgDeposit10k": 12518,
+          "avgMonthlyRent10k": 99,
+          "transactionCount": 59
+        }
+      },
+      {
+        "code": "11320",
+        "name": "도봉구",
+        "sale": {
+          "avgPricePerM2": 8806087.213232597,
+          "avgPricePerPyeong10k": 2911,
+          "transactionCount": 115
+        },
+        "saleNational84": {
+          "avgPricePerM2": 7771178.413428772,
+          "avgPricePerPyeong10k": 2569,
+          "transactionCount": 34
+        },
+        "jeonse": {
+          "avgDepositPerM2": 5375724.195901519,
+          "avgDepositPerPyeong10k": 1777,
+          "transactionCount": 85
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 1951,
+          "avgDeposit10k": 10911,
+          "avgMonthlyRent10k": 84,
+          "transactionCount": 84
+        }
+      },
+      {
+        "code": "11350",
+        "name": "노원구",
+        "sale": {
+          "avgPricePerM2": 11704123.66552348,
+          "avgPricePerPyeong10k": 3869,
+          "transactionCount": 471
+        },
+        "saleNational84": {
+          "avgPricePerM2": 10479652.850815069,
+          "avgPricePerPyeong10k": 3464,
+          "transactionCount": 87
+        },
+        "jeonse": {
+          "avgDepositPerM2": 6935567.956903979,
+          "avgDepositPerPyeong10k": 2293,
+          "transactionCount": 213
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 2207,
+          "avgDeposit10k": 12907,
+          "avgMonthlyRent10k": 96,
+          "transactionCount": 277
+        }
+      },
+      {
+        "code": "11380",
+        "name": "은평구",
+        "sale": {
+          "avgPricePerM2": 11138008.48198592,
+          "avgPricePerPyeong10k": 3682,
+          "transactionCount": 192
+        },
+        "saleNational84": {
+          "avgPricePerM2": 11387149.92755913,
+          "avgPricePerPyeong10k": 3764,
+          "transactionCount": 69
+        },
+        "jeonse": {
+          "avgDepositPerM2": 7006221.182285668,
+          "avgDepositPerPyeong10k": 2316,
+          "transactionCount": 159
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 2690,
+          "avgDeposit10k": 16239,
+          "avgMonthlyRent10k": 110,
+          "transactionCount": 146
+        }
+      },
+      {
+        "code": "11410",
+        "name": "서대문구",
+        "sale": {
+          "avgPricePerM2": 15158102.984656027,
+          "avgPricePerPyeong10k": 5011,
+          "transactionCount": 131
+        },
+        "saleNational84": {
+          "avgPricePerM2": 14541770.047351189,
+          "avgPricePerPyeong10k": 4807,
+          "transactionCount": 50
+        },
+        "jeonse": {
+          "avgDepositPerM2": 8639371.377700904,
+          "avgDepositPerPyeong10k": 2856,
+          "transactionCount": 130
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 3012,
+          "avgDeposit10k": 23406,
+          "avgMonthlyRent10k": 133,
+          "transactionCount": 126
+        }
+      },
+      {
+        "code": "11440",
+        "name": "마포구",
+        "sale": {
+          "avgPricePerM2": 20620447.501232043,
+          "avgPricePerPyeong10k": 6817,
+          "transactionCount": 99
+        },
+        "saleNational84": {
+          "avgPricePerM2": 20129837.50925765,
+          "avgPricePerPyeong10k": 6655,
+          "transactionCount": 34
+        },
+        "jeonse": {
+          "avgDepositPerM2": 10722991.29535381,
+          "avgDepositPerPyeong10k": 3545,
+          "transactionCount": 163
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 3628,
+          "avgDeposit10k": 23480,
+          "avgMonthlyRent10k": 138,
+          "transactionCount": 325
+        }
+      },
+      {
+        "code": "11470",
+        "name": "양천구",
+        "sale": {
+          "avgPricePerM2": 17700140.22956188,
+          "avgPricePerPyeong10k": 5851,
+          "transactionCount": 129
+        },
+        "saleNational84": {
+          "avgPricePerM2": 15273491.154190345,
+          "avgPricePerPyeong10k": 5049,
+          "transactionCount": 49
+        },
+        "jeonse": {
+          "avgDepositPerM2": 8709491.718606286,
+          "avgDepositPerPyeong10k": 2879,
+          "transactionCount": 171
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 2951,
+          "avgDeposit10k": 32039,
+          "avgMonthlyRent10k": 131,
+          "transactionCount": 139
+        }
+      },
+      {
+        "code": "11500",
+        "name": "강서구",
+        "sale": {
+          "avgPricePerM2": 14623229.137617001,
+          "avgPricePerPyeong10k": 4834,
+          "transactionCount": 254
+        },
+        "saleNational84": {
+          "avgPricePerM2": 14739765.489921613,
+          "avgPricePerPyeong10k": 4873,
+          "transactionCount": 71
+        },
+        "jeonse": {
+          "avgDepositPerM2": 8039163.825058797,
+          "avgDepositPerPyeong10k": 2658,
+          "transactionCount": 224
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 2692,
+          "avgDeposit10k": 16173,
+          "avgMonthlyRent10k": 93,
+          "transactionCount": 226
+        }
+      },
+      {
+        "code": "11530",
+        "name": "구로구",
+        "sale": {
+          "avgPricePerM2": 11812159.702472374,
+          "avgPricePerPyeong10k": 3905,
+          "transactionCount": 174
+        },
+        "saleNational84": {
+          "avgPricePerM2": 11227437.314735936,
+          "avgPricePerPyeong10k": 3712,
+          "transactionCount": 46
+        },
+        "jeonse": {
+          "avgDepositPerM2": 6749939.307131418,
+          "avgDepositPerPyeong10k": 2231,
+          "transactionCount": 114
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 2225,
+          "avgDeposit10k": 11568,
+          "avgMonthlyRent10k": 81,
+          "transactionCount": 180
+        }
+      },
+      {
+        "code": "11545",
+        "name": "금천구",
+        "sale": {
+          "avgPricePerM2": 10030495.143312301,
+          "avgPricePerPyeong10k": 3316,
+          "transactionCount": 82
+        },
+        "saleNational84": {
+          "avgPricePerM2": 9278595.126339277,
+          "avgPricePerPyeong10k": 3067,
+          "transactionCount": 18
+        },
+        "jeonse": {
+          "avgDepositPerM2": 6620302.50897894,
+          "avgDepositPerPyeong10k": 2189,
+          "transactionCount": 43
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 2086,
+          "avgDeposit10k": 11302,
+          "avgMonthlyRent10k": 65,
+          "transactionCount": 76
+        }
+      },
+      {
+        "code": "11560",
+        "name": "영등포구",
+        "sale": {
+          "avgPricePerM2": 18880603.76817588,
+          "avgPricePerPyeong10k": 6242,
+          "transactionCount": 144
+        },
+        "saleNational84": {
+          "avgPricePerM2": 17724815.52545855,
+          "avgPricePerPyeong10k": 5859,
+          "transactionCount": 41
+        },
+        "jeonse": {
+          "avgDepositPerM2": 9597106.911980173,
+          "avgDepositPerPyeong10k": 3173,
+          "transactionCount": 143
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 3084,
+          "avgDeposit10k": 21398,
+          "avgMonthlyRent10k": 120,
+          "transactionCount": 165
+        }
+      },
+      {
+        "code": "11590",
+        "name": "동작구",
+        "sale": {
+          "avgPricePerM2": 19913928.959800545,
+          "avgPricePerPyeong10k": 6583,
+          "transactionCount": 70
+        },
+        "saleNational84": {
+          "avgPricePerM2": 19710690.368993934,
+          "avgPricePerPyeong10k": 6516,
+          "transactionCount": 25
+        },
+        "jeonse": {
+          "avgDepositPerM2": 9329718.690091103,
+          "avgDepositPerPyeong10k": 3084,
+          "transactionCount": 126
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 3178,
+          "avgDeposit10k": 30678,
+          "avgMonthlyRent10k": 125,
+          "transactionCount": 130
+        }
+      },
+      {
+        "code": "11620",
+        "name": "관악구",
+        "sale": {
+          "avgPricePerM2": 11790443.654092561,
+          "avgPricePerPyeong10k": 3898,
+          "transactionCount": 97
+        },
+        "saleNational84": {
+          "avgPricePerM2": 10724382.15156516,
+          "avgPricePerPyeong10k": 3545,
+          "transactionCount": 29
+        },
+        "jeonse": {
+          "avgDepositPerM2": 7369796.748324565,
+          "avgDepositPerPyeong10k": 2436,
+          "transactionCount": 70
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 2641,
+          "avgDeposit10k": 14391,
+          "avgMonthlyRent10k": 97,
+          "transactionCount": 163
+        }
+      },
+      {
+        "code": "11650",
+        "name": "서초구",
+        "sale": {
+          "avgPricePerM2": 30761463.32296277,
+          "avgPricePerPyeong10k": 10169,
+          "transactionCount": 116
+        },
+        "saleNational84": {
+          "avgPricePerM2": 41628669.796821535,
+          "avgPricePerPyeong10k": 13762,
+          "transactionCount": 43
+        },
+        "jeonse": {
+          "avgDepositPerM2": 12987596.87391765,
+          "avgDepositPerPyeong10k": 4293,
+          "transactionCount": 189
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 4330,
+          "avgDeposit10k": 45086,
+          "avgMonthlyRent10k": 246,
+          "transactionCount": 235
+        }
+      },
+      {
+        "code": "11680",
+        "name": "강남구",
+        "sale": {
+          "avgPricePerM2": 34657111.78609759,
+          "avgPricePerPyeong10k": 11457,
+          "transactionCount": 158
+        },
+        "saleNational84": {
+          "avgPricePerM2": 33969525.55840872,
+          "avgPricePerPyeong10k": 11230,
+          "transactionCount": 35
+        },
+        "jeonse": {
+          "avgDepositPerM2": 13595194.87296534,
+          "avgDepositPerPyeong10k": 4494,
+          "transactionCount": 248
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 4775,
+          "avgDeposit10k": 42933,
+          "avgMonthlyRent10k": 249,
+          "transactionCount": 336
+        }
+      },
+      {
+        "code": "11710",
+        "name": "송파구",
+        "sale": {
+          "avgPricePerM2": 27675966.353423107,
+          "avgPricePerPyeong10k": 9149,
+          "transactionCount": 202
+        },
+        "saleNational84": {
+          "avgPricePerM2": 31641951.152948543,
+          "avgPricePerPyeong10k": 10460,
+          "transactionCount": 80
+        },
+        "jeonse": {
+          "avgDepositPerM2": 12432679.462589618,
+          "avgDepositPerPyeong10k": 4110,
+          "transactionCount": 220
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 4261,
+          "avgDeposit10k": 46151,
+          "avgMonthlyRent10k": 205,
+          "transactionCount": 312
+        }
+      },
+      {
+        "code": "11740",
+        "name": "강동구",
+        "sale": {
+          "avgPricePerM2": 19235653.206841696,
+          "avgPricePerPyeong10k": 6359,
+          "transactionCount": 231,
+          "concentration": {
+            "rows": 53,
+            "share": 0.2294,
+            "without": {
+              "avgPricePerPyeong10k": 6708,
+              "transactionCount": 178
+            }
+          }
+        },
+        "saleNational84": {
+          "avgPricePerM2": 20494086.70046672,
+          "avgPricePerPyeong10k": 6775,
+          "transactionCount": 74
+        },
+        "jeonse": {
+          "avgDepositPerM2": 10038282.855620561,
+          "avgDepositPerPyeong10k": 3318,
+          "transactionCount": 207
+        },
+        "wolse": {
+          "avgConvertedPerPyeong10k": 3726,
+          "avgDeposit10k": 32426,
+          "avgMonthlyRent10k": 130,
+          "transactionCount": 228
+        }
+      }
+    ]
   }
 ]

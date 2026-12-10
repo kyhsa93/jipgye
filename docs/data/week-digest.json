@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T07:42:27.783Z",
-  "asOf": "2026-12-09",
+  "updatedAt": "2026-12-10T11:16:13.571Z",
+  "asOf": "2026-12-10",
   "trackedFrom": "2026-08-18",
   "basis": "unique-arrival-key",
   "comparable": false,
@@ -10,17 +10,17 @@
     "2026-12-02"
   ],
   "current": {
-    "from": "2026-12-03",
-    "to": "2026-12-09",
-    "sale": 991,
-    "jeonse": 2266,
-    "wolse": 2416,
-    "cancelArrived": 24,
+    "from": "2026-12-04",
+    "to": "2026-12-10",
+    "sale": 928,
+    "jeonse": 2287,
+    "wolse": 2492,
+    "cancelArrived": 20,
     "cancelDated": 12,
-    "direct": 71,
-    "directShare": 7.2,
-    "records": 210,
-    "judged": 771,
+    "direct": 47,
+    "directShare": 5.1,
+    "records": 195,
+    "judged": 734,
     "districts": [
       "11350",
       "11500",
@@ -28,42 +28,41 @@
     ],
     "months": {
       "sale": {
-        "202610": 12,
-        "202611": 828,
-        "202612": 151
+        "202611": 700,
+        "202612": 228
       },
       "rent": {
-        "202610": 61,
-        "202611": 1956,
-        "202612": 2665
+        "202611": 1651,
+        "202612": 3128
       }
     }
   },
   "previous": {
-    "from": "2026-11-26",
-    "to": "2026-12-02",
-    "sale": 808,
-    "jeonse": 1543,
-    "wolse": 1804,
-    "cancelArrived": 17,
-    "cancelDated": 19,
-    "direct": 70,
-    "directShare": 8.7,
-    "records": 213,
-    "judged": 622,
+    "from": "2026-11-27",
+    "to": "2026-12-03",
+    "sale": 857,
+    "jeonse": 1535,
+    "wolse": 1843,
+    "cancelArrived": 20,
+    "cancelDated": 21,
+    "direct": 109,
+    "directShare": 12.7,
+    "records": 204,
+    "judged": 636,
     "districts": [
       "11350",
       "11740",
-      "11710"
+      "11200"
     ],
     "months": {
       "sale": {
-        "202610": 120,
-        "202611": 688
+        "202610": 91,
+        "202611": 766
       },
       "rent": {
-        "202610": 382,
-        "202611": 2965
+        "202610": 344,
+        "202611": 2893,
+        "202612": 141
       }
     }
   }
