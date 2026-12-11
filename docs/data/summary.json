@@ -1,45 +1,119 @@
 {
-  "updatedAt": "2026-12-10T11:21:40.582Z",
+  "updatedAt": "2026-12-11T12:05:31.183Z",
   "model": "qwen3:14b",
   "summary": {
-    "ko": "- 금리·예금·투자상품: 홍콩 증시는 미국 금리 인상 영향으로 혼조를 보이며 마감했고, H주 지수는 0.30% 상승했다. 미국의 관세 압박으로 인해 증설이 불가피해졌고, 고금리 상황 속에서 대규모 자금 조달이 어려워졌다. 연준은 내년 추가 금리 인상 가능성을 시사했지만, 전문가들은 금리 향방이 물가 흐름에 달려 있다고 분석했다. 국고채 금리는 FOMC 결과와 코스피 상승 영향으로 대체로 상승했으며, 3년물 금리는 연 3.628%를 기록했다. 각 기사는 서로 다른 주제와 수치를 보여주며 경제 상황을 다각도로 전달하고 있다.\n- 부동산: 37억 하던 아파트가 31억에 팔렸고, 과천·분당·용인 집값도 떨어졌으며, 주택도시보증공사가 첫 여성 상임이사 선임했고, 분당·과천 집값도 꺾였으며, 집값도 거래량도 다틀려 정부 전망에 의문을 제기하고 있다.\n- 기타 경제 소식: 내년부터 실수요자 주담대도 '고위험 대출'로 분류될 예정이다. 신공항 배후 705만㎡ 부지에 경제자유구역 지정이 추진되고 있다. 대구시는 해당 사업을 위한 용역을 착수했다. 관련 내용은 정부와 지자체의 협의를 통해 진행되고 있다. 각 기사는 서로 다른 분야의 경제 관련 소식이다.\n- 증시·환율: 대만 증시는 미국 반도체주 급등에 따라 0.64% 상승하며 반등 마감했다. 중국 상하이지수는 0.49% 상승했으나, 증시 상승에 대한 기대감은 미흡했다. 일본 증시는 FOMC 불확실성 해소에 따라 3대 지수가 일제히 상승했다. 코스피는 미국 반도체 강세에 따라 1.7% 상승하며 5,351에 마감했다. 코스닥 지수는 1%대 상승하며 반등했다.",
-    "en": "- Rates, Deposits & Investment Products: The Hong Kong stock market closed mixed amid the impact of U.S. interest rate hikes, with the H-Share index rising 0.30%. Expansion has become unavoidable due to U.S. tariff pressures, and raising large amounts of capital has become difficult in the high-interest rate environment. The Fed hinted at the possibility of additional interest rate hikes next year, but experts analyzed that the direction of interest rates depends on inflation trends. Government bond yields generally rose due to the FOMC results and the Kospi's rise, with the 3-year yield recording 3.628% annually. Each newspaper shows different topics and figures, delivering the economic situation from multiple perspectives.\n- Real Estate: The apartment that was priced at 3,700,000,000 was sold for 3,100,000,000, and housing prices in Gwacheon, Bundang, and Yongin also fell. The Korea Housing Urban Development Corporation appointed its first female permanent director, and housing prices in Bundang and Gwacheon also dropped. Both housing prices and transaction volumes have deviated from the government's forecast, raising doubts about the government's projections.\n- Other Economic News: Starting next year, housing loans for real demanders will be classified as \"high-risk loans.\" Designation of an economic free zone is being promoted for a 7,050,000㎡ site behind the new airport. Daegu City has started a study for the project. The related content is being carried out through negotiations between the government and local government. Each article reports on different economic news.\n- Stocks & FX: Taiwan's stock market closed up 0.64% as a rebound, following a sharp rise in U.S. semiconductor stocks. China's Shanghai index rose 0.49%, but expectations for a stock market rise were weak. Japan's stock market saw its three major indices all rise as uncertainty over the FOMC was resolved. The KOSPI closed at 5,351, up 1.7%, driven by strong performance in U.S. semiconductor stocks. The KOSDAQ index rebounded with a rise in the 1% range."
+    "ko": "- 증시·환율: 대만 증시는 미국 반도체주 약세로 인해 5.31% 하락하며 급반락 마감했다. 홍콩 증시는 뉴욕 증시 급락 영향으로 H주가 0.11% 하락하며 하락 마감했다. 중국 상하이지수는 0.65% 하락하며 증시가 하락 마감했다. 코스피는 미국발 불안으로 인해 '검은 금요일'을 기록하며 업종을 불문하고 하락했다. 일본 증시 3대 지수는 AI 투자 불신으로 인해 일제히 하락했다.\n- 기타 경제 소식: 김정관 산업통상부 장관이 자원경제학회에서 '에너지대상'을 수상했다. '최태원의 질문...'이라는 책이 16일 출간돼 AI시대 한국경제 방향을 제시한다. 하나금융이 인천 경제단체와 협력 강화를 위한 활동을 진행 중이다. 중국이 수출보다 내수와 고용에 무게를 두며 경제 불균형을 바로잡는 방향을 모색하고 있다. 김정관 산업부 장관은 한국자원경제학회에서 '에너지산업대상'을 수상했다.\n- 금리·예금·투자상품: 우리은행은 연말까지 주담대 중도상환수수료를 면제하고, 주담대와 전세대출 금리를 최대 0.36%p 인하했다. 국고채 금리는 AI 투자 불안으로 인해 일제히 하락했으며, 3년물 금리는 연 3.555%를 기록했다. 최태원은 금리 인상 관련 질문에 대해 \"집무실에 호미 뒀다\"고 답했다. 우리은행은 17일부터 주담대와 전세대출 금리를 최대 0.36%p 인하하는 조치를 시행한다. 국고채 금리 하락은 위험회피 심리가 확산되면서 발생했다.\n- 부동산: 손예진이 소유한 서울 역삼동 빌딩이 244억 원에 매각될 예정이다. 잠실 장미 재건축 프로젝트에 현대건설이 참여 의향을 나타내며 시공사 선정을 준비 중이다. 서울 연희동에 모아타운 아파트 단지가 조성되며 550가구가 신규 공급될 예정이다. 현대건설 임직원 100명이 잠실 장미 재건축 프로젝트 출근길에 인사하는 등 관심을 보이고 있다. 손예진의 빌딩은 장기간 공실 상태였으나 최근 매각 논의가 진행되고 있다.",
+    "en": "- Stocks & FX: Taiwan's stock market closed sharply down 5.31% due to weakness in U.S. semiconductor stocks. Hong Kong's stock market closed lower as H-shares fell 0.11% influenced by the decline in the New York stock market. China's Shanghai Composite Index closed down 0.65%. The KOSPI fell across all sectors, recording a \"black Friday\" due to U.S.-originated uncertainty. Japan's three major stock indices all fell due to lack of confidence in AI investments.\n- Other Economic News: Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Award\" from the Korean Resource Economics Society. The book titled \"The Question of Choi Tae-won...\" was published on the 16th, offering insights into the direction of the Korean economy in the AI era. Hana Financial is currently conducting activities to strengthen cooperation with the Incheon economic organization. China is seeking ways to correct economic imbalances by focusing more on domestic demand and employment rather than exports. Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Industry Award\" from the Korean Resource Economics Society.\n- Rates, Deposits & Investment Products: OurBank will exempt the early repayment fee for housing loans by the end of the year and reduce the interest rates for housing loans and rental loans by up to 0.36 percentage points. Government bond interest rates fell universally due to anxiety over AI investments, with the 3-year rate reaching 3.555% annually. Choi Tae-won responded to questions about interest rate hikes by saying, \"I have a broom in the office.\" OurBank will implement measures to reduce the interest rates for housing loans and rental loans by up to 0.36 percentage points starting on the 17th. The decline in government bond interest rates occurred as risk-averse sentiment spread.\n- Real Estate: The building in Seoul Yaksam-dong owned by Son Ye-jin is scheduled to be sold for 24,400,000,000 won. Hyundai Engineering and Construction has expressed interest in participating in the Jamshil Rose redevelopment project and is preparing for the selection of the construction company. An apartment complex called Moe Town will be built in Seoul Yeonhi-dong, with 550 new units expected to be supplied. 100 employees of Hyundai Engineering and Construction have greeted each other on the way to work for the Jamshil Rose redevelopment project, showing interest. Son Ye-jin's building has been vacant for a long time, but recent discussions about its sale are underway."
   },
   "highlights": [],
   "categories": [
     {
-      "key": "rates",
-      "name": "금리·예금·투자상품",
-      "nameEn": "Rates, Deposits & Investment Products",
-      "lineKo": "홍콩 증시는 미국 금리 인상 영향으로 혼조를 보이며 마감했고, H주 지수는 0.30% 상승했다. 미국의 관세 압박으로 인해 증설이 불가피해졌고, 고금리 상황 속에서 대규모 자금 조달이 어려워졌다. 연준은 내년 추가 금리 인상 가능성을 시사했지만, 전문가들은 금리 향방이 물가 흐름에 달려 있다고 분석했다. 국고채 금리는 FOMC 결과와 코스피 상승 영향으로 대체로 상승했으며, 3년물 금리는 연 3.628%를 기록했다. 각 기사는 서로 다른 주제와 수치를 보여주며 경제 상황을 다각도로 전달하고 있다.",
-      "lineEn": "The Hong Kong stock market closed mixed amid the impact of U.S. interest rate hikes, with the H-Share index rising 0.30%. Expansion has become unavoidable due to U.S. tariff pressures, and raising large amounts of capital has become difficult in the high-interest rate environment. The Fed hinted at the possibility of additional interest rate hikes next year, but experts analyzed that the direction of interest rates depends on inflation trends. Government bond yields generally rose due to the FOMC results and the Kospi's rise, with the 3-year yield recording 3.628% annually. Each newspaper shows different topics and figures, delivering the economic situation from multiple perspectives.",
+      "key": "stocks",
+      "name": "증시·환율",
+      "nameEn": "Stocks & FX",
+      "lineKo": "대만 증시는 미국 반도체주 약세로 인해 5.31% 하락하며 급반락 마감했다. 홍콩 증시는 뉴욕 증시 급락 영향으로 H주가 0.11% 하락하며 하락 마감했다. 중국 상하이지수는 0.65% 하락하며 증시가 하락 마감했다. 코스피는 미국발 불안으로 인해 '검은 금요일'을 기록하며 업종을 불문하고 하락했다. 일본 증시 3대 지수는 AI 투자 불신으로 인해 일제히 하락했다.",
+      "lineEn": "Taiwan's stock market closed sharply down 5.31% due to weakness in U.S. semiconductor stocks. Hong Kong's stock market closed lower as H-shares fell 0.11% influenced by the decline in the New York stock market. China's Shanghai Composite Index closed down 0.65%. The KOSPI fell across all sectors, recording a \"black Friday\" due to U.S.-originated uncertainty. Japan's three major stock indices all fell due to lack of confidence in AI investments.",
       "isFallback": false,
       "fallbackReason": null,
       "degraded": false,
       "items": [
         {
-          "title": "[올댓차이나] 홍콩 증시, 美 금리인상 속 혼조 마감…H주 0.30%↑",
-          "link": "https://www.newsis.com/view/NISX20261210_0003904431",
+          "title": "[올댓차이나] 대만 증시, 美 반도체주 약세에 급반락 마감…5.31%↓",
+          "link": "https://www.newsis.com/view/NISX20261211_0003906137",
           "source": "뉴시스 경제"
         },
         {
-          "title": "\"관세 압박에 美 증설 불가피…고금리에 대규모 자금조달 어려워\"",
-          "link": "https://www.hankyung.com/article/2026121027351",
-          "source": "한국경제 경제"
-        },
-        {
-          "title": "연준, 내년 추가 인상 시사했지만…전문가 \"금리 향방은 물가 흐름에 달렸다\"",
-          "link": "https://www.newsis.com/view/NISX20261210_0003903652",
+          "title": "[올댓차이나] 홍콩 증시, 뉴욕 증시 급락 여파로 하락 마감…H주 0.11%↓",
+          "link": "https://www.newsis.com/view/NISX20261211_0003906105",
           "source": "뉴시스 경제"
         },
         {
-          "title": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261210165651008",
+          "title": "[올댓차이나] 중국 증시 하락 마감…상하이지수 0.65%↓",
+          "link": "https://www.newsis.com/view/NISX20261211_0003905890",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "코스피, 또 '검은 금요일'…미국발 불안에 업종 불문 하락(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261211077151008",
           "source": "연합뉴스 경제"
         },
         {
-          "title": "국고채 금리 대체로 상승 …3년물 연 3.628%",
-          "link": "https://www.yna.co.kr/view/AKR20261210165600008",
+          "title": "日증시 3대 지수 일제히 하락…AI 투자 불신에 매도세 확산",
+          "link": "https://www.newsis.com/view/NISX20261211_0003905716",
+          "source": "뉴시스 경제"
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "name": "기타 경제 소식",
+      "nameEn": "Other Economic News",
+      "lineKo": "김정관 산업통상부 장관이 자원경제학회에서 '에너지대상'을 수상했다. '최태원의 질문...'이라는 책이 16일 출간돼 AI시대 한국경제 방향을 제시한다. 하나금융이 인천 경제단체와 협력 강화를 위한 활동을 진행 중이다. 중국이 수출보다 내수와 고용에 무게를 두며 경제 불균형을 바로잡는 방향을 모색하고 있다. 김정관 산업부 장관은 한국자원경제학회에서 '에너지산업대상'을 수상했다.",
+      "lineEn": "Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Award\" from the Korean Resource Economics Society. The book titled \"The Question of Choi Tae-won...\" was published on the 16th, offering insights into the direction of the Korean economy in the AI era. Hana Financial is currently conducting activities to strengthen cooperation with the Incheon economic organization. China is seeking ways to correct economic imbalances by focusing more on domestic demand and employment rather than exports. Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Industry Award\" from the Korean Resource Economics Society.",
+      "isFallback": false,
+      "fallbackReason": null,
+      "degraded": false,
+      "items": [
+        {
+          "title": "김정관 산업통상부 장관, 자원경제학회 '에너지대상'",
+          "link": "https://www.hankyung.com/article/2026121151761",
+          "source": "한국경제 경제"
+        },
+        {
+          "title": "'최태원의 질문…' 16일 출간, AI시대 한국경제 방향 제시",
+          "link": "https://www.hankyung.com/article/2026121151821",
+          "source": "한국경제 경제"
+        },
+        {
+          "title": "하나금융 \"인천 경제단체와 협력 강화\"",
+          "link": "https://www.hankyung.com/article/2026121150781",
+          "source": "한국경제 경제"
+        },
+        {
+          "title": "中, 수출보다 내수·고용 '무게추'…경제 불균형 바로잡는다",
+          "link": "https://www.hankyung.com/article/2026121150691",
+          "source": "한국경제 경제"
+        },
+        {
+          "title": "김정관 산업부 장관, 한국자원경제학회 '에너지산업대상' 수상",
+          "link": "https://www.hankyung.com/article/202612114864i",
+          "source": "한국경제 경제"
+        }
+      ]
+    },
+    {
+      "key": "rates",
+      "name": "금리·예금·투자상품",
+      "nameEn": "Rates, Deposits & Investment Products",
+      "lineKo": "우리은행은 연말까지 주담대 중도상환수수료를 면제하고, 주담대와 전세대출 금리를 최대 0.36%p 인하했다. 국고채 금리는 AI 투자 불안으로 인해 일제히 하락했으며, 3년물 금리는 연 3.555%를 기록했다. 최태원은 금리 인상 관련 질문에 대해 \"집무실에 호미 뒀다\"고 답했다. 우리은행은 17일부터 주담대와 전세대출 금리를 최대 0.36%p 인하하는 조치를 시행한다. 국고채 금리 하락은 위험회피 심리가 확산되면서 발생했다.",
+      "lineEn": "OurBank will exempt the early repayment fee for housing loans by the end of the year and reduce the interest rates for housing loans and rental loans by up to 0.36 percentage points. Government bond interest rates fell universally due to anxiety over AI investments, with the 3-year rate reaching 3.555% annually. Choi Tae-won responded to questions about interest rate hikes by saying, \"I have a broom in the office.\" OurBank will implement measures to reduce the interest rates for housing loans and rental loans by up to 0.36 percentage points starting on the 17th. The decline in government bond interest rates occurred as risk-averse sentiment spread.",
+      "isFallback": false,
+      "fallbackReason": null,
+      "degraded": false,
+      "items": [
+        {
+          "title": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261211129951002",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "최태원 금리 인상 질문에 신현송 \"집무실에 호미 뒀다\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261211142800002",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261211142451008",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "국고채 금리 일제히 하락…3년물 연 3.555%",
+          "link": "https://www.yna.co.kr/view/AKR20261211142400008",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "우리은행, 17일부터 주담대·전세대출 금리 최대 0.36%p 인하",
+          "link": "https://www.yna.co.kr/view/AKR20261211129900002",
           "source": "연합뉴스 경제"
         }
       ]
@@ -48,95 +122,31 @@
       "key": "realestate",
       "name": "부동산",
       "nameEn": "Real Estate",
-      "lineKo": "37억 하던 아파트가 31억에 팔렸고, 과천·분당·용인 집값도 떨어졌으며, 주택도시보증공사가 첫 여성 상임이사 선임했고, 분당·과천 집값도 꺾였으며, 집값도 거래량도 다틀려 정부 전망에 의문을 제기하고 있다.",
-      "lineEn": "The apartment that was priced at 3,700,000,000 was sold for 3,100,000,000, and housing prices in Gwacheon, Bundang, and Yongin also fell. The Korea Housing Urban Development Corporation appointed its first female permanent director, and housing prices in Bundang and Gwacheon also dropped. Both housing prices and transaction volumes have deviated from the government's forecast, raising doubts about the government's projections.",
+      "lineKo": "손예진이 소유한 서울 역삼동 빌딩이 244억 원에 매각될 예정이다. 잠실 장미 재건축 프로젝트에 현대건설이 참여 의향을 나타내며 시공사 선정을 준비 중이다. 서울 연희동에 모아타운 아파트 단지가 조성되며 550가구가 신규 공급될 예정이다. 현대건설 임직원 100명이 잠실 장미 재건축 프로젝트 출근길에 인사하는 등 관심을 보이고 있다. 손예진의 빌딩은 장기간 공실 상태였으나 최근 매각 논의가 진행되고 있다.",
+      "lineEn": "The building in Seoul Yaksam-dong owned by Son Ye-jin is scheduled to be sold for 24,400,000,000 won. Hyundai Engineering and Construction has expressed interest in participating in the Jamshil Rose redevelopment project and is preparing for the selection of the construction company. An apartment complex called Moe Town will be built in Seoul Yeonhi-dong, with 550 new units expected to be supplied. 100 employees of Hyundai Engineering and Construction have greeted each other on the way to work for the Jamshil Rose redevelopment project, showing interest. Son Ye-jin's building has been vacant for a long time, but recent discussions about its sale are underway.",
       "isFallback": false,
       "fallbackReason": null,
-      "degraded": true,
+      "degraded": false,
       "items": [
         {
-          "title": "37억 하던 아파트가 31억에 팔렸다…집주인들 '속앓이'",
-          "link": "https://www.hankyung.com/article/2026121026061",
+          "title": "장기 공실이었는데…'244억' 손예진 역삼동 빌딩 반전 근황 [집코노미-핫!부동산]",
+          "link": "https://www.hankyung.com/article/202612114372H",
           "source": "한국경제 부동산"
         },
         {
-          "title": "과천·분당·용인 집값도 떨어졌다",
-          "link": "https://www.hankyung.com/article/2026121028431",
+          "title": "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표",
+          "link": "https://www.hankyung.com/article/2026121145536",
           "source": "한국경제 부동산"
         },
         {
-          "title": "주택도시보증공사, 첫 여성 상임이사 선임",
-          "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/10/2UJIYIPSJRC4LF4WHMTNRK4YL4/",
+          "title": "서울 연희동 빌라촌에 모아타운 아파트 단지 550가구 조성",
+          "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/11/GKI5E6LE4VE4VM2QD3LZDDP3MQ/",
           "source": "조선비즈 부동산"
         },
         {
-          "title": "분당·과천 집값도 꺾였다",
-          "link": "https://www.mk.co.kr/news/realestate/12231308",
-          "source": "매일경제 부동산"
-        },
-        {
-          "title": "집값도 거래량도 다틀려 … 못믿을 정부 전망",
-          "link": "https://www.mk.co.kr/news/realestate/12231254",
-          "source": "매일경제 부동산"
-        }
-      ]
-    },
-    {
-      "key": "other",
-      "name": "기타 경제 소식",
-      "nameEn": "Other Economic News",
-      "lineKo": "내년부터 실수요자 주담대도 '고위험 대출'로 분류될 예정이다. 신공항 배후 705만㎡ 부지에 경제자유구역 지정이 추진되고 있다. 대구시는 해당 사업을 위한 용역을 착수했다. 관련 내용은 정부와 지자체의 협의를 통해 진행되고 있다. 각 기사는 서로 다른 분야의 경제 관련 소식이다.",
-      "lineEn": "Starting next year, housing loans for real demanders will be classified as \"high-risk loans.\" Designation of an economic free zone is being promoted for a 7,050,000㎡ site behind the new airport. Daegu City has started a study for the project. The related content is being carried out through negotiations between the government and local government. Each article reports on different economic news.",
-      "isFallback": false,
-      "fallbackReason": null,
-      "degraded": false,
-      "items": [
-        {
-          "title": "내년부터 실수요자 주담대도 '고위험 대출'",
-          "link": "https://www.hankyung.com/article/2026121026261",
-          "source": "한국경제 경제"
-        },
-        {
-          "title": "신공항 배후 705만㎡ 경제자유구역 지정 추진…대구시 용역 착수",
-          "link": "https://www.yna.co.kr/view/AKR20261210146400053",
-          "source": "연합뉴스 경제"
-        }
-      ]
-    },
-    {
-      "key": "stocks",
-      "name": "증시·환율",
-      "nameEn": "Stocks & FX",
-      "lineKo": "대만 증시는 미국 반도체주 급등에 따라 0.64% 상승하며 반등 마감했다. 중국 상하이지수는 0.49% 상승했으나, 증시 상승에 대한 기대감은 미흡했다. 일본 증시는 FOMC 불확실성 해소에 따라 3대 지수가 일제히 상승했다. 코스피는 미국 반도체 강세에 따라 1.7% 상승하며 5,351에 마감했다. 코스닥 지수는 1%대 상승하며 반등했다.",
-      "lineEn": "Taiwan's stock market closed up 0.64% as a rebound, following a sharp rise in U.S. semiconductor stocks. China's Shanghai index rose 0.49%, but expectations for a stock market rise were weak. Japan's stock market saw its three major indices all rise as uncertainty over the FOMC was resolved. The KOSPI closed at 5,351, up 1.7%, driven by strong performance in U.S. semiconductor stocks. The KOSDAQ index rebounded with a rise in the 1% range.",
-      "isFallback": false,
-      "fallbackReason": null,
-      "degraded": false,
-      "items": [
-        {
-          "title": "[올댓차이나] 대만 증시, 美 반도체주 급등에 반등 마감…0.64%↑",
-          "link": "https://www.newsis.com/view/NISX20261210_0003904303",
+          "title": "현대건설, 잠실 장미 재건축 공략…임직원 100명 출근길 인사",
+          "link": "https://www.newsis.com/view/NISX20261211_0003905309",
           "source": "뉴시스 경제"
-        },
-        {
-          "title": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
-          "link": "https://www.yna.co.kr/view/AKR20261210175800002",
-          "source": "연합뉴스 경제"
-        },
-        {
-          "title": "[올댓차이나] 중국 증시 상승 미감…상하이지수 0.49%↑",
-          "link": "https://www.newsis.com/view/NISX20261210_0003904163",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "일본 증시, FOMC 불확실성 해소에 3대 지수 일제히 상승",
-          "link": "https://www.newsis.com/view/NISX20261210_0003903977",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261210149451008",
-          "source": "연합뉴스 경제"
         }
       ]
     }
