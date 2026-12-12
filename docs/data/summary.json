@@ -1,83 +1,46 @@
 {
-  "updatedAt": "2026-12-11T12:05:31.183Z",
+  "updatedAt": "2026-12-12T12:23:06.847Z",
   "model": "qwen3:14b",
   "summary": {
-    "ko": "- 증시·환율: 대만 증시는 미국 반도체주 약세로 인해 5.31% 하락하며 급반락 마감했다. 홍콩 증시는 뉴욕 증시 급락 영향으로 H주가 0.11% 하락하며 하락 마감했다. 중국 상하이지수는 0.65% 하락하며 증시가 하락 마감했다. 코스피는 미국발 불안으로 인해 '검은 금요일'을 기록하며 업종을 불문하고 하락했다. 일본 증시 3대 지수는 AI 투자 불신으로 인해 일제히 하락했다.\n- 기타 경제 소식: 김정관 산업통상부 장관이 자원경제학회에서 '에너지대상'을 수상했다. '최태원의 질문...'이라는 책이 16일 출간돼 AI시대 한국경제 방향을 제시한다. 하나금융이 인천 경제단체와 협력 강화를 위한 활동을 진행 중이다. 중국이 수출보다 내수와 고용에 무게를 두며 경제 불균형을 바로잡는 방향을 모색하고 있다. 김정관 산업부 장관은 한국자원경제학회에서 '에너지산업대상'을 수상했다.\n- 금리·예금·투자상품: 우리은행은 연말까지 주담대 중도상환수수료를 면제하고, 주담대와 전세대출 금리를 최대 0.36%p 인하했다. 국고채 금리는 AI 투자 불안으로 인해 일제히 하락했으며, 3년물 금리는 연 3.555%를 기록했다. 최태원은 금리 인상 관련 질문에 대해 \"집무실에 호미 뒀다\"고 답했다. 우리은행은 17일부터 주담대와 전세대출 금리를 최대 0.36%p 인하하는 조치를 시행한다. 국고채 금리 하락은 위험회피 심리가 확산되면서 발생했다.\n- 부동산: 손예진이 소유한 서울 역삼동 빌딩이 244억 원에 매각될 예정이다. 잠실 장미 재건축 프로젝트에 현대건설이 참여 의향을 나타내며 시공사 선정을 준비 중이다. 서울 연희동에 모아타운 아파트 단지가 조성되며 550가구가 신규 공급될 예정이다. 현대건설 임직원 100명이 잠실 장미 재건축 프로젝트 출근길에 인사하는 등 관심을 보이고 있다. 손예진의 빌딩은 장기간 공실 상태였으나 최근 매각 논의가 진행되고 있다.",
-    "en": "- Stocks & FX: Taiwan's stock market closed sharply down 5.31% due to weakness in U.S. semiconductor stocks. Hong Kong's stock market closed lower as H-shares fell 0.11% influenced by the decline in the New York stock market. China's Shanghai Composite Index closed down 0.65%. The KOSPI fell across all sectors, recording a \"black Friday\" due to U.S.-originated uncertainty. Japan's three major stock indices all fell due to lack of confidence in AI investments.\n- Other Economic News: Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Award\" from the Korean Resource Economics Society. The book titled \"The Question of Choi Tae-won...\" was published on the 16th, offering insights into the direction of the Korean economy in the AI era. Hana Financial is currently conducting activities to strengthen cooperation with the Incheon economic organization. China is seeking ways to correct economic imbalances by focusing more on domestic demand and employment rather than exports. Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Industry Award\" from the Korean Resource Economics Society.\n- Rates, Deposits & Investment Products: OurBank will exempt the early repayment fee for housing loans by the end of the year and reduce the interest rates for housing loans and rental loans by up to 0.36 percentage points. Government bond interest rates fell universally due to anxiety over AI investments, with the 3-year rate reaching 3.555% annually. Choi Tae-won responded to questions about interest rate hikes by saying, \"I have a broom in the office.\" OurBank will implement measures to reduce the interest rates for housing loans and rental loans by up to 0.36 percentage points starting on the 17th. The decline in government bond interest rates occurred as risk-averse sentiment spread.\n- Real Estate: The building in Seoul Yaksam-dong owned by Son Ye-jin is scheduled to be sold for 24,400,000,000 won. Hyundai Engineering and Construction has expressed interest in participating in the Jamshil Rose redevelopment project and is preparing for the selection of the construction company. An apartment complex called Moe Town will be built in Seoul Yeonhi-dong, with 550 new units expected to be supplied. 100 employees of Hyundai Engineering and Construction have greeted each other on the way to work for the Jamshil Rose redevelopment project, showing interest. Son Ye-jin's building has been vacant for a long time, but recent discussions about its sale are underway."
+    "ko": "- 부동산: 이병헌 빌딩은 예상보다 낮은 가격에 거래되며 주목받고 있다. 한국 부동산 시장에서 강남 집값이 하락세를 보이고 있지만, 중저가 지역은 오히려 상승했다. 서울 집값은 95주 만에 하락했고, 전문가들은 내년 말까지 강남이 하락할 수 있다고 전망하고 있다. 서울 21개구의 전셋값은 전고점을 돌파하며 상승세를 이어가고 있다. 영끌족은 5억 원의 부채를 갚는 데 어려움을 겪고 있는 것으로 보인다.\n- 금리·예금·투자상품: 금리·예금·투자상품: \"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수, \"5년 버텼는데 더 힘들어진다\"…주담대 165조 금리 재산정에 영끌족 비상, 美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\" +4\n- 기타 경제 소식: 경제학 산책에서는 무역전쟁이 기업의 미래에 미치는 영향을 다뤘다. 현금 10억 원이 있어도 15억 원짜리 집을 살 수 없는 상황에서 '이주비 대출'이 대안으로 제시됐다. 다음주에는 11월 고용 성적표와 물가지수 개편 소식이 발표될 예정이다. 김정관 산업통상부 장관은 자원경제학회에서 '에너지대상'을 수상했다. 최태원의 질문이라는 책이 출간되며 AI 시대 한국 경제의 방향을 제시한다.",
+    "en": "- Real Estate: Lee Byung-hoon's building is being traded at a price lower than expected, drawing attention. Although housing prices in Gangnam are declining in the Korean real estate market, mid-to-low priced areas have instead risen. Seoul housing prices have fallen for the first time in 95 weeks, and experts predict that Gangnam may decline further by the end of next year. The rental prices in Seoul's 21 districts have continued to rise, breaking previous records. The \"yanggol\" generation appears to be struggling to repay a debt of 500,000,000 won.\n- Rates, Deposits & Investment Products: Rates, Deposits & Investment Products: \"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수, \"5년 버텼는데 더 힘들어진다\"…주담대 165조 금리 재산정에 영끌족 비상, 美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\" +4\n- Other Economic News: Economic Walk discussed the impact of trade wars on the future of companies. Even with 1,000,000,000 won in cash, it is impossible to buy a 1,500,000,000 won house, so \"migration cost loan\" was proposed as an alternative. Next week, the employment performance report for November and news about the revision of the price index will be announced. Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Award\" at the Resource Economics Society. A book titled \"A Question for Choi Tae-won\" was published, offering insights into the direction of the Korean economy in the AI era."
   },
   "highlights": [],
   "categories": [
     {
-      "key": "stocks",
-      "name": "증시·환율",
-      "nameEn": "Stocks & FX",
-      "lineKo": "대만 증시는 미국 반도체주 약세로 인해 5.31% 하락하며 급반락 마감했다. 홍콩 증시는 뉴욕 증시 급락 영향으로 H주가 0.11% 하락하며 하락 마감했다. 중국 상하이지수는 0.65% 하락하며 증시가 하락 마감했다. 코스피는 미국발 불안으로 인해 '검은 금요일'을 기록하며 업종을 불문하고 하락했다. 일본 증시 3대 지수는 AI 투자 불신으로 인해 일제히 하락했다.",
-      "lineEn": "Taiwan's stock market closed sharply down 5.31% due to weakness in U.S. semiconductor stocks. Hong Kong's stock market closed lower as H-shares fell 0.11% influenced by the decline in the New York stock market. China's Shanghai Composite Index closed down 0.65%. The KOSPI fell across all sectors, recording a \"black Friday\" due to U.S.-originated uncertainty. Japan's three major stock indices all fell due to lack of confidence in AI investments.",
+      "key": "realestate",
+      "name": "부동산",
+      "nameEn": "Real Estate",
+      "lineKo": "이병헌 빌딩은 예상보다 낮은 가격에 거래되며 주목받고 있다. 한국 부동산 시장에서 강남 집값이 하락세를 보이고 있지만, 중저가 지역은 오히려 상승했다. 서울 집값은 95주 만에 하락했고, 전문가들은 내년 말까지 강남이 하락할 수 있다고 전망하고 있다. 서울 21개구의 전셋값은 전고점을 돌파하며 상승세를 이어가고 있다. 영끌족은 5억 원의 부채를 갚는 데 어려움을 겪고 있는 것으로 보인다.",
+      "lineEn": "Lee Byung-hoon's building is being traded at a price lower than expected, drawing attention. Although housing prices in Gangnam are declining in the Korean real estate market, mid-to-low priced areas have instead risen. Seoul housing prices have fallen for the first time in 95 weeks, and experts predict that Gangnam may decline further by the end of next year. The rental prices in Seoul's 21 districts have continued to rise, breaking previous records. The \"yanggol\" generation appears to be struggling to repay a debt of 500,000,000 won.",
       "isFallback": false,
       "fallbackReason": null,
       "degraded": false,
       "items": [
         {
-          "title": "[올댓차이나] 대만 증시, 美 반도체주 약세에 급반락 마감…5.31%↓",
-          "link": "https://www.newsis.com/view/NISX20261211_0003906137",
+          "title": "\"이병헌 빌딩, 330억 간다더니\"…지금은 얼마길래 '깜짝' [집코노미-핫!부동산]",
+          "link": "https://www.hankyung.com/article/2026121258547",
+          "source": "한국경제 부동산"
+        },
+        {
+          "title": "한국 부동산 붕괴 경고 나왔다?…\"영끌족, 5억 빚 어떻게 갚나\"",
+          "link": "https://www.newsis.com/view/NISX20261212_0003906243",
           "source": "뉴시스 경제"
         },
         {
-          "title": "[올댓차이나] 홍콩 증시, 뉴욕 증시 급락 여파로 하락 마감…H주 0.11%↓",
-          "link": "https://www.newsis.com/view/NISX20261211_0003906105",
+          "title": "95주 만에 꺾인 서울 집값…전문가 \"내년 말까지 강남 불패 없다\"",
+          "link": "https://www.newsis.com/view/NISX20261212_0003906260",
           "source": "뉴시스 경제"
         },
         {
-          "title": "[올댓차이나] 중국 증시 하락 마감…상하이지수 0.65%↓",
-          "link": "https://www.newsis.com/view/NISX20261211_0003905890",
+          "title": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
+          "link": "https://www.mk.co.kr/news/realestate/12232557",
+          "source": "매일경제 부동산"
+        },
+        {
+          "title": "\"강남은 더 빠질 수도\"…서울 집값 하락에도 중저가는 올랐다",
+          "link": "https://www.newsis.com/view/NISX20261212_0003906241",
           "source": "뉴시스 경제"
-        },
-        {
-          "title": "코스피, 또 '검은 금요일'…미국발 불안에 업종 불문 하락(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261211077151008",
-          "source": "연합뉴스 경제"
-        },
-        {
-          "title": "日증시 3대 지수 일제히 하락…AI 투자 불신에 매도세 확산",
-          "link": "https://www.newsis.com/view/NISX20261211_0003905716",
-          "source": "뉴시스 경제"
-        }
-      ]
-    },
-    {
-      "key": "other",
-      "name": "기타 경제 소식",
-      "nameEn": "Other Economic News",
-      "lineKo": "김정관 산업통상부 장관이 자원경제학회에서 '에너지대상'을 수상했다. '최태원의 질문...'이라는 책이 16일 출간돼 AI시대 한국경제 방향을 제시한다. 하나금융이 인천 경제단체와 협력 강화를 위한 활동을 진행 중이다. 중국이 수출보다 내수와 고용에 무게를 두며 경제 불균형을 바로잡는 방향을 모색하고 있다. 김정관 산업부 장관은 한국자원경제학회에서 '에너지산업대상'을 수상했다.",
-      "lineEn": "Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Award\" from the Korean Resource Economics Society. The book titled \"The Question of Choi Tae-won...\" was published on the 16th, offering insights into the direction of the Korean economy in the AI era. Hana Financial is currently conducting activities to strengthen cooperation with the Incheon economic organization. China is seeking ways to correct economic imbalances by focusing more on domestic demand and employment rather than exports. Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Industry Award\" from the Korean Resource Economics Society.",
-      "isFallback": false,
-      "fallbackReason": null,
-      "degraded": false,
-      "items": [
-        {
-          "title": "김정관 산업통상부 장관, 자원경제학회 '에너지대상'",
-          "link": "https://www.hankyung.com/article/2026121151761",
-          "source": "한국경제 경제"
-        },
-        {
-          "title": "'최태원의 질문…' 16일 출간, AI시대 한국경제 방향 제시",
-          "link": "https://www.hankyung.com/article/2026121151821",
-          "source": "한국경제 경제"
-        },
-        {
-          "title": "하나금융 \"인천 경제단체와 협력 강화\"",
-          "link": "https://www.hankyung.com/article/2026121150781",
-          "source": "한국경제 경제"
-        },
-        {
-          "title": "中, 수출보다 내수·고용 '무게추'…경제 불균형 바로잡는다",
-          "link": "https://www.hankyung.com/article/2026121150691",
-          "source": "한국경제 경제"
-        },
-        {
-          "title": "김정관 산업부 장관, 한국자원경제학회 '에너지산업대상' 수상",
-          "link": "https://www.hankyung.com/article/202612114864i",
-          "source": "한국경제 경제"
         }
       ]
     },
@@ -85,12 +48,27 @@
       "key": "rates",
       "name": "금리·예금·투자상품",
       "nameEn": "Rates, Deposits & Investment Products",
-      "lineKo": "우리은행은 연말까지 주담대 중도상환수수료를 면제하고, 주담대와 전세대출 금리를 최대 0.36%p 인하했다. 국고채 금리는 AI 투자 불안으로 인해 일제히 하락했으며, 3년물 금리는 연 3.555%를 기록했다. 최태원은 금리 인상 관련 질문에 대해 \"집무실에 호미 뒀다\"고 답했다. 우리은행은 17일부터 주담대와 전세대출 금리를 최대 0.36%p 인하하는 조치를 시행한다. 국고채 금리 하락은 위험회피 심리가 확산되면서 발생했다.",
-      "lineEn": "OurBank will exempt the early repayment fee for housing loans by the end of the year and reduce the interest rates for housing loans and rental loans by up to 0.36 percentage points. Government bond interest rates fell universally due to anxiety over AI investments, with the 3-year rate reaching 3.555% annually. Choi Tae-won responded to questions about interest rate hikes by saying, \"I have a broom in the office.\" OurBank will implement measures to reduce the interest rates for housing loans and rental loans by up to 0.36 percentage points starting on the 17th. The decline in government bond interest rates occurred as risk-averse sentiment spread.",
-      "isFallback": false,
-      "fallbackReason": null,
+      "lineKo": "금리·예금·투자상품: \"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수, \"5년 버텼는데 더 힘들어진다\"…주담대 165조 금리 재산정에 영끌족 비상, 美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\" +4",
+      "lineEn": "Rates, Deposits & Investment Products: \"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수, \"5년 버텼는데 더 힘들어진다\"…주담대 165조 금리 재산정에 영끌족 비상, 美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\" +4",
+      "isFallback": true,
+      "fallbackReason": "unverified-entity",
       "degraded": false,
       "items": [
+        {
+          "title": "\"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수",
+          "link": "https://www.newsis.com/view/NISX20261212_0003906245",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "\"5년 버텼는데 더 힘들어진다\"…주담대 165조 금리 재산정에 영끌족 비상",
+          "link": "https://www.newsis.com/view/NISX20261212_0003906244",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\"",
+          "link": "https://www.newsis.com/view/NISX20261212_0003906347",
+          "source": "뉴시스 경제"
+        },
         {
           "title": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
           "link": "https://www.yna.co.kr/view/AKR20261211129951002",
@@ -100,53 +78,43 @@
           "title": "최태원 금리 인상 질문에 신현송 \"집무실에 호미 뒀다\"(종합)",
           "link": "https://www.yna.co.kr/view/AKR20261211142800002",
           "source": "연합뉴스 경제"
-        },
-        {
-          "title": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261211142451008",
-          "source": "연합뉴스 경제"
-        },
-        {
-          "title": "국고채 금리 일제히 하락…3년물 연 3.555%",
-          "link": "https://www.yna.co.kr/view/AKR20261211142400008",
-          "source": "연합뉴스 경제"
-        },
-        {
-          "title": "우리은행, 17일부터 주담대·전세대출 금리 최대 0.36%p 인하",
-          "link": "https://www.yna.co.kr/view/AKR20261211129900002",
-          "source": "연합뉴스 경제"
         }
       ]
     },
     {
-      "key": "realestate",
-      "name": "부동산",
-      "nameEn": "Real Estate",
-      "lineKo": "손예진이 소유한 서울 역삼동 빌딩이 244억 원에 매각될 예정이다. 잠실 장미 재건축 프로젝트에 현대건설이 참여 의향을 나타내며 시공사 선정을 준비 중이다. 서울 연희동에 모아타운 아파트 단지가 조성되며 550가구가 신규 공급될 예정이다. 현대건설 임직원 100명이 잠실 장미 재건축 프로젝트 출근길에 인사하는 등 관심을 보이고 있다. 손예진의 빌딩은 장기간 공실 상태였으나 최근 매각 논의가 진행되고 있다.",
-      "lineEn": "The building in Seoul Yaksam-dong owned by Son Ye-jin is scheduled to be sold for 24,400,000,000 won. Hyundai Engineering and Construction has expressed interest in participating in the Jamshil Rose redevelopment project and is preparing for the selection of the construction company. An apartment complex called Moe Town will be built in Seoul Yeonhi-dong, with 550 new units expected to be supplied. 100 employees of Hyundai Engineering and Construction have greeted each other on the way to work for the Jamshil Rose redevelopment project, showing interest. Son Ye-jin's building has been vacant for a long time, but recent discussions about its sale are underway.",
+      "key": "other",
+      "name": "기타 경제 소식",
+      "nameEn": "Other Economic News",
+      "lineKo": "경제학 산책에서는 무역전쟁이 기업의 미래에 미치는 영향을 다뤘다. 현금 10억 원이 있어도 15억 원짜리 집을 살 수 없는 상황에서 '이주비 대출'이 대안으로 제시됐다. 다음주에는 11월 고용 성적표와 물가지수 개편 소식이 발표될 예정이다. 김정관 산업통상부 장관은 자원경제학회에서 '에너지대상'을 수상했다. 최태원의 질문이라는 책이 출간되며 AI 시대 한국 경제의 방향을 제시한다.",
+      "lineEn": "Economic Walk discussed the impact of trade wars on the future of companies. Even with 1,000,000,000 won in cash, it is impossible to buy a 1,500,000,000 won house, so \"migration cost loan\" was proposed as an alternative. Next week, the employment performance report for November and news about the revision of the price index will be announced. Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Award\" at the Resource Economics Society. A book titled \"A Question for Choi Tae-won\" was published, offering insights into the direction of the Korean economy in the AI era.",
       "isFallback": false,
       "fallbackReason": null,
       "degraded": false,
       "items": [
         {
-          "title": "장기 공실이었는데…'244억' 손예진 역삼동 빌딩 반전 근황 [집코노미-핫!부동산]",
-          "link": "https://www.hankyung.com/article/202612114372H",
-          "source": "한국경제 부동산"
+          "title": "무역전쟁이 기업의 미래를 빼앗는 방식 [경제학 산책]",
+          "link": "https://www.hankyung.com/article/202612099722i",
+          "source": "한국경제 경제"
         },
         {
-          "title": "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표",
-          "link": "https://www.hankyung.com/article/2026121145536",
-          "source": "한국경제 부동산"
-        },
-        {
-          "title": "서울 연희동 빌라촌에 모아타운 아파트 단지 550가구 조성",
-          "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/11/GKI5E6LE4VE4VM2QD3LZDDP3MQ/",
-          "source": "조선비즈 부동산"
-        },
-        {
-          "title": "현대건설, 잠실 장미 재건축 공략…임직원 100명 출근길 인사",
-          "link": "https://www.newsis.com/view/NISX20261211_0003905309",
+          "title": "현금 10억 있어도 15억 집 안 산다?…\"상급지 갈아타기 대안은 '이주비 대출'\"",
+          "link": "https://www.newsis.com/view/NISX20261211_0003905933",
           "source": "뉴시스 경제"
+        },
+        {
+          "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
+          "link": "https://www.yna.co.kr/view/AKR20261212017300002",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "김정관 산업통상부 장관, 자원경제학회 '에너지대상'",
+          "link": "https://www.hankyung.com/article/2026121151761",
+          "source": "한국경제 경제"
+        },
+        {
+          "title": "'최태원의 질문…' 16일 출간, AI시대 한국경제 방향 제시",
+          "link": "https://www.hankyung.com/article/2026121151821",
+          "source": "한국경제 경제"
         }
       ]
     }

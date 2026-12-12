@@ -12171,5 +12171,127 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 부동산: 이병헌 빌딩은 예상보다 낮은 가격에 거래되며 주목받고 있다. 한국 부동산 시장에서 강남 집값이 하락세를 보이고 있지만, 중저가 지역은 오히려 상승했다. 서울 집값은 95주 만에 하락했고, 전문가들은 내년 말까지 강남이 하락할 수 있다고 전망하고 있다. 서울 21개구의 전셋값은 전고점을 돌파하며 상승세를 이어가고 있다. 영끌족은 5억 원의 부채를 갚는 데 어려움을 겪고 있는 것으로 보인다.\n- 금리·예금·투자상품: 금리·예금·투자상품: \"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수, \"5년 버텼는데 더 힘들어진다\"…주담대 165조 금리 재산정에 영끌족 비상, 美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\" +4\n- 기타 경제 소식: 경제학 산책에서는 무역전쟁이 기업의 미래에 미치는 영향을 다뤘다. 현금 10억 원이 있어도 15억 원짜리 집을 살 수 없는 상황에서 '이주비 대출'이 대안으로 제시됐다. 다음주에는 11월 고용 성적표와 물가지수 개편 소식이 발표될 예정이다. 김정관 산업통상부 장관은 자원경제학회에서 '에너지대상'을 수상했다. 최태원의 질문이라는 책이 출간되며 AI 시대 한국 경제의 방향을 제시한다.",
+      "en": "- Real Estate: Lee Byung-hoon's building is being traded at a price lower than expected, drawing attention. Although housing prices in Gangnam are declining in the Korean real estate market, mid-to-low priced areas have instead risen. Seoul housing prices have fallen for the first time in 95 weeks, and experts predict that Gangnam may decline further by the end of next year. The rental prices in Seoul's 21 districts have continued to rise, breaking previous records. The \"yanggol\" generation appears to be struggling to repay a debt of 500,000,000 won.\n- Rates, Deposits & Investment Products: Rates, Deposits & Investment Products: \"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수, \"5년 버텼는데 더 힘들어진다\"…주담대 165조 금리 재산정에 영끌족 비상, 美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\" +4\n- Other Economic News: Economic Walk discussed the impact of trade wars on the future of companies. Even with 1,000,000,000 won in cash, it is impossible to buy a 1,500,000,000 won house, so \"migration cost loan\" was proposed as an alternative. Next week, the employment performance report for November and news about the revision of the price index will be announced. Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Award\" at the Resource Economics Society. A book titled \"A Question for Choi Tae-won\" was published, offering insights into the direction of the Korean economy in the AI era."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "이병헌 빌딩은 예상보다 낮은 가격에 거래되며 주목받고 있다. 한국 부동산 시장에서 강남 집값이 하락세를 보이고 있지만, 중저가 지역은 오히려 상승했다. 서울 집값은 95주 만에 하락했고, 전문가들은 내년 말까지 강남이 하락할 수 있다고 전망하고 있다. 서울 21개구의 전셋값은 전고점을 돌파하며 상승세를 이어가고 있다. 영끌족은 5억 원의 부채를 갚는 데 어려움을 겪고 있는 것으로 보인다.",
+        "lineEn": "Lee Byung-hoon's building is being traded at a price lower than expected, drawing attention. Although housing prices in Gangnam are declining in the Korean real estate market, mid-to-low priced areas have instead risen. Seoul housing prices have fallen for the first time in 95 weeks, and experts predict that Gangnam may decline further by the end of next year. The rental prices in Seoul's 21 districts have continued to rise, breaking previous records. The \"yanggol\" generation appears to be struggling to repay a debt of 500,000,000 won.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "\"이병헌 빌딩, 330억 간다더니\"…지금은 얼마길래 '깜짝' [집코노미-핫!부동산]",
+            "link": "https://www.hankyung.com/article/2026121258547",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "한국 부동산 붕괴 경고 나왔다?…\"영끌족, 5억 빚 어떻게 갚나\"",
+            "link": "https://www.newsis.com/view/NISX20261212_0003906243",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "95주 만에 꺾인 서울 집값…전문가 \"내년 말까지 강남 불패 없다\"",
+            "link": "https://www.newsis.com/view/NISX20261212_0003906260",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
+            "link": "https://www.mk.co.kr/news/realestate/12232557",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "\"강남은 더 빠질 수도\"…서울 집값 하락에도 중저가는 올랐다",
+            "link": "https://www.newsis.com/view/NISX20261212_0003906241",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "금리·예금·투자상품: \"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수, \"5년 버텼는데 더 힘들어진다\"…주담대 165조 금리 재산정에 영끌족 비상, 美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\" +4",
+        "lineEn": "Rates, Deposits & Investment Products: \"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수, \"5년 버텼는데 더 힘들어진다\"…주담대 165조 금리 재산정에 영끌족 비상, 美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\" +4",
+        "isFallback": true,
+        "fallbackReason": "unverified-entity",
+        "degraded": false,
+        "items": [
+          {
+            "title": "\"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수",
+            "link": "https://www.newsis.com/view/NISX20261212_0003906245",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "\"5년 버텼는데 더 힘들어진다\"…주담대 165조 금리 재산정에 영끌족 비상",
+            "link": "https://www.newsis.com/view/NISX20261212_0003906244",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\"",
+            "link": "https://www.newsis.com/view/NISX20261212_0003906347",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261211129951002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "최태원 금리 인상 질문에 신현송 \"집무실에 호미 뒀다\"(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261211142800002",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "경제학 산책에서는 무역전쟁이 기업의 미래에 미치는 영향을 다뤘다. 현금 10억 원이 있어도 15억 원짜리 집을 살 수 없는 상황에서 '이주비 대출'이 대안으로 제시됐다. 다음주에는 11월 고용 성적표와 물가지수 개편 소식이 발표될 예정이다. 김정관 산업통상부 장관은 자원경제학회에서 '에너지대상'을 수상했다. 최태원의 질문이라는 책이 출간되며 AI 시대 한국 경제의 방향을 제시한다.",
+        "lineEn": "Economic Walk discussed the impact of trade wars on the future of companies. Even with 1,000,000,000 won in cash, it is impossible to buy a 1,500,000,000 won house, so \"migration cost loan\" was proposed as an alternative. Next week, the employment performance report for November and news about the revision of the price index will be announced. Kim Jeong-gwan, Minister of the Ministry of Trade, Industry and Energy, received the \"Energy Award\" at the Resource Economics Society. A book titled \"A Question for Choi Tae-won\" was published, offering insights into the direction of the Korean economy in the AI era.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "무역전쟁이 기업의 미래를 빼앗는 방식 [경제학 산책]",
+            "link": "https://www.hankyung.com/article/202612099722i",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "현금 10억 있어도 15억 집 안 산다?…\"상급지 갈아타기 대안은 '이주비 대출'\"",
+            "link": "https://www.newsis.com/view/NISX20261211_0003905933",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
+            "link": "https://www.yna.co.kr/view/AKR20261212017300002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "김정관 산업통상부 장관, 자원경제학회 '에너지대상'",
+            "link": "https://www.hankyung.com/article/2026121151761",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "'최태원의 질문…' 16일 출간, AI시대 한국경제 방향 제시",
+            "link": "https://www.hankyung.com/article/2026121151821",
+            "source": "한국경제 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
