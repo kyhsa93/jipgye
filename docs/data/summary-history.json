@@ -12293,5 +12293,119 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 금리·예금·투자상품: 미래기금이 국채 조달금리를 웃도는 수익률을 목표로 하고 있다.\n- 부동산: 한국 부동산 시장 관련 주요 이슈가 주목받고 있다. 주간 집값 통계의 신뢰성에 대한 논란이 일고 있다. 한국부동산원과 KB부동산의 통계가 엇갈리며 시장 혼란을 가중시키고 있다. 민간임대 주택 착공률은 전월 대비 40% 급감했다. 홍지선은 서울 집값이 안정세를 정착했다고 판단하지 않는 입장을 밝혔다.\n- 기타 경제 소식: 캐나다와 인도가 경제동반자협정 협상 타결로 관세 95% 이상을 철폐했으며, 재경부는 글로벌 핵심 투자자 협의체 화상회의를 진행했고, 류진 한국경제인협회 회장은 글로벌 비즈니스 리더스 서밋에 참석했으며, 재경부는 서울대와 한국외대에서 KSP 혁신 논의를 진행했다.\n- 증시·환율: 한국 경제 뉴스에서 환율 전망에 대한 전문가 분석이 보도되었다. 전문가들은 원화 가치 하락 가능성에 대해 우려를 표명하고 있다. 특히, 환율이 1500원대에 도달할 수 있다는 전망이 제기되고 있다. 이는 최근 경제 상황과 국제 시장의 흐름을 반영한 분석이다. 해당 전망은 향후 환율 동향에 대한 중요한 참고 자료로 여겨지고 있다.",
+      "en": "- Rates, Deposits & Investment Products: The Future Fund aims for a return rate exceeding government bond issuance interest rates.\n- Real Estate: Major issues related to the Korean real estate market are receiving attention. There is controversy regarding the reliability of weekly housing price statistics. Discrepancies between statistics from the Korea Real Estate Agency and KB Real Estate are exacerbating market confusion. The construction rate of private rental housing dropped sharply by 40% compared to the previous month. Hong Jisun expressed a position that she does not believe the Seoul housing prices have stabilized.\n- Other Economic News: Canada and India eliminated tariffs on over 95% through the conclusion of negotiations on the Economic Partnership Agreement, the Ministry of Economy and Finance held a video conference for the Global Core Investor Negotiation Forum, Ryu Jin, President of the Korea Chamber of Commerce and Industry, attended the Global Business Leaders Summit, and the Ministry of Economy and Finance held discussions on KSP innovation at Seoul National University and Hankuk University of Foreign Studies.\n- Stocks & FX: Expert analysis on exchange rate forecasts was reported in Korean economic news. Experts are expressing concerns about the possibility of the won's value declining. In particular, there is a forecast suggesting that the exchange rate could reach the 1500 won range. This analysis reflects the recent economic situation and international market trends. This forecast is considered an important reference for future exchange rate trends."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "미래기금이 국채 조달금리를 웃도는 수익률을 목표로 하고 있다.",
+        "lineEn": "The Future Fund aims for a return rate exceeding government bond issuance interest rates.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "미래기금, '국채 조달금리' 웃도는 수익률 정조준",
+            "link": "https://www.hankyung.com/article/2026121367861",
+            "source": "한국경제 경제"
+          }
+        ]
+      },
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "한국 부동산 시장 관련 주요 이슈가 주목받고 있다. 주간 집값 통계의 신뢰성에 대한 논란이 일고 있다. 한국부동산원과 KB부동산의 통계가 엇갈리며 시장 혼란을 가중시키고 있다. 민간임대 주택 착공률은 전월 대비 40% 급감했다. 홍지선은 서울 집값이 안정세를 정착했다고 판단하지 않는 입장을 밝혔다.",
+        "lineEn": "Major issues related to the Korean real estate market are receiving attention. There is controversy regarding the reliability of weekly housing price statistics. Discrepancies between statistics from the Korea Real Estate Agency and KB Real Estate are exacerbating market confusion. The construction rate of private rental housing dropped sharply by 40% compared to the previous month. Hong Jisun expressed a position that she does not believe the Seoul housing prices have stabilized.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "불안 증폭 vs 시장 척도…'주간 집값 통계' 수술대 오르나",
+            "link": "https://www.hankyung.com/article/2026121367581",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "한국부동산원-KB부동산, 엇갈리는 통계 왜",
+            "link": "https://www.hankyung.com/article/2026121367571",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "'전·월세 안전판' 민간임대 착공 40% 급감",
+            "link": "https://www.hankyung.com/article/2026121367691",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "기업형 임대주택 속도 못내는 까닭",
+            "link": "https://www.hankyung.com/article/2026121367021",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "홍지선 \"서울 집값, 안정세 정착됐단 판단 일러\"…토허제 재지정에 무게",
+            "link": "https://www.hankyung.com/article/2026121367031",
+            "source": "한국경제 부동산"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "캐나다와 인도가 경제동반자협정 협상 타결로 관세 95% 이상을 철폐했으며, 재경부는 글로벌 핵심 투자자 협의체 화상회의를 진행했고, 류진 한국경제인협회 회장은 글로벌 비즈니스 리더스 서밋에 참석했으며, 재경부는 서울대와 한국외대에서 KSP 혁신 논의를 진행했다.",
+        "lineEn": "Canada and India eliminated tariffs on over 95% through the conclusion of negotiations on the Economic Partnership Agreement, the Ministry of Economy and Finance held a video conference for the Global Core Investor Negotiation Forum, Ryu Jin, President of the Korea Chamber of Commerce and Industry, attended the Global Business Leaders Summit, and the Ministry of Economy and Finance held discussions on KSP innovation at Seoul National University and Hankuk University of Foreign Studies.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "캐나다·인도, 경제동반자협정 협상 타결…관세 95% 이상 철폐",
+            "link": "https://www.newsis.com/view/NISX20261213_0003906866",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[경제스냅] 재경부, 글로벌 핵심 투자자 협의체 화상회의",
+            "link": "https://www.yna.co.kr/view/AKR20261213017600002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "[동정] 류진 한국경제인협회 회장, 글로벌 비즈니스 리더스 서밋 참석",
+            "link": "https://www.yna.co.kr/view/AKR20261213018600003",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "[경제스냅] 재경부, 서울대·한국외대서 KSP 혁신 논의",
+            "link": "https://www.yna.co.kr/view/AKR20261213017500002",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "한국 경제 뉴스에서 환율 전망에 대한 전문가 분석이 보도되었다. 전문가들은 원화 가치 하락 가능성에 대해 우려를 표명하고 있다. 특히, 환율이 1500원대에 도달할 수 있다는 전망이 제기되고 있다. 이는 최근 경제 상황과 국제 시장의 흐름을 반영한 분석이다. 해당 전망은 향후 환율 동향에 대한 중요한 참고 자료로 여겨지고 있다.",
+        "lineEn": "Expert analysis on exchange rate forecasts was reported in Korean economic news. Experts are expressing concerns about the possibility of the won's value declining. In particular, there is a forecast suggesting that the exchange rate could reach the 1500 won range. This analysis reflects the recent economic situation and international market trends. This forecast is considered an important reference for future exchange rate trends.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "\"1500원대 다시 보기 어려울 수도\"…전문가 분석한 환율 전망",
+            "link": "https://www.newsis.com/view/NISX20261213_0003906659",
+            "source": "뉴시스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
