@@ -12407,5 +12407,159 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 증시·환율: 홍콩 증시는 미국 기술주 강세에 힘입어 반등하며 0.72% 상승 마감했다. 헝다자동차는 홍콩 증시에서 상장폐지가 결정되며 부채 규모가 6조4700억원으로 나타났다. 중국 증시는 상하이지수가 0.1% 상승하며 상승세를 이어갔다. 코스피는 저가 매수에 힘입어 1.3% 반등했고, 코스닥은 3.7% 올랐다. 일본 증시는 AI 훈풍에 힘입어 상승세를 보이며 내년 닛케이 8만선 도달 전망이 제기됐다.\n- 기타 경제 소식: 5대은행의 가계대출 여력은 1.8조원에 불과해 연말 대출 문턱이 여전히 높은 것으로 나타났다. 대출받은 신혼부부 10쌍 중 3쌍은 3억 이상을 빌린 것으로 드러나 빚 부담이 가중되고 있다. 경제 6단체는 정년연장 관련 입법 중단을 촉구하며 관련 논의가 이어지고 있다. 주식 투자에 나선 개인 투자자들은 연말 대출 한도가 줄어들면서 자금 운용에 어려움을 겪고 있다. 우리은행은 신규 신용대출 한도를 1천만원으로 설정하고 연말까지 총량 관리를 강화하기로 했다.\n- 부동산: 내년 4만5000가구가 재건축이 가능해져 주택 공급에 영향을 줄 것으로 보인다. 서울에서는 20억 원 이상 아파트는 거래가 주춤했지만, 일부 지역에서는 집값이 급등하며 매매가 활발하다. 공정위는 재건축 수주전에서 담합 의혹이 있는 건설사를 현장조사를 진행 중이다. 부동산감독원은 집값 띄우기와 부정청약을 직접 조사하고 수사에 나서고 있다. 분당에서는 집값이 하락하면서 현재가 세일 기회로 주목받고 있다.\n- 금리·예금·투자상품: 한국 금융시장에서 장단기 금리 역전 가능성에 대한 우려가 커지고 있다. 코스피 상승폭이 축소되며 국고채 금리 장기물은 하락했다. 3년물 국고채 금리는 연 3.558%를 기록했다. 기준금리 인상에도 불구하고 은행주는 약세를 보이고 있다. 이는 경제성장에 대한 우려가 과도하다는 분석이 나오고 있는 것으로 보인다.",
+      "en": "- Stocks & FX: The Hong Kong stock market rose 0.72% and closed higher, driven by a strong performance in U.S. technology stocks. Hengda Automobile had its delisting decided on the Hong Kong stock market, revealing a debt size of 6,470,000,000,000 won. The Chinese stock market continued its upward trend, with the Shanghai Composite Index rising 0.1%. The KOSPI rebounded 1.3% due to low-price buying, and the KOSDAQ rose 3.7%. The Japanese stock market rose, driven by the AI boom, and expectations arose that the Nikkei could reach the 80,000 level next year.\n- Other Economic News: The lending capacity of the five major banks for household loans is only 1,800,000,000,000 won, indicating that the threshold for loans at year-end remains high. Among 10 newlywed couples who took out loans, 3 couples borrowed more than 300,000,000 won, increasing their debt burden. Six economic organizations are calling for a halt to legislation related to extending retirement age, with related discussions continuing. Individual investors participating in stock investments are experiencing difficulties in managing funds due to reduced year-end loan limits. Woori Bank has set the new credit loan limit at 10,000,000 won and decided to strengthen total amount management until year-end.\n- Real Estate: It is expected that 40,0005000 households will be eligible for reconstruction next year, which will affect housing supply. In Seoul, transactions of apartments priced at over 2,000,000,000 won have slowed down, but in some areas, house prices have sharply increased, leading to active sales. The Fair Trade Commission is conducting on-site investigations into construction companies suspected of colluding in reconstruction bidding. The Real Estate Supervisory Agency is directly investigating price manipulation and fraudulent applications, and is proceeding with investigations. In Bundang, house prices have fallen, drawing attention as a current price sale opportunity.\n- Rates, Deposits & Investment Products: Concerns about the possibility of an inversion in short- and long-term interest rates in the Korean financial market are increasing. The Kospi's rise has narrowed, and long-term government bond rates have fallen. The 3-year government bond rate stood at 3.558% annually. Despite the increase in the benchmark interest rate, banking stocks are showing weakness. This appears to be due to analyses suggesting that concerns about economic growth are excessive."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "홍콩 증시는 미국 기술주 강세에 힘입어 반등하며 0.72% 상승 마감했다. 헝다자동차는 홍콩 증시에서 상장폐지가 결정되며 부채 규모가 6조4700억원으로 나타났다. 중국 증시는 상하이지수가 0.1% 상승하며 상승세를 이어갔다. 코스피는 저가 매수에 힘입어 1.3% 반등했고, 코스닥은 3.7% 올랐다. 일본 증시는 AI 훈풍에 힘입어 상승세를 보이며 내년 닛케이 8만선 도달 전망이 제기됐다.",
+        "lineEn": "The Hong Kong stock market rose 0.72% and closed higher, driven by a strong performance in U.S. technology stocks. Hengda Automobile had its delisting decided on the Hong Kong stock market, revealing a debt size of 6,470,000,000,000 won. The Chinese stock market continued its upward trend, with the Shanghai Composite Index rising 0.1%. The KOSPI rebounded 1.3% due to low-price buying, and the KOSDAQ rose 3.7%. The Japanese stock market rose, driven by the AI boom, and expectations arose that the Nikkei could reach the 80,000 level next year.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "[올댓차이나] 홍콩 증시, 美 기술주 강세에 반등 마감…H주 0.72%↑",
+            "link": "https://www.newsis.com/view/NISX20261214_0003908613",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[올댓차이나] 헝다자동차, 홍콩 증시서 상장폐지…부채 6조4700억원",
+            "link": "https://www.newsis.com/view/NISX20261214_0003908561",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[올댓차이나] 중국 증시 상승 마감…상하이지수 0.1%↑",
+            "link": "https://www.newsis.com/view/NISX20261214_0003908207",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "코스피, 저가매수에 급락 딛고 1.3% 반등…코스닥 3.7%↑(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261214135200008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "日 증시, AI 훈풍 타고 상승세…내년 닛케이 8만선 전망도",
+            "link": "https://www.newsis.com/view/NISX20261214_0003908175",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "5대은행의 가계대출 여력은 1.8조원에 불과해 연말 대출 문턱이 여전히 높은 것으로 나타났다. 대출받은 신혼부부 10쌍 중 3쌍은 3억 이상을 빌린 것으로 드러나 빚 부담이 가중되고 있다. 경제 6단체는 정년연장 관련 입법 중단을 촉구하며 관련 논의가 이어지고 있다. 주식 투자에 나선 개인 투자자들은 연말 대출 한도가 줄어들면서 자금 운용에 어려움을 겪고 있다. 우리은행은 신규 신용대출 한도를 1천만원으로 설정하고 연말까지 총량 관리를 강화하기로 했다.",
+        "lineEn": "The lending capacity of the five major banks for household loans is only 1,800,000,000,000 won, indicating that the threshold for loans at year-end remains high. Among 10 newlywed couples who took out loans, 3 couples borrowed more than 300,000,000 won, increasing their debt burden. Six economic organizations are calling for a halt to legislation related to extending retirement age, with related discussions continuing. Individual investors participating in stock investments are experiencing difficulties in managing funds due to reduced year-end loan limits. Woori Bank has set the new credit loan limit at 10,000,000 won and decided to strengthen total amount management until year-end.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "5대은행 가계대출 여력 1.8조뿐…연말 대출 문턱 여전",
+            "link": "https://www.hankyung.com/article/202612149370i",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "대출받은 신혼부부 10쌍 중 3쌍, 3억 이상 빌려…빚 부담 '눈덩이'",
+            "link": "https://www.hankyung.com/article/2026121492341",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "경제 6단체, 정년연장 입법 중단 촉구",
+            "link": "https://www.hankyung.com/article/2026121493671",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "개미들 주식 사려 '마통' 뚫더니…연말 대출 한도 확 줄인다",
+            "link": "https://www.hankyung.com/article/202612149162i",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "우리은행, 신규 신용대출 한도 1천만원으로…연말까지 총량 관리",
+            "link": "https://www.yna.co.kr/view/AKR20261214151600002",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "내년 4만5000가구가 재건축이 가능해져 주택 공급에 영향을 줄 것으로 보인다. 서울에서는 20억 원 이상 아파트는 거래가 주춤했지만, 일부 지역에서는 집값이 급등하며 매매가 활발하다. 공정위는 재건축 수주전에서 담합 의혹이 있는 건설사를 현장조사를 진행 중이다. 부동산감독원은 집값 띄우기와 부정청약을 직접 조사하고 수사에 나서고 있다. 분당에서는 집값이 하락하면서 현재가 세일 기회로 주목받고 있다.",
+        "lineEn": "It is expected that 40,0005000 households will be eligible for reconstruction next year, which will affect housing supply. In Seoul, transactions of apartments priced at over 2,000,000,000 won have slowed down, but in some areas, house prices have sharply increased, leading to active sales. The Fair Trade Commission is conducting on-site investigations into construction companies suspected of colluding in reconstruction bidding. The Real Estate Supervisory Agency is directly investigating price manipulation and fraudulent applications, and is proceeding with investigations. In Bundang, house prices have fallen, drawing attention as a current price sale opportunity.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "내년 4만5000가구 '재건축' 가능해진다",
+            "link": "https://www.hankyung.com/article/2026121493421",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "20억 넘는 아파트는 주춤한데…서울서 불티나게 팔린 집",
+            "link": "https://www.hankyung.com/article/2026121493391",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "재건축 수주전 실종에…공정위, 건설사 '담합' 현장조사",
+            "link": "https://www.hankyung.com/article/2026121493431",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "집값 띄우기·부정청약 직접 조사·수사…부동산감독원 권한은",
+            "link": "https://www.yna.co.kr/view/AKR20261214156300003",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "집값 하락하는 분당, 지금이 세일 기회라는데? [n억집]",
+            "link": "https://www.mk.co.kr/news/realestate/12233829",
+            "source": "매일경제 부동산"
+          }
+        ]
+      },
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "한국 금융시장에서 장단기 금리 역전 가능성에 대한 우려가 커지고 있다. 코스피 상승폭이 축소되며 국고채 금리 장기물은 하락했다. 3년물 국고채 금리는 연 3.558%를 기록했다. 기준금리 인상에도 불구하고 은행주는 약세를 보이고 있다. 이는 경제성장에 대한 우려가 과도하다는 분석이 나오고 있는 것으로 보인다.",
+        "lineEn": "Concerns about the possibility of an inversion in short- and long-term interest rates in the Korean financial market are increasing. The Kospi's rise has narrowed, and long-term government bond rates have fallen. The 3-year government bond rate stood at 3.558% annually. Despite the increase in the benchmark interest rate, banking stocks are showing weakness. This appears to be due to analyses suggesting that concerns about economic growth are excessive.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "美 이어 한국도 장단기 금리 역전 눈앞…경기침체 전조일까",
+            "link": "https://www.newsis.com/view/NISX20261214_0003908171",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "코스피 상승폭 축소에 국고채 금리 장기물은 하락(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261214144851008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "국고채 금리 대체로 하락…3년물 연 3.558%",
+            "link": "https://www.yna.co.kr/view/AKR20261214144800008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "기준금리 인상에도 은행주 약세…\"경제성장에 대한 우려 과도\"(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261214082551008",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
