@@ -1,67 +1,68 @@
 {
-  "updatedAt": "2026-12-14T10:42:58.663Z",
-  "asOf": "2026-12-14",
+  "updatedAt": "2026-12-15T16:45:34.509Z",
+  "asOf": "2026-12-16",
   "trackedFrom": "2026-08-18",
   "basis": "unique-arrival-key",
   "comparable": false,
   "gaps": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-15"
   ],
   "current": {
-    "from": "2026-12-08",
-    "to": "2026-12-14",
-    "sale": 772,
-    "jeonse": 2213,
-    "wolse": 2382,
-    "cancelArrived": 17,
-    "cancelDated": 13,
-    "direct": 45,
-    "directShare": 5.8,
-    "records": 166,
-    "judged": 592,
+    "from": "2026-12-10",
+    "to": "2026-12-16",
+    "sale": 666,
+    "jeonse": 1856,
+    "wolse": 2016,
+    "cancelArrived": 15,
+    "cancelDated": 7,
+    "direct": 38,
+    "directShare": 5.7,
+    "records": 124,
+    "judged": 462,
     "districts": [
+      "11545",
       "11350",
-      "11500",
-      "11290"
-    ],
-    "months": {
-      "sale": {
-        "202611": 486,
-        "202612": 286
-      },
-      "rent": {
-        "202611": 1301,
-        "202612": 3294
-      }
-    }
-  },
-  "previous": {
-    "from": "2026-12-01",
-    "to": "2026-12-07",
-    "sale": 933,
-    "jeonse": 1792,
-    "wolse": 2062,
-    "cancelArrived": 25,
-    "cancelDated": 15,
-    "direct": 114,
-    "directShare": 12.2,
-    "records": 194,
-    "judged": 695,
-    "districts": [
-      "11350",
-      "11740",
       "11500"
     ],
     "months": {
       "sale": {
-        "202610": 33,
-        "202611": 850,
-        "202612": 50
+        "202611": 348,
+        "202612": 318
       },
       "rent": {
-        "202610": 165,
-        "202611": 2643,
-        "202612": 1046
+        "202611": 1078,
+        "202612": 2794
+      }
+    }
+  },
+  "previous": {
+    "from": "2026-12-03",
+    "to": "2026-12-09",
+    "sale": 989,
+    "jeonse": 2243,
+    "wolse": 2410,
+    "cancelArrived": 24,
+    "cancelDated": 18,
+    "direct": 71,
+    "directShare": 7.2,
+    "records": 210,
+    "judged": 769,
+    "districts": [
+      "11350",
+      "11500",
+      "11230"
+    ],
+    "months": {
+      "sale": {
+        "202610": 12,
+        "202611": 826,
+        "202612": 151
+      },
+      "rent": {
+        "202610": 61,
+        "202611": 1953,
+        "202612": 2639
       }
     }
   }
