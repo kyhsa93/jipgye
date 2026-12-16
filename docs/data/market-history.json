@@ -1700,10 +1700,17 @@
   {
     "date": "2026-12-16",
     "kospi": {
-      "value": "5,131.24",
-      "change": "66.92",
-      "direction": "RISING",
-      "asOf": "12/14"
+      "value": "5,010.04",
+      "change": "-121.20",
+      "direction": "FALLING",
+      "asOf": "12/15"
+    },
+    "usdKrw": {
+      "value": 1335.7,
+      "asOf": "12/16",
+      "prevValue": 1321.5,
+      "change": "14.20",
+      "direction": "RISING"
     },
     "baseRate": {
       "value": "3.25",
