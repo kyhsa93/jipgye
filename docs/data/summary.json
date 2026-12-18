@@ -1,45 +1,104 @@
 {
-  "updatedAt": "2026-12-17T03:18:20.143Z",
+  "updatedAt": "2026-12-18T02:18:05.008Z",
   "model": "qwen3:14b",
   "summary": {
-    "ko": "- 기타 경제 소식: 김성환은 일본에서 청년대표단과 만나 순환경제 정책 제안을 청취했다. 한중일 환경장관은 일본에서 회동하며 기후위기와 대기질, 순환경제 협력 상황을 점검했다. 한중일 기업들은 요코하마에서 원탁회의를 열어 탄소중립과 순환경제 해법을 모색했다. NH농협금융은 서울지방보훈청과 함께 보훈가정 쌀 꾸러미 나눔 활동을 진행했다. 해수부와 전남광주시는 연안 경제 활성화를 위한 정책협의회를 개최했다.\n- 금리·예금·투자상품: 금리·예금·투자상품: 美 연준 부의장 \"내년 금리 결정, 에너지 가격·AI 투자가 관건\", 국고채 금리 일제히 상승…3년물 장중 연 3.496%, [경제스냅] 교보SBI저축은행, 소아암 환아 헌혈증 500매 기부\n- 부동산: 서울 84㎡ 아파트의 보증금이 1억 원으로 올랐으며, 전세 물량 감소로 월세도 상승하고 있다. 국토부는 청담동 아파트 배달 갈등에 대해 플랫폼 업계의 의견을 수렴하고 있다. 70대 부부가 소유한 8억 원 규모의 아파트에서 월 463만 원의 임대 수익이 발생하고 있다. 수도권 주택을 안심신탁으로 임대하면 지방으로 이사해도 주택연금을 계속 수령할 수 있다. 안심신탁과 주택연금을 연계해 연금을 유지하면서 월세 수익을 얻는 방식이 시행되고 있다.\n- 증시·환율: 코스피는 장중 2% 안팎 상승해 5,100대 등락했고, 코스닥은 1%대 상승했으며, 중국 증시는 상하이지수가 0.15% 상승 출발했다.",
-    "en": "- Other Economic News: Kim Seong-hwan met with the youth delegation in Japan and listened to their proposal for a circular economy policy. The environment ministers of South Korea, China, and Japan held a meeting in Japan to review the situation regarding cooperation on climate crisis, air quality, and the circular economy. South Korea, China, and Japan's businesses held a roundtable meeting in Yokohama to explore solutions for carbon neutrality and the circular economy. NH Nonghyup Financial held a rice distribution event for veterans' families together with the Seoul Regional Veterans' Affairs Office. The Ministry of Oceans and Fisheries and the Gwangju Metropolitan City of Jeonnam held a policy coordination meeting to promote coastal economic revitalization.\n- Rates, Deposits & Investment Products: Rates, Deposits & Investment Products: 美 연준 부의장 \"내년 금리 결정, 에너지 가격·AI 투자가 관건\", 국고채 금리 일제히 상승…3년물 장중 연 3.496%, [경제스냅] 교보SBI저축은행, 소아암 환아 헌혈증 500매 기부\n- Real Estate: The deposit for an 84㎡ apartment in Seoul has risen to 100,000,000 won, and monthly rent is also increasing due to a decrease in the supply of leasehold properties. The Ministry of Land, Infrastructure and Transport is collecting opinions from the platform industry regarding the delivery conflict at an apartment in Cheongdam-dong. A monthly rental income of 4,630,000 won is being generated from an apartment worth 800,000,000 won owned by a couple in their 70s. If a housing unit in the Seoul metropolitan area is leased through Anshin Trust, residents can continue to receive housing pension benefits even after moving to another region. A method is being implemented that links Anshin Trust and housing pension to maintain the pension while earning rental income.\n- Stocks & FX: The KOSPI rose by about 2% during the day, fluctuating around 5,100, and the KOSDAQ rose by about 1%. The Chinese market's Shanghai index opened with a 0.15% increase."
+    "ko": "- 증시·환율: 중국 증시는 상하이지수가 0.27% 상승하며 출발했다. 코스피는 보합권에서 등락하며 방향성을 탐색했고, 코스닥은 1% 안팎 상승했다. 일본 증시는 AI와 반도체주 강세로 닛케이가 6만 회복하며 상승 출발했다. 코스피는 0.2% 하락 출발 후 보합권에서 등락했다. AI에 밀려 소프트웨어 기업이 사모대출로 200억달러 규모의 평가손실을 기록했다.\n- 부동산: 11월 전국 아파트 청약 경쟁률은 5.21대 1로 나타났으며, 서울의 경쟁률은 31개월 만에 최저 수준을 기록했다. 부동산원장은 주택문제 해결 방안으로 하루 통근 시간이 1시간인 도시를 제안했다. 노원·도봉 지역의 집값 상승 폭은 반토막 낮아졌고, 매물 증가율은 집값 하락 지역의 4배에 가까웠다. 대우건설은 괴정역 푸르지오 더 센트럴 견본주택을 오픈하고 분양에 들어갔다. 압구정3구역은 목동 8·10단지와 통합심의를 통과하며 1.3만가구 규모의 재건축을 추진 중이다.\n- 기타 경제 소식: 라이나생명이 AI비서 '피클'과 협력해 보험 업계에서 새로운 서비스를 도입했다. 우리은행은 어린이와 청소년을 대상으로 한 미술대회 '우리 아트콘'의 시상식을 진행했다. 라이나생명은 이번 협력을 통해 보험 업무의 디지털화를 가속화하고 있다. 우리은행은 문화예술 분야에 대한 지원을 강화하고 있는 것으로 보인다. 두 기사는 각각 다른 분야에서의 활동을 보여주는 사례다.\n- 금리·예금·투자상품: 한국은행이 금리 정책에 대해 팀장과 부장급 간부들이 의견을 나누며 금리 조정의 중요성을 강조했다. 농협은행은 예적금 금리를 0.15%p 인상하는 조치를 발표했다. 이는 은행권에서 예금 금리 인상이 이어지고 있는 상황을 반영한다. 한은 내부에서는 금리가 일방적으로 움직이는 것을 방지하기 위한 논의가 진행되고 있다. 농협은행의 금리 인상은 최근 금융시장의 변화에 따른 대응이다.",
+    "en": "- Stocks & FX: China's stock market opened with the Shanghai index rising 0.27%. The KOSPI fluctuated around flat territory, searching for direction, while the KOSDAQ rose about 1%. Japan's stock market rose on strong performance by AI and semiconductor stocks, with the Nikkei recovering to 60,000. The KOSPI fell 0.2% at the opening before fluctuating around flat territory. Software companies recorded evaluation losses of 20,000,000,000 dollars due to private debt, pressured by AI.\n- Real Estate: The apartment bidding competition rate nationwide in November was 5.21 to 1, and the competition rate in Seoul reached its lowest level in 31 months. The head of the real estate agency proposed a city where the daily commute time is one hour as a solution to housing issues. The price increase in the Nowon and Dobong areas has dropped by half, and the rate of increase in available properties was nearly four times that of areas where prices have fallen. Doowon Construction has opened the sample house for the PURCHIOT CENTRAL project at Gwaejeong Station and started the sales. The Apgujeong 3rd district has passed the integrated review with the Muldong 8·10 complex and is currently proceeding with a reconstruction project involving 13,000 units.\n- Other Economic News: Lina Life has introduced a new service in the insurance industry by collaborating with AI assistant \"Pickle.\" Our Bank held an awards ceremony for the art competition \"Our ArtCon,\" which targets children and teenagers. Lina Life is accelerating the digitalization of insurance services through this collaboration. Our Bank appears to be strengthening its support for the cultural and artistic fields. The two articles are examples showing activities in different fields.\n- Rates, Deposits & Investment Products: The Bank of Korea emphasized the importance of adjusting interest rates as team leaders and department heads discussed the interest rate policy. NH Bank announced a measure to increase deposit and savings interest rates by 0.15 percentage points. This reflects the situation in the banking sector where deposit interest rates are continuing to rise. Within the Bank of Korea, discussions are ongoing to prevent interest rates from moving unilaterally. NH Bank's interest rate increase is a response to recent changes in the financial market."
   },
   "highlights": [],
   "categories": [
     {
-      "key": "other",
-      "name": "기타 경제 소식",
-      "nameEn": "Other Economic News",
-      "lineKo": "김성환은 일본에서 청년대표단과 만나 순환경제 정책 제안을 청취했다. 한중일 환경장관은 일본에서 회동하며 기후위기와 대기질, 순환경제 협력 상황을 점검했다. 한중일 기업들은 요코하마에서 원탁회의를 열어 탄소중립과 순환경제 해법을 모색했다. NH농협금융은 서울지방보훈청과 함께 보훈가정 쌀 꾸러미 나눔 활동을 진행했다. 해수부와 전남광주시는 연안 경제 활성화를 위한 정책협의회를 개최했다.",
-      "lineEn": "Kim Seong-hwan met with the youth delegation in Japan and listened to their proposal for a circular economy policy. The environment ministers of South Korea, China, and Japan held a meeting in Japan to review the situation regarding cooperation on climate crisis, air quality, and the circular economy. South Korea, China, and Japan's businesses held a roundtable meeting in Yokohama to explore solutions for carbon neutrality and the circular economy. NH Nonghyup Financial held a rice distribution event for veterans' families together with the Seoul Regional Veterans' Affairs Office. The Ministry of Oceans and Fisheries and the Gwangju Metropolitan City of Jeonnam held a policy coordination meeting to promote coastal economic revitalization.",
+      "key": "stocks",
+      "name": "증시·환율",
+      "nameEn": "Stocks & FX",
+      "lineKo": "중국 증시는 상하이지수가 0.27% 상승하며 출발했다. 코스피는 보합권에서 등락하며 방향성을 탐색했고, 코스닥은 1% 안팎 상승했다. 일본 증시는 AI와 반도체주 강세로 닛케이가 6만 회복하며 상승 출발했다. 코스피는 0.2% 하락 출발 후 보합권에서 등락했다. AI에 밀려 소프트웨어 기업이 사모대출로 200억달러 규모의 평가손실을 기록했다.",
+      "lineEn": "China's stock market opened with the Shanghai index rising 0.27%. The KOSPI fluctuated around flat territory, searching for direction, while the KOSDAQ rose about 1%. Japan's stock market rose on strong performance by AI and semiconductor stocks, with the Nikkei recovering to 60,000. The KOSPI fell 0.2% at the opening before fluctuating around flat territory. Software companies recorded evaluation losses of 20,000,000,000 dollars due to private debt, pressured by AI.",
       "isFallback": false,
       "fallbackReason": null,
       "degraded": false,
       "items": [
         {
-          "title": "김성환, 日서 청년대표단 만나…순환경제 정책제안 청취",
-          "link": "https://www.newsis.com/view/NISX20261217_0003912649",
+          "title": "[올댓차이나] 중국 증시 상승 출발…상하이지수 0.27%↑",
+          "link": "https://www.newsis.com/view/NISX20261218_0003914731",
           "source": "뉴시스 경제"
         },
         {
-          "title": "한중일 환경장관, 日서 회동…기후위기·대기질·순환경제 협력 점검",
-          "link": "https://www.newsis.com/view/NISX20261217_0003912690",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "한중일 기업, 탄소중립·순환경제 해법 찾는다…요코하마서 원탁회의",
-          "link": "https://www.newsis.com/view/NISX20261217_0003912619",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "[경제스냅] NH농협금융, 서울지방보훈청과 '보훈가정 쌀 꾸러미 나눔'",
-          "link": "https://www.yna.co.kr/view/AKR20261217079500002",
+          "title": "코스피, 보합권 등락하며 방향성 탐색…코스닥 1% 안팎 상승(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261218038051008",
           "source": "연합뉴스 경제"
         },
         {
-          "title": "해수부-전남광주시, '연안 경제 활성화' 정책협의회",
-          "link": "https://www.yna.co.kr/view/AKR20261217054100051",
+          "title": "日 증시, AI·반도체주 강세에 상승 출발…닛케이 6만 회복",
+          "link": "https://www.newsis.com/view/NISX20261218_0003914381",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "코스피, 0.2% 하락 출발 후 보합권서 등락",
+          "link": "https://www.yna.co.kr/view/AKR20261218038000008",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "AI에 밀린 소프트웨어 기업…사모대출 200억달러 평가손실",
+          "link": "https://www.hankyung.com/article/202612187890i",
+          "source": "한국경제 경제"
+        }
+      ]
+    },
+    {
+      "key": "realestate",
+      "name": "부동산",
+      "nameEn": "Real Estate",
+      "lineKo": "11월 전국 아파트 청약 경쟁률은 5.21대 1로 나타났으며, 서울의 경쟁률은 31개월 만에 최저 수준을 기록했다. 부동산원장은 주택문제 해결 방안으로 하루 통근 시간이 1시간인 도시를 제안했다. 노원·도봉 지역의 집값 상승 폭은 반토막 낮아졌고, 매물 증가율은 집값 하락 지역의 4배에 가까웠다. 대우건설은 괴정역 푸르지오 더 센트럴 견본주택을 오픈하고 분양에 들어갔다. 압구정3구역은 목동 8·10단지와 통합심의를 통과하며 1.3만가구 규모의 재건축을 추진 중이다.",
+      "lineEn": "The apartment bidding competition rate nationwide in November was 5.21 to 1, and the competition rate in Seoul reached its lowest level in 31 months. The head of the real estate agency proposed a city where the daily commute time is one hour as a solution to housing issues. The price increase in the Nowon and Dobong areas has dropped by half, and the rate of increase in available properties was nearly four times that of areas where prices have fallen. Doowon Construction has opened the sample house for the PURCHIOT CENTRAL project at Gwaejeong Station and started the sales. The Apgujeong 3rd district has passed the integrated review with the Muldong 8·10 complex and is currently proceeding with a reconstruction project involving 13,000 units.",
+      "isFallback": false,
+      "fallbackReason": null,
+      "degraded": false,
+      "items": [
+        {
+          "title": "11월 전국 아파트 청약 경쟁률 5.21대 1…서울 31개월 만에 최저",
+          "link": "https://www.mk.co.kr/news/realestate/12237617",
+          "source": "매일경제 부동산"
+        },
+        {
+          "title": "부동산원장, 주택문제 해법으로 '하루 통근 1시간 도시' 제안",
+          "link": "https://www.yna.co.kr/view/AKR20261218063200003",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "‘천정부지’ 노원·도봉 오름폭 반토막…매물 증가율도 집값 하락 지역 4배 육박",
+          "link": "https://www.mk.co.kr/news/economy/12237578",
+          "source": "매일경제 부동산"
+        },
+        {
+          "title": "대우건설, 괴정역 푸르지오 더 센트럴 견본주택 오픈…분양 돌입",
+          "link": "https://www.newsis.com/view/NISX20261218_0003914408",
+          "source": "뉴시스 경제"
+        },
+        {
+          "title": "압구정3구역, 목동 8·10단지 통합심의 통과…1.3만가구 재건축 속도",
+          "link": "https://www.mk.co.kr/news/realestate/12237250",
+          "source": "매일경제 부동산"
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "name": "기타 경제 소식",
+      "nameEn": "Other Economic News",
+      "lineKo": "라이나생명이 AI비서 '피클'과 협력해 보험 업계에서 새로운 서비스를 도입했다. 우리은행은 어린이와 청소년을 대상으로 한 미술대회 '우리 아트콘'의 시상식을 진행했다. 라이나생명은 이번 협력을 통해 보험 업무의 디지털화를 가속화하고 있다. 우리은행은 문화예술 분야에 대한 지원을 강화하고 있는 것으로 보인다. 두 기사는 각각 다른 분야에서의 활동을 보여주는 사례다.",
+      "lineEn": "Lina Life has introduced a new service in the insurance industry by collaborating with AI assistant \"Pickle.\" Our Bank held an awards ceremony for the art competition \"Our ArtCon,\" which targets children and teenagers. Lina Life is accelerating the digitalization of insurance services through this collaboration. Our Bank appears to be strengthening its support for the cultural and artistic fields. The two articles are examples showing activities in different fields.",
+      "isFallback": false,
+      "fallbackReason": null,
+      "degraded": false,
+      "items": [
+        {
+          "title": "[경제스냅] 라이나생명, AI비서 '피클'과 협력…\"국내 보험사 최초\"",
+          "link": "https://www.yna.co.kr/view/AKR20261218062200002",
+          "source": "연합뉴스 경제"
+        },
+        {
+          "title": "[경제스냅] 우리은행, 어린이·청소년 미술대회 '우리 아트콘' 시상식",
+          "link": "https://www.yna.co.kr/view/AKR20261218040500002",
           "source": "연합뉴스 경제"
         }
       ]
@@ -48,85 +107,21 @@
       "key": "rates",
       "name": "금리·예금·투자상품",
       "nameEn": "Rates, Deposits & Investment Products",
-      "lineKo": "금리·예금·투자상품: 美 연준 부의장 \"내년 금리 결정, 에너지 가격·AI 투자가 관건\", 국고채 금리 일제히 상승…3년물 장중 연 3.496%, [경제스냅] 교보SBI저축은행, 소아암 환아 헌혈증 500매 기부",
-      "lineEn": "Rates, Deposits & Investment Products: 美 연준 부의장 \"내년 금리 결정, 에너지 가격·AI 투자가 관건\", 국고채 금리 일제히 상승…3년물 장중 연 3.496%, [경제스냅] 교보SBI저축은행, 소아암 환아 헌혈증 500매 기부",
-      "isFallback": true,
-      "fallbackReason": "unverified-entity",
-      "degraded": false,
-      "items": [
-        {
-          "title": "美 연준 부의장 \"내년 금리 결정, 에너지 가격·AI 투자가 관건\"",
-          "link": "https://www.newsis.com/view/NISX20261217_0003912835",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "국고채 금리 일제히 상승…3년물 장중 연 3.496%",
-          "link": "https://www.yna.co.kr/view/AKR20261217093900008",
-          "source": "연합뉴스 경제"
-        },
-        {
-          "title": "[경제스냅] 교보SBI저축은행, 소아암 환아 헌혈증 500매 기부",
-          "link": "https://www.yna.co.kr/view/AKR20261217073200002",
-          "source": "연합뉴스 경제"
-        }
-      ]
-    },
-    {
-      "key": "realestate",
-      "name": "부동산",
-      "nameEn": "Real Estate",
-      "lineKo": "서울 84㎡ 아파트의 보증금이 1억 원으로 올랐으며, 전세 물량 감소로 월세도 상승하고 있다. 국토부는 청담동 아파트 배달 갈등에 대해 플랫폼 업계의 의견을 수렴하고 있다. 70대 부부가 소유한 8억 원 규모의 아파트에서 월 463만 원의 임대 수익이 발생하고 있다. 수도권 주택을 안심신탁으로 임대하면 지방으로 이사해도 주택연금을 계속 수령할 수 있다. 안심신탁과 주택연금을 연계해 연금을 유지하면서 월세 수익을 얻는 방식이 시행되고 있다.",
-      "lineEn": "The deposit for an 84㎡ apartment in Seoul has risen to 100,000,000 won, and monthly rent is also increasing due to a decrease in the supply of leasehold properties. The Ministry of Land, Infrastructure and Transport is collecting opinions from the platform industry regarding the delivery conflict at an apartment in Cheongdam-dong. A monthly rental income of 4,630,000 won is being generated from an apartment worth 800,000,000 won owned by a couple in their 70s. If a housing unit in the Seoul metropolitan area is leased through Anshin Trust, residents can continue to receive housing pension benefits even after moving to another region. A method is being implemented that links Anshin Trust and housing pension to maintain the pension while earning rental income.",
+      "lineKo": "한국은행이 금리 정책에 대해 팀장과 부장급 간부들이 의견을 나누며 금리 조정의 중요성을 강조했다. 농협은행은 예적금 금리를 0.15%p 인상하는 조치를 발표했다. 이는 은행권에서 예금 금리 인상이 이어지고 있는 상황을 반영한다. 한은 내부에서는 금리가 일방적으로 움직이는 것을 방지하기 위한 논의가 진행되고 있다. 농협은행의 금리 인상은 최근 금융시장의 변화에 따른 대응이다.",
+      "lineEn": "The Bank of Korea emphasized the importance of adjusting interest rates as team leaders and department heads discussed the interest rate policy. NH Bank announced a measure to increase deposit and savings interest rates by 0.15 percentage points. This reflects the situation in the banking sector where deposit interest rates are continuing to rise. Within the Bank of Korea, discussions are ongoing to prevent interest rates from moving unilaterally. NH Bank's interest rate increase is a response to recent changes in the financial market.",
       "isFallback": false,
       "fallbackReason": null,
       "degraded": false,
       "items": [
         {
-          "title": "전세 씨 마르자 월세도 ‘껑충’…서울 84㎡ 보증금 1억 뛰었다",
-          "link": "https://www.mk.co.kr/news/realestate/12236561",
-          "source": "매일경제 부동산"
+          "title": "한은 팀·부장 일동도 반기…“이전 일방 추진시 금리도 마음대로 움직일 수 있어”",
+          "link": "https://www.hankyung.com/article/202612188206i",
+          "source": "한국경제 경제"
         },
         {
-          "title": "국토부, '청담동 아파트 배달 갈등' 플랫폼 업계 의견 듣는다",
-          "link": "https://www.newsis.com/view/NISX20261217_0003912969",
-          "source": "뉴시스 경제"
-        },
-        {
-          "title": "8억대 아파트 가진 70대 부부, 월 463만원 '따박따박'…뭐길래",
-          "link": "https://www.hankyung.com/article/202612175758i",
-          "source": "한국경제 부동산"
-        },
-        {
-          "title": "수도권 집 안심신탁으로 임대하고 지방 가면 주택연금 계속 수령",
-          "link": "https://www.yna.co.kr/view/AKR20261217072500003",
+          "title": "은행 예적금 금리 줄줄이 오른다…농협은행도 0.15%p 인상",
+          "link": "https://www.yna.co.kr/view/AKR20261218052900002",
           "source": "연합뉴스 경제"
-        },
-        {
-          "title": "연금 유지하며 월세 수익까지… ‘안심신탁-주택연금’ 연계 시행",
-          "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/17/575L5BYJTRH6HC766L3D5GUNAA/",
-          "source": "조선비즈 부동산"
-        }
-      ]
-    },
-    {
-      "key": "stocks",
-      "name": "증시·환율",
-      "nameEn": "Stocks & FX",
-      "lineKo": "코스피는 장중 2% 안팎 상승해 5,100대 등락했고, 코스닥은 1%대 상승했으며, 중국 증시는 상하이지수가 0.15% 상승 출발했다.",
-      "lineEn": "The KOSPI rose by about 2% during the day, fluctuating around 5,100, and the KOSDAQ rose by about 1%. The Chinese market's Shanghai index opened with a 0.15% increase.",
-      "isFallback": false,
-      "fallbackReason": null,
-      "degraded": true,
-      "items": [
-        {
-          "title": "코스피, 장중 2% 안팎 상승해 5,100대 등락…코스닥 1%대↑",
-          "link": "https://www.yna.co.kr/view/AKR20261217086400008",
-          "source": "연합뉴스 경제"
-        },
-        {
-          "title": "[올댓차이나] 중국 증시 상승 출발…상하이지수 0.15%↑",
-          "link": "https://www.newsis.com/view/NISX20261217_0003912915",
-          "source": "뉴시스 경제"
         }
       ]
     }
