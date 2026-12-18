@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:14:59.700Z",
+  "updatedAt": "2026-12-18T02:13:56.743Z",
   "months": 6,
   "sale": {
     "low": {
@@ -9,23 +9,23 @@
       "deals": 518
     },
     "top": {
-      "cells": 1219,
-      "median": 0.5,
-      "cheaperShare": 42.1,
+      "cells": 1225,
+      "median": 0.6,
+      "cheaperShare": 41.9,
       "deals": null
     }
   },
   "jeonse": {
     "low": {
-      "cells": 907,
+      "cells": 913,
       "median": -4.8,
-      "cheaperShare": 64.9,
-      "deals": 1379
+      "cheaperShare": 64.7,
+      "deals": 1392
     },
     "top": {
-      "cells": 2728,
+      "cells": 2741,
       "median": 0,
-      "cheaperShare": 41.8,
+      "cheaperShare": 41.7,
       "deals": null
     }
   },
@@ -43,8 +43,8 @@
         "cells": 57,
         "median": -3.7,
         "band": {
-          "low": -7.9,
-          "high": -2.7
+          "low": -8,
+          "high": -2.4
         }
       }
     },
@@ -59,10 +59,10 @@
       "distinct": false,
       "jeonse": {
         "cells": 103,
-        "median": -8.9,
+        "median": -8.3,
         "band": {
-          "low": -6.9,
-          "high": -3.3
+          "low": -7.5,
+          "high": -3
         },
         "distinct": true
       }
@@ -72,16 +72,16 @@
       "cells": 24,
       "median": -7.2,
       "band": {
-        "low": -9,
+        "low": -8.9,
         "high": -5.2
       },
       "distinct": false,
       "jeonse": {
         "cells": 28,
-        "median": -6.2,
+        "median": -6.6,
         "band": {
-          "low": -9,
-          "high": -1.1
+          "low": -9.1,
+          "high": -0.5
         }
       }
     },
@@ -98,8 +98,8 @@
         "cells": 38,
         "median": -8.9,
         "band": {
-          "low": -8.6,
-          "high": -1.8
+          "low": -8.5,
+          "high": -1.2
         },
         "distinct": true
       }
@@ -109,16 +109,16 @@
       "cells": 24,
       "median": -4.8,
       "band": {
-        "low": -9,
+        "low": -8.9,
         "high": -5.2
       },
       "distinct": true,
       "jeonse": {
         "cells": 38,
-        "median": -3.1,
+        "median": -2.9,
         "band": {
-          "low": -8.6,
-          "high": -1.8
+          "low": -8.5,
+          "high": -1.2
         }
       }
     },
@@ -132,8 +132,8 @@
         "cells": 77,
         "median": -5,
         "band": {
-          "low": -7.4,
-          "high": -3.2
+          "low": -7.7,
+          "high": -2.7
         }
       }
     },
@@ -144,11 +144,11 @@
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 45,
-        "median": -4.1,
+        "cells": 46,
+        "median": -3.8,
         "band": {
-          "low": -8.2,
-          "high": -2.4
+          "low": -8.3,
+          "high": -1.8
         }
       }
     },
@@ -183,7 +183,7 @@
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 18,
+        "cells": 19,
         "median": null,
         "band": null
       }
@@ -210,7 +210,7 @@
         "cells": 21,
         "median": -10,
         "band": {
-          "low": -9.9,
+          "low": -9.4,
           "high": 0
         },
         "distinct": true
@@ -224,10 +224,10 @@
       "distinct": false,
       "jeonse": {
         "cells": 44,
-        "median": -3.8,
+        "median": -2.3,
         "band": {
-          "low": -8.4,
-          "high": -2.3
+          "low": -8.7,
+          "high": -1.6
         }
       }
     },
@@ -238,8 +238,8 @@
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 38,
-        "median": -8.3,
+        "cells": 39,
+        "median": -8.2,
         "band": {
           "low": -8.6,
           "high": -1.8
@@ -256,7 +256,7 @@
         "cells": 25,
         "median": -6.6,
         "band": {
-          "low": -9.6,
+          "low": -9.8,
           "high": 0
         }
       }
@@ -271,8 +271,8 @@
         "cells": 39,
         "median": -1.4,
         "band": {
-          "low": -8.4,
-          "high": -2.1
+          "low": -8.6,
+          "high": -1.8
         },
         "distinct": true
       }
@@ -287,8 +287,8 @@
         "cells": 36,
         "median": -6.9,
         "band": {
-          "low": -8.7,
-          "high": -1.9
+          "low": -8.9,
+          "high": -0.7
         }
       }
     },
@@ -299,11 +299,11 @@
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 33,
-        "median": -0.4,
+        "cells": 34,
+        "median": 0,
         "band": {
-          "low": -9.1,
-          "high": -1.6
+          "low": -8.9,
+          "high": -0.7
         },
         "distinct": true
       }
@@ -315,11 +315,11 @@
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 76,
-        "median": -3.5,
+        "cells": 77,
+        "median": -3.8,
         "band": {
-          "low": -7.2,
-          "high": -3.2
+          "low": -7.7,
+          "high": -2.7
         }
       }
     },
@@ -333,10 +333,9 @@
         "cells": 62,
         "median": -2.7,
         "band": {
-          "low": -7.6,
-          "high": -2.9
-        },
-        "distinct": true
+          "low": -8,
+          "high": -2.5
+        }
       }
     },
     {
@@ -346,8 +345,8 @@
       "band": null,
       "distinct": false,
       "jeonse": {
-        "cells": 38,
-        "median": -1.1,
+        "cells": 39,
+        "median": -0.6,
         "band": {
           "low": -8.6,
           "high": -1.8
@@ -401,7 +400,7 @@
         "cells": 21,
         "median": -8.8,
         "band": {
-          "low": -9.9,
+          "low": -9.4,
           "high": 0
         }
       }
@@ -439,11 +438,11 @@
     "en": "In the same complex and the same unit type, a first-floor apartment sells for 7.3% less than the third floor and up — the median across 387 matched unit types, and it comes out cheaper in 91.7% of them. Jeonse discounts the same floor by only 4.8% — the disadvantage of a first floor shows up more in reselling than in living there."
   },
   "topLead": {
-    "ko": "최상층에는 웃돈이 붙지 않습니다. 같은 평형의 아래층들과 견주면 최상층은 중간값 +0.5% 차이입니다. 맞물린 1,219칸이고, 그 가운데 42.1%는 오히려 더 쌌습니다. 최상층에 값어치가 있든 없든 신고된 가격에는 그것이 더 비싼 값으로 나타나지 않습니다 — 1층은 나타나는데 말입니다.",
-    "en": "The top floor carries no premium. Against the floors below it in the same unit type, the top floor differs by a median +0.5% across 1,219 matched unit types, and 42.1% of them came in cheaper. Whatever a top floor is worth, the filings do not show it as a higher price — unlike the first floor, which they do show."
+    "ko": "최상층에는 웃돈이 붙지 않습니다. 같은 평형의 아래층들과 견주면 최상층은 중간값 +0.6% 차이입니다. 맞물린 1,225칸이고, 그 가운데 41.9%는 오히려 더 쌌습니다. 최상층에 값어치가 있든 없든 신고된 가격에는 그것이 더 비싼 값으로 나타나지 않습니다 — 1층은 나타나는데 말입니다.",
+    "en": "The top floor carries no premium. Against the floors below it in the same unit type, the top floor differs by a median +0.6% across 1,225 matched unit types, and 41.9% of them came in cheaper. Whatever a top floor is worth, the filings do not show it as a higher price — unlike the first floor, which they do show."
   },
   "districtLead": {
-    "ko": "자치구 25곳 가운데 2곳만 서울(7.3%)과 다르다고 말할 수 있습니다 — 강서구 10.2%는 더 크게 깎이고, 은평구 4.8%는 덜 깎입니다. 나머지는 서울과 갈라 볼 수 없습니다. 이 화면이 스물다섯 줄을 순위로 적지 않는 것은 그래서입니다. 전세는 값을 낸 18곳 가운데 7곳만 서울(4.8%)과 다릅니다 — 노원구 8.9%, 도봉구 8.9%, 동대문구 10.0%는 더 크게 깎이고, 서초구 1.4%, 성북구 0.4%, 양천구 2.7%, 영등포구 1.1%는 덜 깎입니다.",
-    "en": "Of 25 districts, 2 sit outside the range a district identical to Seoul could produce at their sample size — 강서구 10.2% discount it more, while 은평구 4.8% discount it less. The rest cannot be told apart from Seoul, and this page says so instead of ranking them. For jeonse, 7 of the 18 districts with a figure differ from Seoul (4.8%) — 노원구 8.9%, 도봉구 8.9%, 동대문구 10.0% discount it more, while 서초구 1.4%, 성북구 0.4%, 양천구 2.7%, 영등포구 1.1% discount it less."
+    "ko": "자치구 25곳 가운데 2곳만 서울(7.3%)과 다르다고 말할 수 있습니다 — 강서구 10.2%는 더 크게 깎이고, 은평구 4.8%는 덜 깎입니다. 나머지는 서울과 갈라 볼 수 없습니다. 이 화면이 스물다섯 줄을 순위로 적지 않는 것은 그래서입니다. 전세는 값을 낸 18곳 가운데 6곳만 서울(4.8%)과 다릅니다 — 노원구 8.3%, 도봉구 8.9%, 동대문구 10.0%는 더 크게 깎이고, 서초구 1.4%, 성북구 0.0%, 영등포구 0.6%는 덜 깎입니다.",
+    "en": "Of 25 districts, 2 sit outside the range a district identical to Seoul could produce at their sample size — 강서구 10.2% discount it more, while 은평구 4.8% discount it less. The rest cannot be told apart from Seoul, and this page says so instead of ranking them. For jeonse, 6 of the 18 districts with a figure differ from Seoul (4.8%) — 노원구 8.3%, 도봉구 8.9%, 동대문구 10.0% discount it more, while 서초구 1.4%, 성북구 0.0%, 영등포구 0.6% discount it less."
   }
 }
