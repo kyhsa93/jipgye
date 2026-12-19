@@ -12946,5 +12946,149 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 기타 경제 소식: 정부는 내년 경제 전망을 다다음주에 발표할 예정이며, 한은은 금융안정 점검을 진행하고 있고, 유보화 성동구청장은 성수·왕십리·마장 지역을 잇는 경제축 조성을 추진한다고 밝혔다.\n- 증시·환율: 뉴욕 증시는 오늘 상승 마감하며 주요 지수의 주간과 연간 상승세로 전환했다. 그러나 AI와 반도체주 약세로 인해 혼조 출발했고, 나스닥은 0.1% 하락했다. 마이크론의 실적 전망에 실망한 투자자들이 매도에 나선 것으로 보인다. 환율 하락과 차입금 상환 부담으로 '농슬라' 대동이 위기에 휘청이고 있다. 코스피는 보합권 등락 끝에 0.06% 하락하며 사흘만에 하락 마감했다.\n- 부동산: 오늘 전국에서 3천900가구가 분양에 들어갔다. 토허제가 6개월 연장되면서 전셋값 상승으로 집값 하락이 제동 걸릴 수 있다는 분석이 나왔다. 재건축 조합은 상가 15개를 묶어 36% 깎아도 팔리지 않아 고민에 빠졌다. 김포의 6억대 아파트가 41억원에 낙찰되며 실수로 인한 큰 손실이 발생했다. 해당 아파트는 ‘0’ 하나 실수로 41억원에 낙찰된 것으로 확인됐다.\n- 금리·예금·투자상품: 금리·예금·투자상품: 러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사, \"日 31년 만의 최고 금리…美 고금리·동시 긴축에 엔캐리 청산 가능성 제한적\", 일본은행 총재 “금리 올려도 금융완화 유지”…추가 인상 시사 +4",
+      "en": "- Other Economic News: The government plans to announce its economic outlook for next year next week, the Bank of Korea is conducting a financial stability check, and Seongdong-gu Mayor Yu Bo-hwa announced that it will promote the development of an economic corridor connecting Seongsu, Wangsimni, and Majang areas.\n- Stocks & FX: The New York stock market closed higher today, shifting to a weekly and annual upward trend for major indices. However, it opened mixed due to weakness in AI and semiconductor stocks, with the Nasdaq falling 0.1%. Investors appear to have sold off following disappointment with Micron's earnings outlook. 'Roslav' Daetong is swaying amid crisis due to falling exchange rates and burdens from debt repayment. The Kospi ended down 0.06% after fluctuating within a flat range, closing lower for the third consecutive day.\n- Real Estate: Today, 3,900 households started sales nationwide. Analysis suggests that the extension of the Tuhoeje for six months may halt the decline in housing prices due to rising rental prices. The reconstruction committee found itself in a dilemma as 15 stores bundled together still did not sell even with a 36% price cut. A 600,000,000-unit apartment in Gimpo was auctioned for 4,100,000,000 won, resulting in a significant loss due to an error. It was confirmed that the apartment was auctioned for 4,100,000,000 won due to a single '0' input error.\n- Rates, Deposits & Investment Products: Rates, Deposits & Investment Products: 러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사, \"日 31년 만의 최고 금리…美 고금리·동시 긴축에 엔캐리 청산 가능성 제한적\", 일본은행 총재 “금리 올려도 금융완화 유지”…추가 인상 시사 +4"
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "정부는 내년 경제 전망을 다다음주에 발표할 예정이며, 한은은 금융안정 점검을 진행하고 있고, 유보화 성동구청장은 성수·왕십리·마장 지역을 잇는 경제축 조성을 추진한다고 밝혔다.",
+        "lineEn": "The government plans to announce its economic outlook for next year next week, the Bank of Korea is conducting a financial stability check, and Seongdong-gu Mayor Yu Bo-hwa announced that it will promote the development of an economic corridor connecting Seongsu, Wangsimni, and Majang areas.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+            "link": "https://www.yna.co.kr/view/AKR20261218177800002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "[민선9기 서울] 유보화 성동구청장 \"성수·왕십리·마장 잇는 경제축 조성\"",
+            "link": "https://www.yna.co.kr/view/AKR20261218114600004",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "뉴욕 증시는 오늘 상승 마감하며 주요 지수의 주간과 연간 상승세로 전환했다. 그러나 AI와 반도체주 약세로 인해 혼조 출발했고, 나스닥은 0.1% 하락했다. 마이크론의 실적 전망에 실망한 투자자들이 매도에 나선 것으로 보인다. 환율 하락과 차입금 상환 부담으로 '농슬라' 대동이 위기에 휘청이고 있다. 코스피는 보합권 등락 끝에 0.06% 하락하며 사흘만에 하락 마감했다.",
+        "lineEn": "The New York stock market closed higher today, shifting to a weekly and annual upward trend for major indices. However, it opened mixed due to weakness in AI and semiconductor stocks, with the Nasdaq falling 0.1%. Investors appear to have sold off following disappointment with Micron's earnings outlook. 'Roslav' Daetong is swaying amid crisis due to falling exchange rates and burdens from debt repayment. The Kospi ended down 0.06% after fluctuating within a flat range, closing lower for the third consecutive day.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "뉴욕 증시 상승 마감 주요 지수 주간·연간 상승세 전환",
+            "link": "https://www.newsis.com/view/NISX20261219_0003915795",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "뉴욕증시, AI·반도체주 약세 속 혼조 출발…마이크론 실적 전망에 실망",
+            "link": "https://www.newsis.com/view/NISX20261219_0003915757",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[속보]뉴욕증시, AI·반도체주 약세 속 혼조 출발…나스닥 0.1%↓",
+            "link": "https://www.newsis.com/view/NISX20261218_0003915748",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "'농슬라' 대동의 위기…환율 하락·차입금 상환 부담에 '휘청'",
+            "link": "https://www.yna.co.kr/view/AKR20261218131200030",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261218124951008",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "오늘 전국에서 3천900가구가 분양에 들어갔다. 토허제가 6개월 연장되면서 전셋값 상승으로 집값 하락이 제동 걸릴 수 있다는 분석이 나왔다. 재건축 조합은 상가 15개를 묶어 36% 깎아도 팔리지 않아 고민에 빠졌다. 김포의 6억대 아파트가 41억원에 낙찰되며 실수로 인한 큰 손실이 발생했다. 해당 아파트는 ‘0’ 하나 실수로 41억원에 낙찰된 것으로 확인됐다.",
+        "lineEn": "Today, 3,900 households started sales nationwide. Analysis suggests that the extension of the Tuhoeje for six months may halt the decline in housing prices due to rising rental prices. The reconstruction committee found itself in a dilemma as 15 stores bundled together still did not sell even with a 36% price cut. A 600,000,000-unit apartment in Gimpo was auctioned for 4,100,000,000 won, resulting in a significant loss due to an error. It was confirmed that the apartment was auctioned for 4,100,000,000 won due to a single '0' input error.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "[부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 분양",
+            "link": "https://www.yna.co.kr/view/AKR20261218152500003",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "토허제 6개월 연장에… “전셋값 올라 집값 하락 제동 걸릴 수도”",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/19/RPZCP5TVBBAVXENASPGEWNPOXQ/",
+            "source": "조선비즈 부동산"
+          },
+          {
+            "title": "상가 15개 묶어 36% 깎아도 안 팔렸다… 재건축 조합의 고민",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/19/TURU73UKHBBR3NLCEBIFDVLNTI/",
+            "source": "조선비즈 부동산"
+          },
+          {
+            "title": "6억대 김포 아파트가 41억원에 낙찰… ‘0’ 하나 실수한 대가는",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/18/JCEHIEDBPFARDKFVPVFDST3RBQ/",
+            "source": "조선비즈 부동산"
+          },
+          {
+            "title": "'0' 하나 더 썼나…6억대 김포 아파트 41억원에 낙찰",
+            "link": "https://www.newsis.com/view/NISX20261218_0003915673",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "금리·예금·투자상품: 러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사, \"日 31년 만의 최고 금리…美 고금리·동시 긴축에 엔캐리 청산 가능성 제한적\", 일본은행 총재 “금리 올려도 금융완화 유지”…추가 인상 시사 +4",
+        "lineEn": "Rates, Deposits & Investment Products: 러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사, \"日 31년 만의 최고 금리…美 고금리·동시 긴축에 엔캐리 청산 가능성 제한적\", 일본은행 총재 “금리 올려도 금융완화 유지”…추가 인상 시사 +4",
+        "isFallback": true,
+        "fallbackReason": "unverified-entity",
+        "degraded": false,
+        "items": [
+          {
+            "title": "러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사",
+            "link": "https://www.newsis.com/view/NISX20261219_0003915773",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "\"日 31년 만의 최고 금리…美 고금리·동시 긴축에 엔캐리 청산 가능성 제한적\"",
+            "link": "https://www.newsis.com/view/NISX20261218_0003915137",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "일본은행 총재 “금리 올려도 금융완화 유지”…추가 인상 시사",
+            "link": "https://www.newsis.com/view/NISX20261218_0003915499",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
+            "link": "https://www.yna.co.kr/view/AKR20261218084753073",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "美 이어 유럽·日도 금리 인상…'글로벌 긴축' 다시 시작됐다",
+            "link": "https://www.newsis.com/view/NISX20261218_0003915461",
+            "source": "뉴시스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
