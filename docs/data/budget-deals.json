@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:01:09.632Z",
+  "updatedAt": "2026-12-20T01:51:17.377Z",
   "periods": [
     "202610",
     "202611",
@@ -9,7 +9,7 @@
     {
       "min10k": 0,
       "max10k": 30000,
-      "count": 654,
+      "count": 653,
       "districts": [
         {
           "name": "동대문구",
@@ -167,7 +167,7 @@
         }
       ],
       "facts": {
-        "total": 654,
+        "total": 653,
         "span": {
           "min": {
             "district": "동대문구",
@@ -190,14 +190,14 @@
           "max": 90
         },
         "smallHeavy": {
-          "share": 0.9938837920489296
+          "share": 0.9938744257274119
         },
         "fresh": {
-          "share": 0.5840978593272171,
+          "share": 0.5849923430321593,
           "years": 5
         },
         "directHeavy": {
-          "share": 0.6100917431192661
+          "share": 0.6110260336906586
         }
       },
       "direct": 399
@@ -401,7 +401,7 @@
     {
       "min10k": 40000,
       "max10k": 50000,
-      "count": 611,
+      "count": 612,
       "districts": [
         {
           "name": "금천구",
@@ -559,7 +559,7 @@
         }
       ],
       "facts": {
-        "total": 611,
+        "total": 612,
         "span": {
           "min": {
             "district": "용산구",
@@ -577,7 +577,7 @@
           }
         },
         "standard": {
-          "count": 35,
+          "count": 36,
           "min": 80,
           "max": 90,
           "districts": [
@@ -595,16 +595,16 @@
             },
             {
               "name": "양천구",
-              "count": 3
+              "count": 4
             }
           ],
           "districtCount": 11
         },
         "smallHeavy": {
-          "share": 0.8265139116202946
+          "share": 0.8251633986928104
         },
         "old": {
-          "share": 0.425531914893617,
+          "share": 0.42483660130718953,
           "years": 30
         }
       },
@@ -1037,7 +1037,7 @@
     {
       "min10k": 70000,
       "max10k": 80000,
-      "count": 719,
+      "count": 720,
       "districts": [
         {
           "name": "노원구",
@@ -1150,6 +1150,17 @@
           "direct": false
         },
         {
+          "district": "양천구",
+          "dong": "신월동",
+          "apt": "양천벽산블루밍1단지",
+          "area": 59.99,
+          "floor": 3,
+          "amount10k": 70000,
+          "date": "2026-12-14",
+          "buildYear": 2006,
+          "direct": false
+        },
+        {
           "district": "강서구",
           "dong": "내발산동",
           "apt": "원다벨라빌",
@@ -1181,21 +1192,10 @@
           "date": "2026-12-12",
           "buildYear": 1992,
           "direct": false
-        },
-        {
-          "district": "관악구",
-          "dong": "신림동",
-          "apt": "LIG대학마을(건영아파트3차)",
-          "area": 69.17,
-          "floor": 7,
-          "amount10k": 74500,
-          "date": "2026-12-12",
-          "buildYear": 1996,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 719,
+        "total": 720,
         "span": {
           "min": {
             "district": "용산구",
@@ -1237,7 +1237,7 @@
           "districtCount": 18
         },
         "old": {
-          "share": 0.36022253129346316,
+          "share": 0.3597222222222222,
           "years": 30
         }
       },
@@ -3920,7 +3920,7 @@
     {
       "min10k": 210000,
       "max10k": 220000,
-      "count": 81,
+      "count": 82,
       "districts": [
         {
           "name": "강동구",
@@ -3939,11 +3939,22 @@
           "count": 9
         },
         {
-          "name": "영등포구",
+          "name": "양천구",
           "count": 8
         }
       ],
       "deals": [
+        {
+          "district": "양천구",
+          "dong": "목동",
+          "apt": "목동청구한신아파트",
+          "area": 84.76,
+          "floor": 8,
+          "amount10k": 210000,
+          "date": "2026-12-11",
+          "buildYear": 1997,
+          "direct": false
+        },
         {
           "district": "강동구",
           "dong": "상일동",
@@ -3975,17 +3986,6 @@
           "amount10k": 215000,
           "date": "2026-11-27",
           "buildYear": 1984,
-          "direct": false
-        },
-        {
-          "district": "양천구",
-          "dong": "목동",
-          "apt": "목동청구한신아파트",
-          "area": 84.77,
-          "floor": 6,
-          "amount10k": 213000,
-          "date": "2026-11-26",
-          "buildYear": 1997,
           "direct": false
         },
         {
@@ -4078,7 +4078,7 @@
         }
       ],
       "facts": {
-        "total": 81,
+        "total": 82,
         "span": {
           "min": {
             "district": "강남구",
@@ -4096,7 +4096,7 @@
           }
         },
         "standard": {
-          "count": 42,
+          "count": 43,
           "min": 80,
           "max": 90,
           "districts": [
@@ -4113,8 +4113,8 @@
               "count": 4
             },
             {
-              "name": "광진구",
-              "count": 3
+              "name": "양천구",
+              "count": 4
             }
           ],
           "districtCount": 11
@@ -4330,7 +4330,7 @@
     {
       "min10k": 230000,
       "max10k": 240000,
-      "count": 79,
+      "count": 80,
       "districts": [
         {
           "name": "강동구",
@@ -4345,12 +4345,12 @@
           "count": 14
         },
         {
-          "name": "강남구",
-          "count": 13
+          "name": "양천구",
+          "count": 14
         },
         {
-          "name": "서초구",
-          "count": 12
+          "name": "강남구",
+          "count": 13
         }
       ],
       "deals": [
@@ -4396,6 +4396,17 @@
           "amount10k": 230000,
           "date": "2026-12-03",
           "buildYear": 2003,
+          "direct": false
+        },
+        {
+          "district": "양천구",
+          "dong": "목동",
+          "apt": "목동신시가지6",
+          "area": 47.94,
+          "floor": 7,
+          "amount10k": 233000,
+          "date": "2026-12-01",
+          "buildYear": 1986,
           "direct": false
         },
         {
@@ -4474,21 +4485,10 @@
           "date": "2026-11-21",
           "buildYear": 2014,
           "direct": false
-        },
-        {
-          "district": "서초구",
-          "dong": "방배동",
-          "apt": "방배1차현대홈타운",
-          "area": 59.94,
-          "floor": 7,
-          "amount10k": 231000,
-          "date": "2026-11-21",
-          "buildYear": 1999,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 79,
+        "total": 80,
         "span": {
           "min": {
             "district": "양천구",
@@ -4516,7 +4516,7 @@
     {
       "min10k": 240000,
       "max10k": 250000,
-      "count": 59,
+      "count": 60,
       "districts": [
         {
           "name": "송파구",
@@ -4527,15 +4527,15 @@
           "count": 13
         },
         {
+          "name": "양천구",
+          "count": 10
+        },
+        {
           "name": "마포구",
           "count": 9
         },
         {
           "name": "강남구",
-          "count": 8
-        },
-        {
-          "name": "서초구",
           "count": 8
         }
       ],
@@ -4607,6 +4607,17 @@
           "direct": false
         },
         {
+          "district": "양천구",
+          "dong": "목동",
+          "apt": "목동신시가지3",
+          "area": 64.98,
+          "floor": 12,
+          "amount10k": 245000,
+          "date": "2026-12-02",
+          "buildYear": 1986,
+          "direct": false
+        },
+        {
           "district": "성동구",
           "dong": "옥수동",
           "apt": "옥수파크힐스101동~116동",
@@ -4660,21 +4671,10 @@
           "date": "2026-11-19",
           "buildYear": 2005,
           "direct": true
-        },
-        {
-          "district": "영등포구",
-          "dong": "당산동5가",
-          "apt": "당산삼성래미안4차",
-          "area": 115.78,
-          "floor": 13,
-          "amount10k": 246500,
-          "date": "2026-11-18",
-          "buildYear": 2003,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 59,
+        "total": 60,
         "span": {
           "min": {
             "district": "성동구",
@@ -5651,11 +5651,11 @@
     {
       "min10k": 300000,
       "max10k": null,
-      "count": 384,
+      "count": 383,
       "districts": [
         {
           "name": "강남구",
-          "count": 238
+          "count": 236
         },
         {
           "name": "송파구",
@@ -5809,7 +5809,7 @@
         }
       ],
       "facts": {
-        "total": 384,
+        "total": 383,
         "span": {
           "min": {
             "district": "강남구",
@@ -5851,10 +5851,10 @@
           "districtCount": 6
         },
         "largeHeavy": {
-          "share": 0.4635416666666667
+          "share": 0.46475195822454307
         },
         "old": {
-          "share": 0.4609375,
+          "share": 0.4595300261096606,
           "years": 30
         }
       },
