@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:51:17.377Z",
+  "updatedAt": "2026-12-21T01:59:52.112Z",
   "periods": [
     "202610",
     "202611",
@@ -1037,11 +1037,11 @@
     {
       "min10k": 70000,
       "max10k": 80000,
-      "count": 720,
+      "count": 721,
       "districts": [
         {
           "name": "노원구",
-          "count": 276
+          "count": 278
         },
         {
           "name": "구로구",
@@ -1195,7 +1195,7 @@
         }
       ],
       "facts": {
-        "total": 720,
+        "total": 721,
         "span": {
           "min": {
             "district": "용산구",
@@ -1237,7 +1237,7 @@
           "districtCount": 18
         },
         "old": {
-          "share": 0.3597222222222222,
+          "share": 0.3592233009708738,
           "years": 30
         }
       },
@@ -1246,7 +1246,7 @@
     {
       "min10k": 80000,
       "max10k": 90000,
-      "count": 663,
+      "count": 664,
       "districts": [
         {
           "name": "노원구",
@@ -1258,7 +1258,7 @@
         },
         {
           "name": "은평구",
-          "count": 90
+          "count": 92
         },
         {
           "name": "강서구",
@@ -1270,6 +1270,17 @@
         }
       ],
       "deals": [
+        {
+          "district": "은평구",
+          "dong": "수색동",
+          "apt": "DMC 진흥",
+          "area": 78.29,
+          "floor": 2,
+          "amount10k": 89800,
+          "date": "2026-12-19",
+          "buildYear": 2003,
+          "direct": false
+        },
         {
           "district": "영등포구",
           "dong": "대림동",
@@ -1390,21 +1401,10 @@
           "date": "2026-12-10",
           "buildYear": 1999,
           "direct": false
-        },
-        {
-          "district": "은평구",
-          "dong": "응암동",
-          "apt": "서강스카이빌2",
-          "area": 156.39,
-          "floor": 5,
-          "amount10k": 83500,
-          "date": "2026-12-10",
-          "buildYear": 2003,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 663,
+        "total": 664,
         "span": {
           "min": {
             "district": "송파구",
@@ -1656,7 +1656,7 @@
     {
       "min10k": 100000,
       "max10k": 110000,
-      "count": 489,
+      "count": 490,
       "districts": [
         {
           "name": "노원구",
@@ -1668,7 +1668,7 @@
         },
         {
           "name": "은평구",
-          "count": 81
+          "count": 83
         },
         {
           "name": "동대문구",
@@ -1680,6 +1680,17 @@
         }
       ],
       "deals": [
+        {
+          "district": "은평구",
+          "dong": "응암동",
+          "apt": "e편한세상백련산",
+          "area": 59.87,
+          "floor": 14,
+          "amount10k": 101000,
+          "date": "2026-12-16",
+          "buildYear": 2022,
+          "direct": false
+        },
         {
           "district": "동대문구",
           "dong": "제기동",
@@ -1800,21 +1811,10 @@
           "date": "2026-12-10",
           "buildYear": 2000,
           "direct": false
-        },
-        {
-          "district": "강서구",
-          "dong": "가양동",
-          "apt": "강변",
-          "area": 49.5,
-          "floor": 4,
-          "amount10k": 104000,
-          "date": "2026-12-10",
-          "buildYear": 1992,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 489,
+        "total": 490,
         "span": {
           "min": {
             "district": "강남구",
@@ -2066,7 +2066,7 @@
     {
       "min10k": 120000,
       "max10k": 130000,
-      "count": 422,
+      "count": 423,
       "districts": [
         {
           "name": "강서구",
@@ -2086,7 +2086,7 @@
         },
         {
           "name": "은평구",
-          "count": 48
+          "count": 50
         }
       ],
       "deals": [
@@ -2110,6 +2110,17 @@
           "amount10k": 125000,
           "date": "2026-12-16",
           "buildYear": 2005,
+          "direct": false
+        },
+        {
+          "district": "은평구",
+          "dong": "수색동",
+          "apt": "DMC아트포레자이",
+          "area": 59.9,
+          "floor": 16,
+          "amount10k": 125000,
+          "date": "2026-12-16",
+          "buildYear": 2026,
           "direct": false
         },
         {
@@ -2210,21 +2221,10 @@
           "date": "2026-12-06",
           "buildYear": 1988,
           "direct": false
-        },
-        {
-          "district": "노원구",
-          "dong": "월계동",
-          "apt": "한진한화그랑빌",
-          "area": 114.97,
-          "floor": 14,
-          "amount10k": 128000,
-          "date": "2026-12-05",
-          "buildYear": 2002,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 422,
+        "total": 423,
         "span": {
           "min": {
             "district": "성동구",
