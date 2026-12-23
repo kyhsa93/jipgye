@@ -13460,5 +13460,129 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 부동산: 주산연은 내년 전국 집값이 0.6% 하락할 것으로 전망했다. 서울의 경우 내년 집값은 0.5% 상승할 것으로 예상된다. 주산연은 서울 집값이 상반기 0.5% 하락하고 하반기 1% 상승할 것으로 분석했다. 중소기업에 취업한 청년의 소득세는 90% 감면되고 월세도 최대 17% 공제된다. 3개월 이상 빈 공적임대주택은 소득·자산을 확인하지 않고 무주택자에게 공급된다.\n- 증시·환율: 홍콩 증시는 반도체와 AI 관련 주식에 대한 반발 매수로 상승했다. H주는 2.63% 올랐다. 중국 증시는 하락 출발했다. 상하이지수는 0.29% 하락했다. 두 시장은 서로 다른 방향으로 움직였다.\n- 금리·예금·투자상품: 국고채 금리가 상승하며 3년물은 장중 연 3.483%를 기록했다. 카카오뱅크는 제휴 증권사 금융상품 연간 판매액이 1조원을 넘었다고 발표했다. 한국은행은 금리가 0.75%p 인상될 경우 서울 아파트값이 11.3% 하락할 것으로 예측했다. 엔화는 미국 금리 인상 지속 가능성에 따라 1달러=161엔대 중반으로 하락 출발했다. 각 기사는 별개의 경제 현상에 대한 보도로 연결되지 않는다.\n- 기타 경제 소식: 카카오뱅크와 케이뱅크가 소상공인 금융혁신 아이디어 시상식을 진행했으며, EU는 미국의 반도체 수출 규제 강화에 강력히 반발하며 경제주권 침해라고 주장했다.",
+      "en": "- Real Estate: Jusanryeon expects the national housing prices to decrease by 0.6% next year. In Seoul, housing prices are expected to rise by 0.5% next year. Jusanryeon analyzed that Seoul housing prices will decrease by 0.5% in the first half and increase by 1% in the second half. Income tax for young people employed by SMEs is reduced by 90%, and rent is deducted by up to 17%. Public rental housing that has been vacant for more than three months is supplied to non-homeowners without checking income or assets.\n- Stocks & FX: The Hong Kong stock market rose due to selling pressure on semiconductor and AI-related stocks. H shares increased by 2.63%. The Chinese stock market started with a decline. The Shanghai index fell by 0.29%. The two markets moved in opposite directions.\n- Rates, Deposits & Investment Products: The government bond rate rose, with the three-year bond reaching 3.483% annually during trading. KakaoBank announced that the annual sales of financial products from affiliated securities companies exceeded 1,000,000,000,000 won. The Bank of Korea predicted that if interest rates were raised by 0.75 percentage points, apartment prices in Seoul would fall by 11.3%. The yen started to decline to the mid-161 yen per dollar range, depending on the sustainability of U.S. interest rate hikes. Each article is a separate report on different economic phenomena and is not connected to each other.\n- Other Economic News: KakaoBank and KBank held a ceremony to award innovative financial ideas for small business owners, and the EU strongly opposed the US's strengthened export restrictions on semiconductors, claiming it was an infringement on economic sovereignty."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "주산연은 내년 전국 집값이 0.6% 하락할 것으로 전망했다. 서울의 경우 내년 집값은 0.5% 상승할 것으로 예상된다. 주산연은 서울 집값이 상반기 0.5% 하락하고 하반기 1% 상승할 것으로 분석했다. 중소기업에 취업한 청년의 소득세는 90% 감면되고 월세도 최대 17% 공제된다. 3개월 이상 빈 공적임대주택은 소득·자산을 확인하지 않고 무주택자에게 공급된다.",
+        "lineEn": "Jusanryeon expects the national housing prices to decrease by 0.6% next year. In Seoul, housing prices are expected to rise by 0.5% next year. Jusanryeon analyzed that Seoul housing prices will decrease by 0.5% in the first half and increase by 1% in the second half. Income tax for young people employed by SMEs is reduced by 90%, and rent is deducted by up to 17%. Public rental housing that has been vacant for more than three months is supplied to non-homeowners without checking income or assets.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "주산연 \"내년 전국 집값 0.6% 하락…서울은 0.5% 상승\"",
+            "link": "https://www.newsis.com/view/NISX20261223_0003920778",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "\"내년 집값 상저하고…전국 하락 전환하고 서울은 소폭 상승\"",
+            "link": "https://www.yna.co.kr/view/AKR20261223051300003",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "중소기업 취업 청년 소득세 90% 감면…월세도 최대 17% 공제",
+            "link": "https://www.yna.co.kr/view/AKR20261223062300002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "주산연 “내년 서울 집값 상반기 0.5% 내리고 하반기 1% 오른다”",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/23/23HBHQHU4VHNLMUMPYHROZ5IUU/",
+            "source": "조선비즈 부동산"
+          },
+          {
+            "title": "3개월 빈 공적임대주택, 소득·자산 안 따지고 무주택자에 공급",
+            "link": "https://www.yna.co.kr/view/AKR20261223037200003",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "홍콩 증시는 반도체와 AI 관련 주식에 대한 반발 매수로 상승했다. H주는 2.63% 올랐다. 중국 증시는 하락 출발했다. 상하이지수는 0.29% 하락했다. 두 시장은 서로 다른 방향으로 움직였다.",
+        "lineEn": "The Hong Kong stock market rose due to selling pressure on semiconductor and AI-related stocks. H shares increased by 2.63%. The Chinese stock market started with a decline. The Shanghai index fell by 0.29%. The two markets moved in opposite directions.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "[올댓차이나] 홍콩 증시, 반도체·AI 반발 매수에 상승…H주 2.63%↑",
+            "link": "https://www.newsis.com/view/NISX20261223_0003921043",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[올댓차이나] 중국 증시 하락 출발…상하이지수 0.29%↓",
+            "link": "https://www.newsis.com/view/NISX20261223_0003920931",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "국고채 금리가 상승하며 3년물은 장중 연 3.483%를 기록했다. 카카오뱅크는 제휴 증권사 금융상품 연간 판매액이 1조원을 넘었다고 발표했다. 한국은행은 금리가 0.75%p 인상될 경우 서울 아파트값이 11.3% 하락할 것으로 예측했다. 엔화는 미국 금리 인상 지속 가능성에 따라 1달러=161엔대 중반으로 하락 출발했다. 각 기사는 별개의 경제 현상에 대한 보도로 연결되지 않는다.",
+        "lineEn": "The government bond rate rose, with the three-year bond reaching 3.483% annually during trading. KakaoBank announced that the annual sales of financial products from affiliated securities companies exceeded 1,000,000,000,000 won. The Bank of Korea predicted that if interest rates were raised by 0.75 percentage points, apartment prices in Seoul would fall by 11.3%. The yen started to decline to the mid-161 yen per dollar range, depending on the sustainability of U.S. interest rate hikes. Each article is a separate report on different economic phenomena and is not connected to each other.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "국고채 금리 대체로 상승…3년물 장중 연 3.483%",
+            "link": "https://www.yna.co.kr/view/AKR20261223086200008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "[경제스냅] 카카오뱅크 \"제휴 증권사 금융상품 연간 판매액 1조원 넘겨\"",
+            "link": "https://www.yna.co.kr/view/AKR20261223078300002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+            "link": "https://www.yna.co.kr/view/AKR20261223044800002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "엔화, 美 금리인상 계속 관측에 1달러=161엔대 중반 하락 출발",
+            "link": "https://www.newsis.com/view/NISX20261223_0003920686",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "카카오뱅크와 케이뱅크가 소상공인 금융혁신 아이디어 시상식을 진행했으며, EU는 미국의 반도체 수출 규제 강화에 강력히 반발하며 경제주권 침해라고 주장했다.",
+        "lineEn": "KakaoBank and KBank held a ceremony to award innovative financial ideas for small business owners, and the EU strongly opposed the US's strengthened export restrictions on semiconductors, claiming it was an infringement on economic sovereignty.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "[경제스냅] 카카오뱅크·케이뱅크, 소상공인 금융혁신 아이디어 시상식",
+            "link": "https://www.yna.co.kr/view/AKR20261223079600002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "EU, 美 반도체 수출 규제 강화에 강력 반발…\"경제주권 침해\"",
+            "link": "https://www.newsis.com/view/NISX20261223_0003920413",
+            "source": "뉴시스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
