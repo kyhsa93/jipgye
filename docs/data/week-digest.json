@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T03:19:08.300Z",
-  "asOf": "2026-12-23",
+  "updatedAt": "2026-12-24T03:17:33.447Z",
+  "asOf": "2026-12-24",
   "trackedFrom": "2026-08-18",
   "basis": "unique-arrival-key",
   "comparable": false,
@@ -8,58 +8,58 @@
     "2026-12-15"
   ],
   "current": {
-    "from": "2026-12-17",
-    "to": "2026-12-23",
-    "sale": 948,
-    "jeonse": 2605,
-    "wolse": 3157,
-    "cancelArrived": 21,
-    "cancelDated": 14,
-    "direct": 204,
-    "directShare": 21.5,
-    "records": 203,
-    "judged": 638,
+    "from": "2026-12-18",
+    "to": "2026-12-24",
+    "sale": 785,
+    "jeonse": 2310,
+    "wolse": 2813,
+    "cancelArrived": 20,
+    "cancelDated": 17,
+    "direct": 153,
+    "directShare": 19.5,
+    "records": 164,
+    "judged": 527,
     "districts": [
-      "11350",
       "11230",
-      "11650"
-    ],
-    "months": {
-      "sale": {
-        "202611": 268,
-        "202612": 680
-      },
-      "rent": {
-        "202611": 1148,
-        "202612": 4614
-      }
-    }
-  },
-  "previous": {
-    "from": "2026-12-10",
-    "to": "2026-12-16",
-    "sale": 664,
-    "jeonse": 1792,
-    "wolse": 2000,
-    "cancelArrived": 15,
-    "cancelDated": 14,
-    "direct": 38,
-    "directShare": 5.7,
-    "records": 122,
-    "judged": 460,
-    "districts": [
-      "11545",
       "11350",
       "11500"
     ],
     "months": {
       "sale": {
-        "202611": 347,
-        "202612": 317
+        "202611": 190,
+        "202612": 595
       },
       "rent": {
-        "202611": 1030,
-        "202612": 2762
+        "202611": 1026,
+        "202612": 4097
+      }
+    }
+  },
+  "previous": {
+    "from": "2026-12-11",
+    "to": "2026-12-17",
+    "sale": 800,
+    "jeonse": 2207,
+    "wolse": 2518,
+    "cancelArrived": 17,
+    "cancelDated": 15,
+    "direct": 76,
+    "directShare": 9.5,
+    "records": 166,
+    "judged": 557,
+    "districts": [
+      "11350",
+      "11545",
+      "11500"
+    ],
+    "months": {
+      "sale": {
+        "202611": 366,
+        "202612": 434
+      },
+      "rent": {
+        "202611": 1218,
+        "202612": 3507
       }
     }
   }

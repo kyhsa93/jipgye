@@ -1,406 +1,246 @@
 {
-  "updatedAt": "2026-12-23T03:16:04.429Z",
-  "date": "2026-12-23",
+  "updatedAt": "2026-12-24T03:10:15.878Z",
+  "date": "2026-12-24",
   "items": [
     {
-      "title": "주산연 \"내년 전국 집값 0.6% 하락…서울은 0.5% 상승\"",
-      "link": "https://www.newsis.com/view/NISX20261223_0003920778",
-      "publishedAt": "2026-12-23T03:06:00.000Z",
-      "source": "뉴시스 경제",
-      "category": "realestate",
-      "preview": "[서울=뉴시스]오영주 기자 = 내년 전국 주택 매매가격이 0.6% 하락하는 반면 서울은 0.5% 상승할 것이란 전망이 나왔다. 수도권과 지방은 각각 0.7%, 0.6% 내릴 것으로 예상했다. 상반기에는 금리 상승과…",
-      "dupes": [],
-      "titleEn": "Jusanryeon \"National housing prices to drop 0.6% next year... Seoul to rise 0.5%",
-      "context": [
-        {
-          "kind": "realestate",
-          "href": "./apartment-sale.html",
-          "label": "서울 전체 아파트 매매 (84㎡ 환산)",
-          "labelEn": "Seoul apartment sale (scaled to 84㎡)",
-          "value": "13억 1,013만원",
-          "valueEn": "₩1,310M",
-          "note": "전 면적 평균 · 12/21~12/23 들어온 신고 567건 · 한 단지·한 계약일 132건을 빼면 13억 5,028만원(435건)",
-          "noteEn": "All-size average · 567 filings arrived Dec 21–23 · excluding 132 from one complex on one contract date: ₩1,350M (435 filings)"
-        }
-      ]
-    },
-    {
-      "title": "\"내년 집값 상저하고…전국 하락 전환하고 서울은 소폭 상승\"",
-      "link": "https://www.yna.co.kr/view/AKR20261223051300003",
-      "publishedAt": "2026-12-23T03:00:14.000Z",
+      "title": "서울 주택공급 책임 놓고 서울시장-영등포구청장 공개 설전",
+      "link": "https://www.yna.co.kr/view/AKR20261224080600004",
+      "publishedAt": "2026-12-24T03:01:59.000Z",
       "source": "연합뉴스 경제",
       "category": "realestate",
-      "preview": "(서울=연합뉴스) 서미숙 기자 = 내년 주택가격은 전국적으로 하락 전환하겠지만 서울은 상승세가 이어질 것이라는 관측이 나왔다.",
+      "preview": "(서울=연합뉴스) 김준태 기자 = 서울의 과거 주택공급 정책을 놓고 오세훈 서울시장과 더불어민주당 소속 조유진 영등포구청장이 공개석상에서 설전을...",
       "dupes": [],
-      "titleEn": "Next year's housing prices to rise in lower-tier areas... nationwide decline as Seoul sees slight increase",
       "context": [
         {
           "kind": "realestate",
-          "href": "./apartment-sale.html",
-          "label": "서울 전체 아파트 매매 (84㎡ 환산)",
-          "labelEn": "Seoul apartment sale (scaled to 84㎡)",
-          "value": "13억 1,013만원",
-          "valueEn": "₩1,310M",
-          "note": "전 면적 평균 · 12/21~12/23 들어온 신고 567건 · 한 단지·한 계약일 132건을 빼면 13억 5,028만원(435건)",
-          "noteEn": "All-size average · 567 filings arrived Dec 21–23 · excluding 132 from one complex on one contract date: ₩1,350M (435 filings)"
+          "href": "./district-yeongdeungpo.html",
+          "label": "영등포구 아파트 매매 (84㎡ 환산)",
+          "labelEn": "영등포구 apartment sale (scaled to 84㎡)",
+          "value": "15억 3,018만원",
+          "valueEn": "₩1,530M",
+          "note": "전 면적 평균 · 11/30~12/24 들어온 신고 130건",
+          "noteEn": "All-size average · 130 filings arrived Nov 30–Dec 24"
         }
       ]
     },
     {
-      "title": "중소기업 취업 청년 소득세 90% 감면…월세도 최대 17% 공제",
-      "link": "https://www.yna.co.kr/view/AKR20261223062300002",
-      "publishedAt": "2026-12-23T03:00:13.000Z",
-      "source": "연합뉴스 경제",
-      "category": "realestate",
-      "preview": "(세종=연합뉴스) 이대희 기자 = 중소기업에 취업한 34세 이하 청년은 5년간 연 200만원 한도에서 소득세의 90%를 감면받을 수 있다.",
-      "dupes": [],
-      "titleEn": "Youth Employment Income Tax for SMEs Reduced by 90%... Maximum 17% Rent Deduction"
-    },
-    {
-      "title": "주산연 “내년 서울 집값 상반기 0.5% 내리고 하반기 1% 오른다”",
-      "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/23/23HBHQHU4VHNLMUMPYHROZ5IUU/",
-      "publishedAt": "2026-12-23T03:00:00.000Z",
-      "source": "조선비즈 부동산",
-      "category": "realestate",
-      "preview": "내년 서울 집값이 상반기 0.5% 떨어졌다가 하반기 1% 반등할 것이라는 전망이 나왔다. 고금리와 보유세 부담으로 상반기에는 매수 심리가 위축되겠지만, 하반기 금리가 내려가고 전월세 부담에 집을 사려는 수요가 늘면서…",
-      "dupes": [],
-      "titleEn": "Jusan Institute predicts Seoul housing prices to drop 0.5% in the first half and rise 1% in the second half of next year.",
-      "context": [
-        {
-          "kind": "realestate",
-          "href": "./apartment-rent.html",
-          "label": "서울 전체 아파트 월세",
-          "labelEn": "Seoul apartment rent",
-          "value": "보증금 25,530만원 / 월 159만원",
-          "valueEn": "₩255.3M + ₩1.59M/mo",
-          "note": "12/21~12/23 들어온 신고 712건",
-          "noteEn": "712 filings arrived Dec 21–23"
-        }
-      ]
-    },
-    {
-      "title": "[올댓차이나] 홍콩 증시, 반도체·AI 반발 매수에 상승…H주 2.63%↑",
-      "link": "https://www.newsis.com/view/NISX20261223_0003921043",
-      "publishedAt": "2026-12-23T02:57:15.000Z",
-      "source": "뉴시스 경제",
-      "category": "stocks",
-      "preview": "[서울=뉴시스]이재준 기자 = 홍콩 증시는 23일 전날 대폭 하락한 반도체주와 인공지능(AI) 관련주에 반발 매수세가 선행하면서 상승하고 있다. 항셍지수는 이날 전일 대비 192.25 포인트, 0.86% 뛰어오른 2…",
-      "dupes": [],
-      "titleEn": "[AllChina] Hong Kong Market Rises on Semiconductor and AI Buying, H-Shares Up 2.63%"
-    },
-    {
-      "title": "국고채 금리 대체로 상승…3년물 장중 연 3.483%",
-      "link": "https://www.yna.co.kr/view/AKR20261223086200008",
-      "publishedAt": "2026-12-23T02:48:48.000Z",
+      "title": "고금리·불경기에…개인사업자 대출 연체율 첫 1% 돌파",
+      "link": "https://www.yna.co.kr/view/AKR20261224060100002",
+      "publishedAt": "2026-12-24T03:00:04.000Z",
       "source": "연합뉴스 경제",
       "category": "rates",
-      "preview": "(서울=연합뉴스) 23일 국고채 금리가 대체로 상승하고 있다.",
-      "dupes": [],
-      "titleEn": "Government bond rates rise overall...3-year bond hits 3.483% annually during trading"
+      "preview": "(세종=연합뉴스) 이대희 기자 = 고금리와 내수 부진이 이어지면서 지난해 개인사업자의 대출 연체율이 통계 작성 이래 처음으로 1%를 넘어섰다.",
+      "dupes": []
     },
     {
-      "title": "[경제스냅] 카카오뱅크·케이뱅크, 소상공인 금융혁신 아이디어 시상식",
-      "link": "https://www.yna.co.kr/view/AKR20261223079600002",
-      "publishedAt": "2026-12-23T02:22:29.000Z",
-      "source": "연합뉴스 경제",
-      "category": "other",
-      "preview": "▲ 카카오뱅크[323410]와 케이뱅크[279570]는 지난 22일 서울 중구 을지로 페럼타워에서 '사장님을 위한 금융 아이디어 공모전' 시상식...",
-      "dupes": [],
-      "titleEn": "[KakaoBank, KBank Honor Financial Innovation Ideas for Small Businesses]"
-    },
-    {
-      "title": "[경제스냅] 카카오뱅크 \"제휴 증권사 금융상품 연간 판매액 1조원 넘겨\"",
-      "link": "https://www.yna.co.kr/view/AKR20261223078300002",
-      "publishedAt": "2026-12-23T02:22:12.000Z",
-      "source": "연합뉴스 경제",
-      "category": "rates",
-      "preview": "▲ 카카오뱅크[323410]는 채권·발행어음·RP 등 제휴 증권사 금융상품의 올해 연간 판매액이 1조원을 넘겼다고 23일 밝혔다. 여러 증권사의...",
-      "dupes": [],
-      "titleEn": "[KakaoBank] Partnership securities firms' financial products sales exceed 1,000,000,000,000 won annually"
-    },
-    {
-      "title": "[올댓차이나] 중국 증시 하락 출발…상하이지수 0.29%↓",
-      "link": "https://www.newsis.com/view/NISX20261223_0003920931",
-      "publishedAt": "2026-12-23T02:13:04.000Z",
-      "source": "뉴시스 경제",
-      "category": "stocks",
-      "preview": "[서울=뉴시스] 문예성 기자 = 중국 증시가 23일 하락 출발했다. 이날 상하이종합지수는 전날보다 0.29% 하락한 3592.74로 장을 시작했다. 선전성분지수는 전장 대비 0.12% 내린 1만608.56으로, 중국…",
-      "dupes": [],
-      "titleEn": "[All China] Chinese stock market drops at start... Shanghai index down 0.29%"
-    },
-    {
-      "title": "3개월 빈 공적임대주택, 소득·자산 안 따지고 무주택자에 공급",
-      "link": "https://www.yna.co.kr/view/AKR20261223037200003",
-      "publishedAt": "2026-12-23T02:00:08.000Z",
+      "title": "자산 불평등 요인 94%가 부동산…청년도 '자가 보유' 격차 뚜렷",
+      "link": "https://www.yna.co.kr/view/AKR20261224078500002",
+      "publishedAt": "2026-12-24T03:00:00.000Z",
       "source": "연합뉴스 경제",
       "category": "realestate",
-      "preview": "(세종=연합뉴스) 오진송 기자 = 3개월 이상 비어 있는 통합공공임대주택에 소득이나 자산 규모와 관계없이 무주택자라면 누구나 입주할 수 있게 된...",
-      "dupes": [],
-      "titleEn": "3-Month Vacant Public Rental Housing to Be Supplied to Homeless Individuals Without Checking Income or Assets"
+      "preview": "(세종=연합뉴스) 안채원 기자 = 작년 우리나라 자산 불평등을 키운 데 부동산자산이 94% 넘게 기여한 것으로 나타났다.",
+      "dupes": []
     },
     {
-      "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
-      "link": "https://www.yna.co.kr/view/AKR20261223044800002",
-      "publishedAt": "2026-12-23T02:00:05.000Z",
-      "source": "연합뉴스 경제",
-      "category": "rates",
-      "preview": "(서울=연합뉴스) 채새롬 기자 = 한국은행이 기준금리를 0.75%포인트(p) 인상할 경우 2년 뒤 서울 아파트 실거래가격을 11.3% 낮추는 효...",
-      "dupes": [],
-      "titleEn": "BOK: 0.75%p Rate Hike Could Lower Seoul Apartment Prices by 11.3%",
-      "context": [
-        {
-          "kind": "realestate",
-          "href": "./apartment-sale.html",
-          "label": "서울 전체 아파트 매매 (84㎡ 환산)",
-          "labelEn": "Seoul apartment sale (scaled to 84㎡)",
-          "value": "13억 1,013만원",
-          "valueEn": "₩1,310M",
-          "note": "전 면적 평균 · 12/21~12/23 들어온 신고 567건 · 한 단지·한 계약일 132건을 빼면 13억 5,028만원(435건)",
-          "noteEn": "All-size average · 567 filings arrived Dec 21–23 · excluding 132 from one complex on one contract date: ₩1,350M (435 filings)"
-        }
-      ]
-    },
-    {
-      "title": "주택금융공사, 프로젝트금융보증 리파이낸싱 첫 지원",
-      "link": "https://www.yna.co.kr/view/AKR20261223072900002",
-      "publishedAt": "2026-12-23T02:00:05.000Z",
-      "source": "연합뉴스 경제",
-      "category": "realestate",
-      "preview": "(서울=연합뉴스) 박수현 기자 = 한국주택금융공사는 '특례 프로젝트금융보증 리파이낸싱(RF)형' 상품의 첫 사례로 서울 마포구 소재 사업장에 9...",
-      "dupes": [],
-      "titleEn": "Housing Finance Corporation Provides First Project Finance Guarantee Refinancing Support",
-      "context": [
-        {
-          "kind": "realestate",
-          "href": "./district-mapo.html",
-          "label": "마포구 아파트 매매 (84㎡ 환산)",
-          "labelEn": "마포구 apartment sale (scaled to 84㎡)",
-          "value": "15억 2,790만원",
-          "valueEn": "₩1,528M",
-          "note": "전 면적 평균 · 11/30~12/23 들어온 신고 209건 · 한 단지·한 계약일 132건을 빼면 17억 5,811만원(77건)",
-          "noteEn": "All-size average · 209 filings arrived Nov 30–Dec 23 · excluding 132 from one complex on one contract date: ₩1,758M (77 filings)"
-        }
-      ]
-    },
-    {
-      "title": "국토부, 공실 3개월 넘은 공공임대주택 소득·자산 문턱 완화",
-      "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/23/MJWNEXMPOVDLFAEU7MEV5DMKZA/",
-      "publishedAt": "2026-12-23T02:00:00.000Z",
-      "source": "조선비즈 부동산",
-      "category": "realestate",
-      "preview": "오래 비어 있던 공공임대주택을 채우기 위해 정부가 소득·자산 요건과 계층 구분을 손보는 카드를 꺼냈다. 국토교통부는 공공주택 업무처리지침과 기존주택등 매입임대주택 업무처리지침 개정안을 오는 24일부터 1월 4일까지…",
-      "dupes": [],
-      "titleEn": "MOHA Eases Income and Asset Requirements for Public Rental Housing with Vacancies Over 3 Months"
-    },
-    {
-      "title": "공공임대 공실 3개월 넘으면 무주택자에 공급…소득·재산 안 따진다",
-      "link": "https://www.newsis.com/view/NISX20261223_0003920570",
-      "publishedAt": "2026-12-23T02:00:00.000Z",
+      "title": "상위 10%가 순자산 절반 보유…불평등 기여 90%는 부동산",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922829",
+      "publishedAt": "2026-12-24T03:00:00.000Z",
       "source": "뉴시스 경제",
       "category": "realestate",
-      "preview": "[서울=뉴시스] 박성환 기자 = 장기간 입주자를 찾지 못한 공공임대주택의 입주 문턱이 낮아진다. 3개월 이상 비어 있는 공적임대주택은 소득과 자산 기준을 적용하지 않고 무주택자에게 공급한다. 신혼부부나 고령자 등 특…",
-      "dupes": [],
-      "titleEn": "Public rental units vacant for over three months to be supplied to homelesss, without income or asset checks"
+      "preview": "[세종=뉴시스]임하은 기자 = 우리나라 자산 상위 10% 가구가 전체 순자산의 절반 가까이를 보유한 것으로 나타났다. 2017년 이후 자산불평등이 심화하는 가운데 부동산자산이 불평등에 가장 크게 기여하는 것으로 분석…",
+      "dupes": []
     },
     {
-      "title": "EU, 美 반도체 수출 규제 강화에 강력 반발…\"경제주권 침해\"",
-      "link": "https://www.newsis.com/view/NISX20261223_0003920413",
-      "publishedAt": "2026-12-23T01:34:23.000Z",
+      "title": "개인사업자 대출 연체율 역대 최고…영세업자 빚 절반은 비은행권",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922720",
+      "publishedAt": "2026-12-24T03:00:00.000Z",
       "source": "뉴시스 경제",
       "category": "other",
-      "preview": "[서울=뉴시스] 신효령 기자 = 미국 의회가 중국을 겨냥한 반도체 수출 규제 강화 법안을 통과시키자 유럽연합(EU)이 강하게 반발했다. EU는 미국과의 협의를 우선하되 유럽의 이익을 보호하기 위한 대응 조치 가능성도…",
-      "dupes": [],
-      "titleEn": "EU, U.S. Strengthen Semiconductor Export Controls, Strongly Oppose...\"Infringement of Economic Sovereignty"
+      "preview": "[세종=뉴시스]박광온 기자 = 지난해 개인사업자의 대출 연체율이 사상 처음으로 1%대에 진입했다. 평균 대출액은 3년 연속 줄었지만 연체율은 4년 새 3.7배 수준으로 뛰며 역대 최고치를 기록했다. 특히 연간 매출액…",
+      "dupes": []
     },
     {
-      "title": "엔화, 美 금리인상 계속 관측에 1달러=161엔대 중반 하락 출발",
-      "link": "https://www.newsis.com/view/NISX20261223_0003920686",
-      "publishedAt": "2026-12-23T01:04:48.000Z",
+      "title": "[올댓차이나] 홍콩 증시, 반락 개장 후 매수세로 출렁…H주 0.34%↑",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922865",
+      "publishedAt": "2026-12-24T02:58:43.000Z",
       "source": "뉴시스 경제",
+      "category": "stocks",
+      "preview": "[서울=뉴시스]이재준 기자 = 홍콩 증시는 오전장만 거래하는 24일 크리스마스를 앞두고 지분조정 매물이 선행, 반락 개장했다가 일부 매수세가 유입하면서 등락하고 있다. 항셍지수는 이날 전일 대비 81.20 포인트,…",
+      "dupes": []
+    },
+    {
+      "title": "은행연합회 해킹…대출모집인 5만9000여명 개인정보 유출",
+      "link": "https://www.hankyung.com/article/2026122404877",
+      "publishedAt": "2026-12-24T02:51:40.000Z",
+      "source": "한국경제 경제",
+      "category": "other",
+      "preview": null,
+      "dupes": []
+    },
+    {
+      "title": "국고채 금리 대체로 상승…3년물 장중 연 3.469%",
+      "link": "https://www.yna.co.kr/view/AKR20261224077600008",
+      "publishedAt": "2026-12-24T02:47:34.000Z",
+      "source": "연합뉴스 경제",
       "category": "rates",
-      "preview": "[서울=뉴시스]이재준 기자 = 엔화 환율은 23일 연방준비제도(Fed 연준)가 기준금리를 계속한다는 관측에 엔 매도, 달러 매수 선행으로 1달러=161엔대 중반으로 소폭 내려 시작했다. 도쿄 외환시장에서 엔화 환율은…",
-      "dupes": [],
-      "titleEn": "Yen falls to mid-161 yen per dollar as continued U.S. rate hikes observed"
+      "preview": "(서울=연합뉴스) 24일 국고채 금리가 대체로 상승하고 있다.",
+      "dupes": []
     },
     {
-      "title": "지방이전 직원에 월 최대 90만원…아파트 특공은 빠져[공공기관 이전]",
-      "link": "https://www.newsis.com/view/NISX20261223_0003920631",
-      "publishedAt": "2026-12-23T01:02:50.000Z",
-      "source": "뉴시스 경제",
+      "title": "수도권 중대형 아파트 분양 32% 늘어…지방 비중 3년 새 최저",
+      "link": "https://www.mk.co.kr/news/realestate/12242084",
+      "publishedAt": "2026-12-24T02:45:56.000Z",
+      "source": "매일경제 부동산",
       "category": "realestate",
-      "preview": "[서울=뉴시스]이종성 기자 = 정부가 2차 공공기관 지방이전에 따라 지방으로 이주하는 직원들에게 조기·원거리 이전수당을 신설해 이사비를 포함한 지원금을 최대 2510만원까지 늘린다. 다만 이전기관 종사자를 대상으로…",
-      "dupes": [],
-      "titleEn": "Up to 900,000 won per month for transferred local employees... Apartment special task force excluded [Transfer of public institutions]"
+      "preview": "지방에서 공급되는 중대형 아파트가 전국 분양물량에서 차지하는 비중이 최근 3년 새 가장 낮은 수준으로 떨어졌다. 24일 부동산 리서치업체 리얼투데이에 따르면 지난해 12월부터 올해..",
+      "dupes": []
     },
     {
-      "title": "[속보]이전 공공기관 종사자 특공 없다…특화형 임대주택 공급",
-      "link": "https://www.newsis.com/view/NISX20261223_0003920442",
-      "publishedAt": "2026-12-23T01:00:00.000Z",
+      "title": "[경제스냅] 토스뱅크 \"K-패스 체크카드, 출시 10개월만에 고객 100만명\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224075600002",
+      "publishedAt": "2026-12-24T02:30:17.000Z",
+      "source": "연합뉴스 경제",
+      "category": "other",
+      "preview": "▲ 토스뱅크는 지난 2월 출시한 K-패스 체크카드의 누적 발급 고객이 100만명을 넘어섰다고 24일 밝혔다. 토스뱅크는 지금까지 토스뱅크 체크카...",
+      "dupes": []
+    },
+    {
+      "title": "[올댓차이나] 중국 증시 혼조 출발…상하이지수 0.01%↓",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922784",
+      "publishedAt": "2026-12-24T02:19:44.000Z",
       "source": "뉴시스 경제",
+      "category": "stocks",
+      "preview": "[서울=뉴시스] 문예성 기자 = 중국 증시가 24일 혼조 출발했다. 이날 상하이종합지수는 전날보다 0.01% 하락한 3578.35로 장을 시작했다. 선전성분지수는 전장 대비 0.41% 오른 1만480.32로, 중국판…",
+      "dupes": []
+    },
+    {
+      "title": "“10채 중 4채 30년 노후주택”…익산 신규 공급 단지 보니",
+      "link": "https://www.mk.co.kr/news/realestate/12242063",
+      "publishedAt": "2026-12-24T02:19:42.000Z",
+      "source": "매일경제 부동산",
+      "category": "realestate",
+      "preview": "익산 노후주택 비율, 전국 평균 12.5%↑ 인접 전주(33.2%)·군산(39.6%) 웃돌아 세경1차 재건축 ‘두산위브 트레지움 익산’ 선착순 동·호지정 계약전북 익산시의 주택 노..",
+      "dupes": []
+    },
+    {
+      "title": "대출모집인 5만9000명 개인정보 유출…주민등록번호도 털렸다",
+      "link": "https://www.hankyung.com/article/202612240412i",
+      "publishedAt": "2026-12-24T02:17:14.000Z",
+      "source": "한국경제 경제",
+      "category": "other",
+      "preview": null,
+      "dupes": []
+    },
+    {
+      "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
+      "link": "https://www.yna.co.kr/view/AKR20261224070500002",
+      "publishedAt": "2026-12-24T02:11:20.000Z",
+      "source": "연합뉴스 경제",
+      "category": "other",
+      "preview": "(서울=연합뉴스) 채새롬 기자 = 은행을 포함한 금융권에서 잇따라 해킹 사고가 발생한 데 이어 은행연합회에서도 개인정보 유출 사고가 발생했다.",
+      "dupes": []
+    },
+    {
+      "title": "美 기존주택 거래 16년 만에 최저…경제 성장동력에서 밀려나는 부동산",
+      "link": "https://www.hankyung.com/article/202612240350i",
+      "publishedAt": "2026-12-24T02:04:01.000Z",
+      "source": "한국경제 경제",
       "category": "realestate",
       "preview": null,
-      "dupes": [],
-      "titleEn": "[Breaking News] No special task force for previous public institution staff... Specialized rental housing to be supplied"
+      "dupes": []
     },
     {
-      "title": "주택도시보증공사, ‘혁신의 날’ 개최… 국민 투표·청년 제안 공유",
-      "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/23/CDTTLVL6FZDEXLLTQPC37CZVAU/",
-      "publishedAt": "2026-12-23T00:52:19.000Z",
+      "title": "네덜란드 경제계 \"美 반도체 규제, 중국 기술 자립 부추길 것\"",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922290",
+      "publishedAt": "2026-12-24T01:41:37.000Z",
+      "source": "뉴시스 경제",
+      "category": "other",
+      "preview": "[서울=뉴시스] 신효령 기자 = 네덜란드 경제계가 미국의 반도체 수출 규제 강화에 반발했다. 오히려 중국의 기술 자립을 촉진하고 미국과 유럽의 기술 경쟁력을 약화할 수 있다고 경고했다. 23일(현지 시간) 네덜란드…",
+      "dupes": []
+    },
+    {
+      "title": "엔화, 美 내달 금리인상 전망에 1달러=161엔대 후반 하락 출발",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922622",
+      "publishedAt": "2026-12-24T01:23:22.000Z",
+      "source": "뉴시스 경제",
+      "category": "rates",
+      "preview": "[서울=뉴시스]이재준 기자 = 엔화 환율은 24일 미국 인플레에 대응, 연방준비제도(Fed 연준)가 기준금리를 올린다는 전망에 엔 매도, 달러 매수 선행으로 1달러=161엔대 후반으로 내려 시작했다. 도쿄 외환시장에…",
+      "dupes": []
+    },
+    {
+      "title": "[경제스냅] 예보, 대화형 인공지능 서비스 '예솜AI' 선보여",
+      "link": "https://www.yna.co.kr/view/AKR20261224056000002",
+      "publishedAt": "2026-12-24T01:20:22.000Z",
+      "source": "연합뉴스 경제",
+      "category": "other",
+      "preview": "▲ 예금보험공사는 24일 공사의 제도와 서비스를 국민이 보다 쉽게 안내받을 수 있도록 생성형 인공지능(AI) 기반의 대화형 안내 서비스 '예솜A...",
+      "dupes": []
+    },
+    {
+      "title": "경남도, 투명한 재개발·재건축 '도시정비사업 표준정관' 제정",
+      "link": "https://www.yna.co.kr/view/AKR20261224054100052",
+      "publishedAt": "2026-12-24T01:17:02.000Z",
+      "source": "연합뉴스 경제",
+      "category": "realestate",
+      "preview": "(창원=연합뉴스) 이정훈 기자 = 경남도는 재개발·재건축 정비사업 추진 때 합리적이고 투명한 정비사업조합 운영을 뒷받침하는 '도시정비사업 표준정...",
+      "dupes": []
+    },
+    {
+      "title": "LH 임대주택 고장, 사진 2장 올리면 AI가 24시간 접수",
+      "link": "https://www.hankyung.com/article/202612240127i",
+      "publishedAt": "2026-12-24T01:13:24.000Z",
+      "source": "한국경제 부동산",
+      "category": "realestate",
+      "preview": null,
+      "dupes": []
+    },
+    {
+      "title": "LH 임대주택 하자 접수도 AI로…사진 두 장이면 신청 끝",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922445",
+      "publishedAt": "2026-12-24T01:11:37.000Z",
+      "source": "뉴시스 경제",
+      "category": "realestate",
+      "preview": "[서울=뉴시스]정유선 기자 = 한국토지주택공사(LH)가 임대주택 입주민의 유지보수 신청 편의를 높이기 위해 인공지능(AI) 기반 접수 서비스를 도입한다. LH는 오는 28일부터 임대주택 유지보수 원스톱 신청 서비스…",
+      "dupes": []
+    },
+    {
+      "title": "“숨만 쉬고 살아도 매달 100만원 넘게 나가네”…서울 평균 월세 135만원 넘어",
+      "link": "https://www.mk.co.kr/news/society/12241963",
+      "publishedAt": "2026-12-24T00:44:05.000Z",
+      "source": "매일경제 부동산",
+      "category": "realestate",
+      "preview": "수도권 평균 월세 115만원·서울 135만원 전국 주택종합 월세가격지수 0.42% 상승 서울 송파·강남 등도 월세 오름폭 확대서울과 경기 아파트를 중심으로 월세가격 상승세가 이어지..",
+      "dupes": [],
+      "context": [
+        {
+          "kind": "realestate",
+          "href": "./district-gangnam.html",
+          "label": "강남구 아파트 월세",
+          "labelEn": "강남구 apartment rent",
+          "value": "보증금 44,105만원 / 월 269만원",
+          "valueEn": "₩441.1M + ₩2.69M/mo",
+          "note": "11/30~12/24 들어온 신고 420건",
+          "noteEn": "420 filings arrived Nov 30–Dec 24"
+        }
+      ]
+    },
+    {
+      "title": "美 증시 훈풍에 日 도쿄증시 반등 출발…닛케이 0.81%↑",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922343",
+      "publishedAt": "2026-12-24T00:35:18.000Z",
+      "source": "뉴시스 경제",
+      "category": "stocks",
+      "preview": "[서울=뉴시스]문은주 기자 = 24일 일본 도쿄증시의 주요 지수가 일제히 반등하며 거래를 시작했다. 니혼게이자이신문(닛케이)에 따르면 이날 닛케이225지수(닛케이평균주가)는 전날 종가보다 490.62포인트(0.81%…",
+      "dupes": []
+    },
+    {
+      "title": "LH, AI 활용해 임대주택 유지보수 신청 편의 높인다",
+      "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/24/UZ33FJTCCFHBJDM2UWUB2W5N5E/",
+      "publishedAt": "2026-12-24T00:10:00.000Z",
       "source": "조선비즈 부동산",
       "category": "realestate",
-      "preview": "주택도시보증공사(HUG)는 부산국제금융센터 본사에서 ‘2026년 HUG 혁신의 날’을 열었다고 23일 밝혔다. 혁신의 날은 ‘혁신의 성과를 나누고, 혁신의 미래를 열다’를 주제로 1·2부로 나뉘어 진행됐다. 1부에서…",
-      "dupes": [],
-      "titleEn": "Housing & Urban Development Corporation Holds 'Innovation Day'… Shares Public Voting, Youth Proposals"
-    },
-    {
-      "title": "영등포구 대림동 신동아 53.37㎡ 6억 2500만원… 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12240951",
-      "publishedAt": "2026-12-23T00:03:35.000Z",
-      "source": "매일경제 부동산",
-      "category": "realestate",
-      "preview": "MAI 부동산 2026년 12월 22일 국토부 실거래가 시스템에 신규 등록된 서울 영등포구 대림동 신동아 아파트 전용 53.37㎡가 6억 2,500만 원에 거래되며 해당 단지·면적..",
-      "dupes": [],
-      "titleEn": "Yongdingpo-gu Daelim-dong Shin Donga 53.37㎡ 625,000,000won... Recent 3-Year High Price [MAI Real Estate]",
-      "context": [
-        {
-          "kind": "realestate",
-          "href": "./district-yeongdeungpo.html",
-          "label": "영등포구 아파트 매매 (84㎡ 환산)",
-          "labelEn": "영등포구 apartment sale (scaled to 84㎡)",
-          "value": "15억 2,485만원",
-          "valueEn": "₩1,525M",
-          "note": "전 면적 평균 · 11/30~12/23 들어온 신고 119건",
-          "noteEn": "All-size average · 119 filings arrived Nov 30–Dec 23"
-        },
-        {
-          "kind": "record-high",
-          "href": "./record-high.html#breakdown-section",
-          "label": "영등포구 아파트 신고가 다음 거래",
-          "labelEn": "Yeongdeungpo-gu apartments: next sale after a record high",
-          "value": "그 값 이상 52.7%",
-          "valueEn": "52.7% matched or beat it",
-          "note": "신고가 1,011건 중 · 아무 거래 뒤는 63.2% · 관련 숫자 →",
-          "noteEn": "of 1,011 record highs · 63.2% after any sale · Related numbers →"
-        }
-      ]
-    },
-    {
-      "title": "영등포구 경남아너스빌 84.93㎡ 16억원 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12240952",
-      "publishedAt": "2026-12-23T00:03:35.000Z",
-      "source": "매일경제 부동산",
-      "category": "realestate",
-      "preview": "MAI 부동산 2026년 12월 22일 국토부 실거래가 시스템에 신규 등록된 서울 영등포구 경남아너스빌 전용 84.93㎡가 16억원에 거래되며 최근 3년 내 신고가를 경신했다. 항..",
-      "dupes": [],
-      "titleEn": "Yongdingpo-gu, Gyeongnam Honersville 84.93㎡ 1,600,000,000 won new high price in last 3 years [MAI Real Estate]",
-      "context": [
-        {
-          "kind": "realestate",
-          "href": "./district-yeongdeungpo.html",
-          "label": "영등포구 아파트 매매 (84㎡ 환산)",
-          "labelEn": "영등포구 apartment sale (scaled to 84㎡)",
-          "value": "15억 2,485만원",
-          "valueEn": "₩1,525M",
-          "note": "전 면적 평균 · 11/30~12/23 들어온 신고 119건",
-          "noteEn": "All-size average · 119 filings arrived Nov 30–Dec 23"
-        }
-      ]
-    },
-    {
-      "title": "강동구 강일리버파크5단지 59.87㎡ 12억 2천만원… 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12240953",
-      "publishedAt": "2026-12-23T00:03:35.000Z",
-      "source": "매일경제 부동산",
-      "category": "realestate",
-      "preview": "MAI 부동산 2026년 12월 22일 국토부 실거래가 시스템에 신규 등록된 서울 강동구 강일동 강일리버파크5단지 전용 59.87㎡가 12억 2,000만 원에 거래되며 최근 3년 ..",
-      "dupes": [],
-      "titleEn": "Gangdong-gu Gangil-ri Berapark 5-danji 59.87㎡ 1,220,000,000 won... Recent 3-year new high [MAI Real Estate]",
-      "context": [
-        {
-          "kind": "realestate",
-          "href": "./district-gangdong.html",
-          "label": "강동구 아파트 매매 (84㎡ 환산)",
-          "labelEn": "강동구 apartment sale (scaled to 84㎡)",
-          "value": "15억 8,202만원",
-          "valueEn": "₩1,582M",
-          "note": "전 면적 평균 · 11/30~12/23 들어온 신고 197건 · 한 단지·한 계약일 53건을 빼면 16억 8,900만원(144건)",
-          "noteEn": "All-size average · 197 filings arrived Nov 30–Dec 23 · excluding 53 from one complex on one contract date: ₩1,689M (144 filings)"
-        },
-        {
-          "kind": "record-high",
-          "href": "./record-high.html#breakdown-section",
-          "label": "강동구 아파트 신고가 다음 거래",
-          "labelEn": "Gangdong-gu apartments: next sale after a record high",
-          "value": "그 값 이상 46.8%",
-          "valueEn": "46.8% matched or beat it",
-          "note": "신고가 914건 중 · 아무 거래 뒤는 62.5% · 관련 숫자 →",
-          "noteEn": "of 914 record highs · 62.5% after any sale · Related numbers →"
-        }
-      ]
-    },
-    {
-      "title": "노원구 은빛2단지 49.77㎡ 5억 8100만원 거래… 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12240947",
-      "publishedAt": "2026-12-23T00:03:25.000Z",
-      "source": "매일경제 부동산",
-      "category": "realestate",
-      "preview": "MAI 부동산 2026년 12월 22일 국토부 실거래가 시스템에 신규 등록된 서울 노원구 상계동 은빛2단지 전용 49.77㎡가 5억 8100만원에 거래되며 동일 단지·동일 전용면적..",
-      "dupes": [],
-      "titleEn": "Nowon-gu Eunbich 2-danji 49.77㎡ traded for 581,000,000 won... new high in 3 years [MAI Real Estate]",
-      "context": [
-        {
-          "kind": "realestate",
-          "href": "./district-nowon.html",
-          "label": "노원구 아파트 매매 (84㎡ 환산)",
-          "labelEn": "노원구 apartment sale (scaled to 84㎡)",
-          "value": "10억 191만원",
-          "valueEn": "₩1,002M",
-          "note": "전 면적 평균 · 11/30~12/23 들어온 신고 377건",
-          "noteEn": "All-size average · 377 filings arrived Nov 30–Dec 23"
-        },
-        {
-          "kind": "record-high",
-          "href": "./record-high.html#breakdown-section",
-          "label": "노원구 아파트 신고가 다음 거래",
-          "labelEn": "Nowon-gu apartments: next sale after a record high",
-          "value": "그 값 이상 36.1%",
-          "valueEn": "36.1% matched or beat it",
-          "note": "신고가 1,648건 중 · 아무 거래 뒤는 58.4% · 관련 숫자 →",
-          "noteEn": "of 1,648 record highs · 58.4% after any sale · Related numbers →"
-        }
-      ]
-    },
-    {
-      "title": "금천구 독산동 금천현대 84.83㎡ 8억 1천만원… 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12240950",
-      "publishedAt": "2026-12-23T00:03:25.000Z",
-      "source": "매일경제 부동산",
-      "category": "realestate",
-      "preview": "MAI 부동산 2026년 12월 22일 국토부 실거래가 시스템에 신규 등록된 서울 금천구 독산동 금천현대 전용 84.83㎡ 거래가 8억 1천만원에 체결돼 최근 3년 신고가를 기록했..",
-      "dupes": [],
-      "titleEn": "Gimcheon-gu, Doksan-dong, Gimcheon Hyundai 84.83㎡ for 810,000,000 won... new high price in the past 3 years [MAI Real Estate]",
-      "context": [
-        {
-          "kind": "realestate",
-          "href": "./district-geumcheon.html",
-          "label": "금천구 아파트 매매 (84㎡ 환산)",
-          "labelEn": "금천구 apartment sale (scaled to 84㎡)",
-          "value": "8억 2,303만원",
-          "valueEn": "₩823M",
-          "note": "전 면적 평균 · 11/30~12/23 들어온 신고 207건 · 한 단지·한 계약일 129건을 빼면 8억 930만원(78건)",
-          "noteEn": "All-size average · 207 filings arrived Nov 30–Dec 23 · excluding 129 from one complex on one contract date: ₩809M (78 filings)"
-        },
-        {
-          "kind": "record-high",
-          "href": "./record-high.html#breakdown-section",
-          "label": "금천구 아파트 신고가 다음 거래",
-          "labelEn": "Geumcheon-gu apartments: next sale after a record high",
-          "value": "그 값 이상 33.7%",
-          "valueEn": "33.7% matched or beat it",
-          "note": "신고가 199건 중 · 아무 거래 뒤는 57.4% · 관련 숫자 →",
-          "noteEn": "of 199 record highs · 57.4% after any sale · Related numbers →"
-        }
-      ]
+      "preview": "한국토지주택공사(LH)는 인공지능(AI)을 활용해 임대주택 유지보수 신청 절차를 간소화한 ‘임대주택 유지보수 원스톱 신청 서비스(내집속속)’를 오는 28일부터 시범 운영한다고 24일 밝혔다. 비전AI 기반의 이 서비…",
+      "dupes": []
     }
   ],
   "realestateStats": [
@@ -409,30 +249,30 @@
       "href": "./apartment-sale.html",
       "label": "서울 아파트 매매 (84㎡ 환산)",
       "labelEn": "Seoul apartment sale (scaled to 84㎡)",
-      "value": "13억 1,013만원",
-      "valueEn": "₩1,310M",
-      "note": "전 면적 평균 · 12/21~12/23 들어온 신고 567건 · 한 단지·한 계약일 132건을 빼면 13억 5,028만원(435건)",
-      "noteEn": "All-size average · 567 filings arrived Dec 21–23 · excluding 132 from one complex on one contract date: ₩1,350M (435 filings)"
+      "value": "13억 2,233만원",
+      "valueEn": "₩1,322M",
+      "note": "전 면적 평균 · 12/21~12/24 들어온 신고 712건 · 한 단지·한 계약일 132건을 빼면 13억 5,003만원(580건)",
+      "noteEn": "All-size average · 712 filings arrived Dec 21–24 · excluding 132 from one complex on one contract date: ₩1,350M (580 filings)"
     },
     {
       "kind": "realestate",
       "href": "./apartment-jeonse.html",
       "label": "서울 아파트 전세 (84㎡ 환산)",
       "labelEn": "Seoul apartment jeonse (scaled to 84㎡)",
-      "value": "8억 2,353만원",
-      "valueEn": "₩824M",
-      "note": "전 면적 평균 · 12/21~12/23 들어온 신고 527건",
-      "noteEn": "All-size average · 527 filings arrived Dec 21–23"
+      "value": "8억 3,624만원",
+      "valueEn": "₩836M",
+      "note": "전 면적 평균 · 12/21~12/24 들어온 신고 746건",
+      "noteEn": "All-size average · 746 filings arrived Dec 21–24"
     },
     {
       "kind": "realestate",
       "href": "./apartment-rent.html",
       "label": "서울 아파트 월세",
       "labelEn": "Seoul apartment rent",
-      "value": "보증금 25,530만원 / 월 159만원",
-      "valueEn": "₩255.3M + ₩1.59M/mo",
-      "note": "12/21~12/23 들어온 신고 712건",
-      "noteEn": "712 filings arrived Dec 21–23"
+      "value": "보증금 25,686만원 / 월 153만원",
+      "valueEn": "₩256.9M + ₩1.53M/mo",
+      "note": "12/21~12/24 들어온 신고 1,015건",
+      "noteEn": "1,015 filings arrived Dec 21–24"
     }
   ]
 }

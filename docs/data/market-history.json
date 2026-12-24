@@ -1842,5 +1842,25 @@
       "value": "3.25",
       "effectiveFrom": "2026년 11월 26일"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "kospi": {
+      "value": "5,223.44",
+      "change": "50.03",
+      "direction": "RISING",
+      "asOf": "12/23"
+    },
+    "usdKrw": {
+      "value": 1338.2,
+      "asOf": "12/24",
+      "prevValue": 1337.6,
+      "change": "0.60",
+      "direction": "RISING"
+    },
+    "baseRate": {
+      "value": "3.25",
+      "effectiveFrom": "2026년 11월 26일"
+    }
   }
 ]
