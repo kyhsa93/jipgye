@@ -13723,5 +13723,127 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 부동산: 금천구 관악산벽산타운5의 59.34㎡ 주택이 5억 5천만원에 거래되며 최근 3년간 신고가를 기록했다. 동대문구 휘경해모로프레스티지 59.77㎡ 주택은 12억 6800만원에 매매돼 신고가를 달성했다. 구로구 고척동 양우 59.94㎡ 주택은 5억 5500만원에 판매되며 신고가를 기록했다. 양천구 신월동 롯데캐슬 84.966㎡ 주택은 12억 9200만원에 거래되며 신고가를 기록했다. 도봉구 도봉동 서울가든 75.33㎡ 주택은 5억 3200만원에 매매돼 신고가를 기록했다.\n- 증시·환율: 증시·환율: 日증시, 트럼프 칩통제법 서명 주목하며 하락 출발…닛케이지수 0.20%↓, 뉴욕증시, 미중 무역 휴전 연장에 상승 마감…'산타랠리' 기대감, [속보]뉴욕증시, 미중 무역 휴전 연장에 상승 마감…다우 0.79%↑ +3\n- 기타 경제 소식: 우리금융은 발달장애 미술가 특별전을 열었다. 농협중앙회와 관련 기관에서 인사 변화가 있었다. 반도체 산업이 경제 회춘에 기여하고 있다. 은행 AI가 대출이 필요한 기업을 먼저 찾아가고 있다. 대출모집인 조회 시스템 해킹으로 주민번호 등 5만9000명의 정보가 유출됐다.",
+      "en": "- Real Estate: A 59.34㎡ house in Gucheong-gu, Gwanak Mountain Baeksan Town 5 was traded for 550,000,000 won and set a new record high price in the past three years. A 59.77㎡ house in Dongdaemun-gu, Hwiyang Hae-mo-ro Prestige was sold for 1,268,000,000 won and achieved a new record high price. A 59.94㎡ house in Guro-gu, Gocheokdong Yang-u was sold for 555,000,000 won and set a new record high price. A 84.966㎡ house in Yangcheon-gu, Sinmyeongdong Lotte Castle was traded for 1,292,000,000 won and set a new record high price. A 75.33㎡ house in Dobong-gu, Dobongdong Seoul Garden was sold for 532,000,000 won and achieved a new record high price.\n- Stocks & FX: Stocks & FX: 日증시, 트럼프 칩통제법 서명 주목하며 하락 출발…닛케이지수 0.20%↓, 뉴욕증시, 미중 무역 휴전 연장에 상승 마감…'산타랠리' 기대감, [속보]뉴욕증시, 미중 무역 휴전 연장에 상승 마감…다우 0.79%↑ +3\n- Other Economic News: Our Financial Group held a special exhibition for artists with developmental disabilities. There have been personnel changes at the Rural Credit Union Federation and related institutions. The semiconductor industry is contributing to economic recovery. Bank AI is proactively reaching out to companies in need of loans. A hacking incident in the loan collector inquiry system resulted in the leakage of information of 50,0009000 people, including resident registration numbers."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "금천구 관악산벽산타운5의 59.34㎡ 주택이 5억 5천만원에 거래되며 최근 3년간 신고가를 기록했다. 동대문구 휘경해모로프레스티지 59.77㎡ 주택은 12억 6800만원에 매매돼 신고가를 달성했다. 구로구 고척동 양우 59.94㎡ 주택은 5억 5500만원에 판매되며 신고가를 기록했다. 양천구 신월동 롯데캐슬 84.966㎡ 주택은 12억 9200만원에 거래되며 신고가를 기록했다. 도봉구 도봉동 서울가든 75.33㎡ 주택은 5억 3200만원에 매매돼 신고가를 기록했다.",
+        "lineEn": "A 59.34㎡ house in Gucheong-gu, Gwanak Mountain Baeksan Town 5 was traded for 550,000,000 won and set a new record high price in the past three years. A 59.77㎡ house in Dongdaemun-gu, Hwiyang Hae-mo-ro Prestige was sold for 1,268,000,000 won and achieved a new record high price. A 59.94㎡ house in Guro-gu, Gocheokdong Yang-u was sold for 555,000,000 won and set a new record high price. A 84.966㎡ house in Yangcheon-gu, Sinmyeongdong Lotte Castle was traded for 1,292,000,000 won and set a new record high price. A 75.33㎡ house in Dobong-gu, Dobongdong Seoul Garden was sold for 532,000,000 won and achieved a new record high price.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "금천구 관악산벽산타운5 59.34㎡ 5억 5천만원… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12242765",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "동대문구 휘경해모로프레스티지 59.77㎡ 12억 6800만원… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12242759",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "구로구 고척동 양우 59.94㎡ 5억 5500만원… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12242764",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "양천구 신월동 롯데캐슬 84.966㎡ 12억 9200만원… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12242763",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "도봉구 도봉동 서울가든 75.33㎡ 5억 3200만원… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12242761",
+            "source": "매일경제 부동산"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "증시·환율: 日증시, 트럼프 칩통제법 서명 주목하며 하락 출발…닛케이지수 0.20%↓, 뉴욕증시, 미중 무역 휴전 연장에 상승 마감…'산타랠리' 기대감, [속보]뉴욕증시, 미중 무역 휴전 연장에 상승 마감…다우 0.79%↑ +3",
+        "lineEn": "Stocks & FX: 日증시, 트럼프 칩통제법 서명 주목하며 하락 출발…닛케이지수 0.20%↓, 뉴욕증시, 미중 무역 휴전 연장에 상승 마감…'산타랠리' 기대감, [속보]뉴욕증시, 미중 무역 휴전 연장에 상승 마감…다우 0.79%↑ +3",
+        "isFallback": true,
+        "fallbackReason": "unverified-number",
+        "degraded": false,
+        "items": [
+          {
+            "title": "日증시, 트럼프 칩통제법 서명 주목하며 하락 출발…닛케이지수 0.20%↓",
+            "link": "https://www.newsis.com/view/NISX20261225_0003923929",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…'산타랠리' 기대감",
+            "link": "https://www.newsis.com/view/NISX20261225_0003923834",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[속보]뉴욕증시, 미중 무역 휴전 연장에 상승 마감…다우 0.79%↑",
+            "link": "https://www.newsis.com/view/NISX20261225_0003923833",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "뉴욕증시, 산타랠리·미중 무역 휴전 연장 기대감에 상승 출발",
+            "link": "https://www.newsis.com/view/NISX20261224_0003923827",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[속보]뉴욕증시, 산타랠리 기대감에 상승 출발…나스닥 0·53%↑",
+            "link": "https://www.newsis.com/view/NISX20261224_0003923825",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "우리금융은 발달장애 미술가 특별전을 열었다. 농협중앙회와 관련 기관에서 인사 변화가 있었다. 반도체 산업이 경제 회춘에 기여하고 있다. 은행 AI가 대출이 필요한 기업을 먼저 찾아가고 있다. 대출모집인 조회 시스템 해킹으로 주민번호 등 5만9000명의 정보가 유출됐다.",
+        "lineEn": "Our Financial Group held a special exhibition for artists with developmental disabilities. There have been personnel changes at the Rural Credit Union Federation and related institutions. The semiconductor industry is contributing to economic recovery. Bank AI is proactively reaching out to companies in need of loans. A hacking incident in the loan collector inquiry system resulted in the leakage of information of 50,0009000 people, including resident registration numbers.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'",
+            "link": "https://www.yna.co.kr/view/AKR20261224171300002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "[인사] 농협중앙회·NH농협은행·농협경제지주 충북본부",
+            "link": "https://www.yna.co.kr/view/AKR20261224158600064",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "반도체로 '경제 회춘'…투자국가 대전환",
+            "link": "https://www.hankyung.com/article/2026122413541",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "대출 필요한 기업, 은행 AI가 먼저 찾는다",
+            "link": "https://www.hankyung.com/article/2026122413411",
+            "source": "한국경제 경제"
+          },
+          {
+            "title": "대출모집인 조회 시스템 해킹…5만9000명 주민번호 등 유출",
+            "link": "https://www.hankyung.com/article/2026122413401",
+            "source": "한국경제 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
