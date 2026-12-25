@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:17:49.251Z",
+  "updatedAt": "2026-12-25T03:03:27.540Z",
   "periods": {
     "base": [
       "202508",
@@ -2004,8 +2004,8 @@
       },
       "cells": 113,
       "ours": 15.7,
-      "official": 13.8,
-      "gap": 1.9
+      "official": 13.7,
+      "gap": 2
     },
     {
       "code": "220",
@@ -2015,8 +2015,8 @@
       },
       "cells": 1189,
       "ours": 19.9,
-      "official": 16.3,
-      "gap": 3.6
+      "official": 16.2,
+      "gap": 3.7
     },
     {
       "code": "240",
@@ -2026,8 +2026,8 @@
       },
       "cells": 417,
       "ours": 16.2,
-      "official": 12.6,
-      "gap": 3.6
+      "official": 12.7,
+      "gap": 3.5
     },
     {
       "code": "250",
@@ -2048,8 +2048,8 @@
       },
       "cells": 545,
       "ours": 12.9,
-      "official": 8.7,
-      "gap": 4.2
+      "official": 8.9,
+      "gap": 4
     }
   ],
   "slugs": {
@@ -2088,7 +2088,7 @@
     "en": "<thead><tr><th scope=\"col\">District</th><th scope=\"col\">Change</th><th scope=\"col\">90% range</th><th scope=\"col\">Matched</th><th scope=\"col\">REB survey</th></tr></thead><tbody><tr><td>성북구</td><td>+25.7%</td><td>+24.4% ~ +27.0%</td><td>187</td><td>+16.2%</td></tr><tr><td>동대문구</td><td>+25.6%</td><td>+21.8% ~ +27.1%</td><td>165</td><td>+13.9%</td></tr><tr><td>강서구</td><td>+22.1%</td><td>+20.2% ~ +23.6%</td><td>212</td><td>+14.9%</td></tr><tr><td>동작구</td><td>+21.0%</td><td>+19.8% ~ +22.9%</td><td>146</td><td>+12.3%</td></tr><tr><td>중구</td><td>+20.2%</td><td>+16.7% ~ +22.7%</td><td>40</td><td>+14.8%</td></tr><tr><td>영등포구</td><td>+19.9%</td><td>+18.1% ~ +23.1%</td><td>172</td><td>+15.1%</td></tr><tr><td>구로구</td><td>+19.7%</td><td>+17.1% ~ +22.5%</td><td>169</td><td>+13.7%</td></tr><tr><td>관악구</td><td>+19.6%</td><td>+15.9% ~ +24.2%</td><td>91</td><td>+13.7%</td></tr><tr><td>노원구</td><td>+19.6%</td><td>+18.2% ~ +20.7%</td><td>359</td><td>+12.3%</td></tr><tr><td>강북구</td><td>+19.3%</td><td>+14.0% ~ +23.3%</td><td>65</td><td>+10.4%</td></tr><tr><td>서대문구</td><td>+18.9%</td><td>+17.4% ~ +21.0%</td><td>129</td><td>+14.1%</td></tr><tr><td>중랑구</td><td>+17.4%</td><td>+15.3% ~ +20.0%</td><td>120</td><td>+10.8%</td></tr><tr><td>강동구</td><td>+17.1%</td><td>+15.8% ~ +18.4%</td><td>180</td><td>+11.3%</td></tr><tr><td>광진구</td><td>+16.6%</td><td>+12.7% ~ +20.7%</td><td>62</td><td>+12.8%</td></tr><tr><td>성동구</td><td>+16.0%</td><td>+14.0% ~ +18.1%</td><td>99</td><td>+14.9%</td></tr><tr><td>양천구</td><td>+16.0%</td><td>+13.9% ~ +18.0%</td><td>129</td><td>+11.5%</td></tr><tr><td>송파구</td><td>+15.3%</td><td>+13.5% ~ +17.7%</td><td>175</td><td>+11.1%</td></tr><tr><td>은평구</td><td>+14.8%</td><td>+12.4% ~ +16.9%</td><td>150</td><td>+9.9%</td></tr><tr><td>마포구</td><td>+13.8%</td><td>+11.7% ~ +16.1%</td><td>138</td><td>+12.8%</td></tr><tr><td>도봉구</td><td>+11.4%</td><td>+10.0% ~ +14.2%</td><td>132</td><td>+9.4%</td></tr><tr><td>금천구</td><td>+10.6%</td><td>+8.0% ~ +12.8%</td><td>63</td><td>+7.7%</td></tr><tr><td>용산구</td><td>+10.0%</td><td>+5.5% ~ +12.9%</td><td>46</td><td>+8.8%</td></tr><tr><td>강남구</td><td>+3.3%</td><td>0.0% ~ +6.4%</td><td>108</td><td>+2.7%</td></tr><tr><td>서초구</td><td>+1.7%</td><td>-1.7% ~ +4.6%</td><td>82</td><td>+4.4%</td></tr><tr><td>종로구</td><td colspan=\"2\"><span class=\"low-sample\">too few cells</span></td><td>27</td><td>+11.3%</td></tr></tbody>"
   },
   "regionTable": {
-    "ko": "<thead><tr><th scope=\"col\">권역</th><th scope=\"col\">같은 칸(우리)</th><th scope=\"col\">공식 실거래가격지수</th><th scope=\"col\">차이</th></tr></thead><tbody><tr><td>도심권</td><td>+15.7% (113칸)</td><td>+13.8%</td><td>+1.9%p</td></tr><tr><td>동북권</td><td>+19.9% (1,189칸)</td><td>+16.3%</td><td>+3.6%p</td></tr><tr><td>서북권</td><td>+16.2% (417칸)</td><td>+12.6%</td><td>+3.6%p</td></tr><tr><td>서남권</td><td>+19.2% (982칸)</td><td>+15.1%</td><td>+4.1%p</td></tr><tr><td>동남권</td><td>+12.9% (545칸)</td><td>+8.7%</td><td>+4.2%p</td></tr></tbody>",
-    "en": "<thead><tr><th scope=\"col\">Region</th><th scope=\"col\">Same units (ours)</th><th scope=\"col\">Official transaction index</th><th scope=\"col\">Gap</th></tr></thead><tbody><tr><td>Central</td><td>+15.7% (113 cells)</td><td>+13.8%</td><td>+1.9pp</td></tr><tr><td>Northeast</td><td>+19.9% (1,189 cells)</td><td>+16.3%</td><td>+3.6pp</td></tr><tr><td>Northwest</td><td>+16.2% (417 cells)</td><td>+12.6%</td><td>+3.6pp</td></tr><tr><td>Southwest</td><td>+19.2% (982 cells)</td><td>+15.1%</td><td>+4.1pp</td></tr><tr><td>Southeast</td><td>+12.9% (545 cells)</td><td>+8.7%</td><td>+4.2pp</td></tr></tbody>"
+    "ko": "<thead><tr><th scope=\"col\">권역</th><th scope=\"col\">같은 칸(우리)</th><th scope=\"col\">공식 실거래가격지수</th><th scope=\"col\">차이</th></tr></thead><tbody><tr><td>도심권</td><td>+15.7% (113칸)</td><td>+13.7%</td><td>+2%p</td></tr><tr><td>동북권</td><td>+19.9% (1,189칸)</td><td>+16.2%</td><td>+3.7%p</td></tr><tr><td>서북권</td><td>+16.2% (417칸)</td><td>+12.7%</td><td>+3.5%p</td></tr><tr><td>서남권</td><td>+19.2% (982칸)</td><td>+15.1%</td><td>+4.1%p</td></tr><tr><td>동남권</td><td>+12.9% (545칸)</td><td>+8.9%</td><td>+4%p</td></tr></tbody>",
+    "en": "<thead><tr><th scope=\"col\">Region</th><th scope=\"col\">Same units (ours)</th><th scope=\"col\">Official transaction index</th><th scope=\"col\">Gap</th></tr></thead><tbody><tr><td>Central</td><td>+15.7% (113 cells)</td><td>+13.7%</td><td>+2pp</td></tr><tr><td>Northeast</td><td>+19.9% (1,189 cells)</td><td>+16.2%</td><td>+3.7pp</td></tr><tr><td>Northwest</td><td>+16.2% (417 cells)</td><td>+12.7%</td><td>+3.5pp</td></tr><tr><td>Southwest</td><td>+19.2% (982 cells)</td><td>+15.1%</td><td>+4.1pp</td></tr><tr><td>Southeast</td><td>+12.9% (545 cells)</td><td>+8.9%</td><td>+4pp</td></tr></tbody>"
   }
 }
