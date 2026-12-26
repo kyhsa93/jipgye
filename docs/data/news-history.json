@@ -35132,7 +35132,8 @@
         "source": "뉴시스 경제",
         "category": "rates",
         "preview": "[서울=뉴시스]전민영 인턴 기자 = 소비 위축과 금리 부담으로 자영업자들이 영업 방식까지 바꾸며 생존을 모색하고 있지만, 올해 상반기 폐업 건수가 창업 건수를 크게 웃도는 등 경영난이 한계에 달했다는 전문가의 분석이…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "First Half of the Year Sees 620,000 Business Closures... Small Business Owners Collapse Under Consumer Slump and Interest Rate Burden"
       },
       {
         "title": "새 상가 말고 돈으로 달라니…은마 재건축 덮친 '9000억 복병' [이슬기의 새집다오]",
@@ -35141,7 +35142,8 @@
         "source": "한국경제 부동산",
         "category": "realestate",
         "preview": null,
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Instead of a new commercial building, they want money... \"900,000,000,000\" hidden danger hits Eunma redevelopment [Lee Seul-ki's New House Dao]"
       },
       {
         "title": "“32억이 27억 됐다”…잠실 대단지 집값 하락 ‘속수무책’",
@@ -35150,7 +35152,20 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "이달 21일 기준 송파구 매매가격은 전주보다 0.73% 하락 파크리오 전용 84㎡ 27.5억 매매 동면적 9월 31.5억比 4억 뚝고가 아파트가 밀집한 잠실·신천동 대단지를 중심..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-songpa.html",
+            "label": "송파구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "송파구 apartment sale (scaled to 84㎡)",
+            "value": "22억 4,014만원",
+            "valueEn": "₩2,240M",
+            "note": "전 면적 평균 · 11/30~12/26 들어온 신고 182건",
+            "noteEn": "All-size average · 182 filings arrived Nov 30–Dec 26"
+          }
+        ],
+        "titleEn": "3,200,000,000 became 2,700,000,000\"... Jamshil large complex housing prices drop helplessly"
       },
       {
         "title": "“직장이 지방 가는데, 서울 집 팔까요?”…2차 공공기관 이전, 부동산 영향은",
@@ -35159,7 +35174,20 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "정부의 제2차 공공기관 지방 이전 계획을 두고 부동산 시장과 지역사회의 관심이 집중되고 있다. 이전 대상지 집값이 단기간에 급등할지, 나아가 서울 주택 수요가 지방으로 분산될지 주..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-sale.html",
+            "label": "서울 전체 아파트 매매 (84㎡ 환산)",
+            "labelEn": "Seoul apartment sale (scaled to 84㎡)",
+            "value": "13억 3,046만원",
+            "valueEn": "₩1,330M",
+            "note": "전 면적 평균 · 12/21~12/26 들어온 신고 835건 · 한 단지·한 계약일 132건을 빼면 13억 4,825만원(703건)",
+            "noteEn": "All-size average · 835 filings arrived Dec 21–26 · excluding 132 from one complex on one contract date: ₩1,348M (703 filings)"
+          }
+        ],
+        "titleEn": "Will I sell my Seoul apartment if my job moves to the provinces?\"... Second round of public institution relocation, real estate impact"
       },
       {
         "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
@@ -35168,7 +35196,8 @@
         "source": "연합뉴스 경제",
         "category": "other",
         "preview": "(서울=연합뉴스) 이세원 배영경 이도흔 기자 = 다음 주(12월 28일∼1월 1일)에는 한국 경제의 흐름을 나타내는 지난달 생산, 소비, 투자 ...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Next Week's Economy: Will Production, Consumption, and Investment Recover... Inflation This Year Also Revealed"
       },
       {
         "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
@@ -35177,7 +35206,8 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(의령=연합뉴스) 박영민 기자 = 경남 의령군은 오는 28일부터 내년 1월 8일까지 농촌유학 가정을 위한 임대주택 '동천재' 입주 가구를 모집한...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Oeryeong County recruits residents for rural homestay rental housing 'Dongcheonjae' ... monthly rent 250,000 won"
       },
       {
         "title": "빚으로 버티는 사장님들…숙박·음식점 사업자대출 1억원 넘었다",
@@ -35186,7 +35216,8 @@
         "source": "뉴시스 경제",
         "category": "other",
         "preview": "[세종=뉴시스]박광온 기자 = 세종시에서 11년째 고깃집을 운영하는 박모(56)씨는 \"코로나19 때 손님이 줄면서 받은 대출을 아직도 갚고 있는데 고깃값부터 인건비, 전기요금까지 안 오른 게 없다\"며 \"장사를 해서…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Owners holding on by debt... Accommodation and restaurant business loans exceed 100,000,000 won"
       },
       {
         "title": "일할 생각 없어 쉰다?…'쉬었음' 청년 40%는 1년 내 경제활동 재개",
@@ -35195,7 +35226,8 @@
         "source": "뉴시스 경제",
         "category": "other",
         "preview": "[세종=뉴시스]임하은 기자 = '쉬었음' 청년 규모가 연간 월평균 40만명 안팎을 유지하는 가운데 자발적으로 퇴직한 청년의 비중은 줄고, 비자발적으로 일을 그만두거나 퇴직 후 1년 이상 지난 청년의 비중은 늘어난 것…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "No intention to work, so taking a break?… 40% of 'took a break' youth to resume economic activity within a year"
       },
       {
         "title": "[뉴시스 선정 국내 10대 뉴스]서울 아파트값 상승세 꺾였다…강남3구발 하락 확산",
@@ -35204,7 +35236,20 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스] 강세훈 기자 = 올해 서울 부동산 시장은 역대 최장 상승 기록을 이어가다 연말 하락세로 돌아서며 변곡점을 맞았다. 한국부동산원 주간 통계에서 서울 아파트 매매가격은 지난해 2월 첫째 주 상승 전환한…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-gangnam.html",
+            "label": "강남구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "강남구 apartment sale (scaled to 84㎡)",
+            "value": "30억 3,978만원",
+            "valueEn": "₩3,040M",
+            "note": "전 면적 평균 · 11/30~12/26 들어온 신고 158건",
+            "noteEn": "All-size average · 158 filings arrived Nov 30–Dec 26"
+          }
+        ],
+        "titleEn": "[Newsis Selected Top 10 Domestic News] Seoul Apartment Prices Fall for First Time... Decline Spreads from Gangnam 3 Districts"
       },
       {
         "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
@@ -35213,7 +35258,8 @@
         "source": "한국경제 경제",
         "category": "rates",
         "preview": null,
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Real 8% annual rate? Check deposit and savings conditions here at a glance"
       },
       {
         "title": "창동역 일대 재건축 속도… 1만4000가구서 2만가구로",
@@ -35222,7 +35268,20 @@
         "source": "조선비즈 부동산",
         "category": "realestate",
         "preview": "서울 도봉구 창동역 일대 노후 아파트 재건축이 속도를 내고 있다. 서울시가 재건축 밑그림을 마련한 데 이어 창동주공18단지의 조합 설립 동의율이 70%를 넘어섰다. 정비사업이 마무리되면 이 일대 아파트는 현재 1만4…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-dobong.html",
+            "label": "도봉구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "도봉구 apartment sale (scaled to 84㎡)",
+            "value": "7억 3,409만원",
+            "valueEn": "₩734M",
+            "note": "전 면적 평균 · 11/30~12/26 들어온 신고 121건",
+            "noteEn": "All-size average · 121 filings arrived Nov 30–Dec 26"
+          }
+        ],
+        "titleEn": "Changdong Station Area Reconstruction Speeds Up... From 10,0004000 Units to 20,000 Units"
       },
       {
         "title": "“1년 치 월세 한 번에”… 대학가 원룸 새 수요층 된 외국인 유학생",
@@ -35231,7 +35290,8 @@
         "source": "조선비즈 부동산",
         "category": "realestate",
         "preview": "국내에 사는 외국인 유학생이 1년 새 4만7000명 늘면서 대학가 원룸·빌라 임대차 시장의 새로운 수요층으로 떠오르고 있다. 유학생 10명 중 9명이 전·월세로 사는 데다, 기숙사에 들어가는 인원은 유학생 증가 속도…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Pay a Year's Rent in One Payment\"… Foreign Students Becoming New Demand for University Area One-Room Apartments"
       },
       {
         "title": "높여 지은 게 족쇄로…30년 노후 아파트 5.4만가구 난항[재건축의 역설②]",
@@ -35240,7 +35300,20 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스]이연희 기자 = 내년에 서울 내 재건축 연한을 충족한 아파트가 5만4000여 가구에 달하지만 상당수는 실제 재건축을 추진하기 어려운 것으로 나타났다. 과거 일시적으로 용적률을 완화했던 시기 고층 아파트…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-sale.html",
+            "label": "서울 전체 아파트 매매 (84㎡ 환산)",
+            "labelEn": "Seoul apartment sale (scaled to 84㎡)",
+            "value": "13억 3,046만원",
+            "valueEn": "₩1,330M",
+            "note": "전 면적 평균 · 12/21~12/26 들어온 신고 835건 · 한 단지·한 계약일 132건을 빼면 13억 4,825만원(703건)",
+            "noteEn": "All-size average · 835 filings arrived Dec 21–26 · excluding 132 from one complex on one contract date: ₩1,348M (703 filings)"
+          }
+        ],
+        "titleEn": "Raising the Height Became a Shackle... 54,000 Units of 30-Year-Old Apartments Face Difficulties [The Paradox of Reconstruction②]"
       },
       {
         "title": "먼데이 키즈 이진성, '풀대출' 6층 사옥 매입…\"생계형 건물주\"",
@@ -35249,7 +35322,8 @@
         "source": "뉴시스 경제",
         "category": "other",
         "preview": "[서울=뉴시스] 김종민 기자 = 가수 먼데이 키즈의 이진성이 '생계형 건물주'로서의 현실적인 부동산 매입 과정과 녹록지 않은 사옥 관리 일상을 솔직하게 공개했다. 이진성은 최근 유튜브 채널 ‘진짜 이진성 (먼데이 키…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Monday Kids Lee Jin-sung Buys 6-Story Building for 'Full Loan' as 'Livelihood-Type Building Owner"
       },
       {
         "title": "\"내년 코스피 5000~7000선 전망\"…연초 증시 주요 변수는",
@@ -35258,7 +35332,8 @@
         "source": "뉴시스 경제",
         "category": "stocks",
         "preview": "[서울=뉴시스]강주연 인턴 기자 = 내년 코스피가 5000~7000선에서 움직일 것으로 예상되는 가운데 미국의 통화정책 변화와 외국인 자금 유입이 연초 국내 증시의 주요 변수가 될 수 있다는 전문가의 분석이 나왔다.…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Expectation for KOSPI to reach 5000~7000 next year... Key variables in early year stock market"
       },
       {
         "title": "[올댓차이나] 中 증시, 미국 반도체 수출통제 우려에 반락…창업판 2.18%↓",
@@ -35267,7 +35342,8 @@
         "source": "뉴시스 경제",
         "category": "stocks",
         "preview": "[서울=뉴시스]이재준 기자 = 중국 증시는 25일 미국의 대중 반도체 수출 통제 우려에 관련주를 중심으로 매도 선행하면서 반락 마감했다. 상하이 종합지수는 이날 전일 대비 25.99 포인트, 0.73% 내려간 355…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "[AllChina] China's stock market falls on fears of U.S. semiconductor export controls... Start-up board drops 2.18%"
       },
       {
         "title": "쪼개지는 LH…200조 부채 배분·주택공급 재원이 난제",
@@ -35276,7 +35352,8 @@
         "source": "한국경제 부동산",
         "category": "realestate",
         "preview": null,
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Splitting LH... 200,000,000,000,000 debt allocation and housing supply funds pose a major challenge"
       },
       {
         "title": "전세 13억에도 몰려들더니…\"대치동 안 갈래요\" 반전",
@@ -35285,7 +35362,8 @@
         "source": "한국경제 부동산",
         "category": "realestate",
         "preview": null,
-        "dupes": []
+        "dupes": [],
+        "titleEn": "전세 13억에도 몰려들더니…\"대치동 안 갈래요\" 반전"
       },
       {
         "title": "'아파트 불가' 일원동 단독주택지, 최고 26층 1031가구 들어선다",
@@ -35294,7 +35372,8 @@
         "source": "한국경제 부동산",
         "category": "realestate",
         "preview": null,
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Apartment Prohibited Area, Danyundong Single-Family Housing Zone to Have Up to 26-Floor Building with 1,031 Units"
       },
       {
         "title": "압구정1구역 용적률 갈등 봉합…재건축 시동",
@@ -35303,7 +35382,8 @@
         "source": "한국경제 부동산",
         "category": "realestate",
         "preview": null,
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Apgujeong 1st District Density Dispute Resolved... Reconstruction Begins"
       },
       {
         "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
@@ -35312,7 +35392,8 @@
         "source": "연합뉴스 경제",
         "category": "stocks",
         "preview": null,
-        "dupes": []
+        "dupes": [],
+        "titleEn": "[Foreign Exchange] Won/Dollar Exchange Rate Holds at 1,334.1 Won (As of 15:30)"
       },
       {
         "title": "‘고가주택 과세’ 비웃기라도 하듯…뉴욕 맨해튼 대저택, 1800억원에 팔렸다",
@@ -35321,7 +35402,8 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "맨해튼 단독주택 거래 사상 최고가미국 뉴욕 맨해튼 웨스트빌리지의 대저택이 1억3625만달러(약 1819억원)에 팔리며 맨해튼 단독주택 거래 사상 최고가를 기록했다. 24일(현지시간..",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "High-end housing tax mockery aside... New York Manhattan mansion sold for 180,000,000,000 won"
       },
       {
         "title": "“40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유",
@@ -35330,7 +35412,8 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "부자 54만명 시대…전체 인구의 1% 나이 들수록 부동산 매각 ‘막막’ ‘상속·세금’ 최대 고민거리 부각평생 부동산 투자로 재산을 불린 자산가들이 정작 은퇴 뒤에는 관리와 처분 문..",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "4,000,000,000 Building Owners Also Fear Retirement\"… Why Real Estate Tycoons Are Now Regretting It"
       },
       {
         "title": "금천구 관악산벽산타운5 59.34㎡ 5억 5천만원… 최근 3년 신고가 [MAI부동산]",
@@ -35339,7 +35422,30 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "MAI 부동산 2026년 12월 24일 국토부 실거래가 시스템에 신규 등록된 서울 금천구 시흥동 관악산벽산타운5 전용 59.34㎡ 거래가 5억 5,000만 원으로 최근 3년 신고가..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-geumcheon.html",
+            "label": "금천구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "금천구 apartment sale (scaled to 84㎡)",
+            "value": "8억 930만원",
+            "valueEn": "₩809M",
+            "note": "전 면적 평균 · 11/30~12/26 들어온 신고 221건 · 한 단지·한 계약일 129건을 빼면 7억 8,567만원(92건)",
+            "noteEn": "All-size average · 221 filings arrived Nov 30–Dec 26 · excluding 129 from one complex on one contract date: ₩786M (92 filings)"
+          },
+          {
+            "kind": "record-high",
+            "href": "./record-high.html#breakdown-section",
+            "label": "서울 아파트 신고가 다음 거래",
+            "labelEn": "Seoul apartments: next sale after a record high",
+            "value": "그 값 이상 44.1%",
+            "valueEn": "44.1% matched or beat it",
+            "note": "신고가 16,196건 중 · 아무 거래 뒤는 60.2% · 관련 숫자 →",
+            "noteEn": "of 16,196 record highs · 60.2% after any sale · Related numbers →"
+          }
+        ],
+        "titleEn": "Gumcheon-gu, Gwanak Mountain Wall Mountain Town 5, 59.34㎡, 550,000,000 won... Recent 3-year high price [MAI Real Estate]"
       }
     ]
   }

@@ -13845,5 +13845,134 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 금리·예금·투자상품: 상반기 자영업자 폐업 건수는 62만건에 달했다. 이는 소비 위축과 금리 부담으로 인한 영업난이 커졌음을 보여준다. 한편, 예금·적금 상품 중 연 8% 금리를 제공하는 상품의 조건이 주목받고 있다. 해당 상품의 금리 조건은 특정 사이트에서 한눈에 확인할 수 있다. 두 기사는 각각 경제 상황과 금융 상품에 대한 정보를 제공하고 있다.\n- 부동산: 은마 재건축 프로젝트에서 새 상가 대신 현금을 요구하는 문제가 9000억 원 규모의 복병으로 부상했다. 잠실 대단지에서 집값이 32억 원에서 27억 원으로 하락하며 시장에 충격을 주고 있다. 2차 공공기관 이전 소식에 직장이 지방으로 이전하는 경우 서울 부동산 시장에 어떤 영향이 있을지 주목된다. 의령군은 농촌유학을 위한 임대주택 '동천재'의 입주자를 모집하며 월세 25만 원을 제시했다. 서울 아파트값 상승세가 꺾이며 강남3구에서 하락이 확산되고 있는 것으로 나타났다.\n- 기타 경제 소식: 다음주 경제 동향에 대해 생산·소비·투자 반등 여부가 주목받고 있다. 숙박·음식점 업계에서는 사업자대출이 1억원을 넘어서며 부채로 운영을 이어가고 있다. 경제활동을 중단한 청년 중 40%는 1년 이내에 다시 활동을 재개할 것으로 나타났다. 먼데이 키즈 이진성은 '풀대출'을 통해 6층 규모의 사옥을 매입하며 생계형 건물주로 활동 중이다. 올해 물가 동향도 공개될 예정이다.\n- 증시·환율: 내년 코스피 5000~7000선 전망에 대해 논의되고 있으며, 중국 증시는 미국 반도체 수출통제 우려로 인해 하락했고, 원/달러 환율은 1,334.1원으로 보합 상태를 유지하고 있다.",
+      "en": "- Rates, Deposits & Investment Products: The number of self-employed business closures in the first half of the year reached 620,000. This indicates that business difficulties have increased due to reduced consumption and interest rate burdens. Meanwhile, deposit and savings products offering an annual interest rate of 8% have drawn attention for their conditions. The interest rate conditions of the product can be easily checked on a specific site. The two articles provide information on the economic situation and financial products, respectively.\n- Real Estate: The issue of demanding cash instead of new commercial spaces in the Eunma redevelopment project has emerged as a major problem worth 900,000,000,000 won. In Jamshil's large complex, the drop in housing prices from 3,200,000,000 won to 2,700,000,000 won has shocked the market. Attention is focused on what impact the relocation of workplaces to the provinces due to the news of the second phase of public institution relocation will have on the Seoul real estate market. Oeryeong County is recruiting residents for the rental housing 'Dongcheonjae' for rural study, offering a monthly rent of 250,000 won. It has been found that the upward trend in Seoul apartment prices has stalled, and the decline is spreading throughout the three Gangnam districts.\n- Other Economic News: Attention is focused on whether production, consumption, and investment will rebound in next week's economic trends. In the accommodation and food service industry, business loan amounts have exceeded 100,000,000 won, continuing operations through debt. Among young people who have stopped economic activities, 40% are expected to resume activities within one year. Monday Kids Lee Jin-sung is currently operating as a livelihood-type building owner, having purchased a six-story office building through a full loan. This year's inflation trends are also expected to be disclosed.\n- Stocks & FX: Discussions are ongoing regarding the expectation that the KOSPI will reach between 5,000 and 7,000 next year, the Chinese stock market has fallen due to concerns over U.S. semiconductor export controls, and the won/dollar exchange rate remains stable at 1,334.1 won."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "상반기 자영업자 폐업 건수는 62만건에 달했다. 이는 소비 위축과 금리 부담으로 인한 영업난이 커졌음을 보여준다. 한편, 예금·적금 상품 중 연 8% 금리를 제공하는 상품의 조건이 주목받고 있다. 해당 상품의 금리 조건은 특정 사이트에서 한눈에 확인할 수 있다. 두 기사는 각각 경제 상황과 금융 상품에 대한 정보를 제공하고 있다.",
+        "lineEn": "The number of self-employed business closures in the first half of the year reached 620,000. This indicates that business difficulties have increased due to reduced consumption and interest rate burdens. Meanwhile, deposit and savings products offering an annual interest rate of 8% have drawn attention for their conditions. The interest rate conditions of the product can be easily checked on a specific site. The two articles provide information on the economic situation and financial products, respectively.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "상반기 폐업 62만건…소비 위축·금리 부담에 무너지는 자영업자",
+            "link": "https://www.newsis.com/view/NISX20261226_0003924200",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
+            "link": "https://www.hankyung.com/article/202612241095i",
+            "source": "한국경제 경제"
+          }
+        ]
+      },
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "은마 재건축 프로젝트에서 새 상가 대신 현금을 요구하는 문제가 9000억 원 규모의 복병으로 부상했다. 잠실 대단지에서 집값이 32억 원에서 27억 원으로 하락하며 시장에 충격을 주고 있다. 2차 공공기관 이전 소식에 직장이 지방으로 이전하는 경우 서울 부동산 시장에 어떤 영향이 있을지 주목된다. 의령군은 농촌유학을 위한 임대주택 '동천재'의 입주자를 모집하며 월세 25만 원을 제시했다. 서울 아파트값 상승세가 꺾이며 강남3구에서 하락이 확산되고 있는 것으로 나타났다.",
+        "lineEn": "The issue of demanding cash instead of new commercial spaces in the Eunma redevelopment project has emerged as a major problem worth 900,000,000,000 won. In Jamshil's large complex, the drop in housing prices from 3,200,000,000 won to 2,700,000,000 won has shocked the market. Attention is focused on what impact the relocation of workplaces to the provinces due to the news of the second phase of public institution relocation will have on the Seoul real estate market. Oeryeong County is recruiting residents for the rental housing 'Dongcheonjae' for rural study, offering a monthly rent of 250,000 won. It has been found that the upward trend in Seoul apartment prices has stalled, and the decline is spreading throughout the three Gangnam districts.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "새 상가 말고 돈으로 달라니…은마 재건축 덮친 '9000억 복병' [이슬기의 새집다오]",
+            "link": "https://www.hankyung.com/article/2026122383336",
+            "source": "한국경제 부동산"
+          },
+          {
+            "title": "“32억이 27억 됐다”…잠실 대단지 집값 하락 ‘속수무책’",
+            "link": "https://www.mk.co.kr/news/realestate/12243129",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "“직장이 지방 가는데, 서울 집 팔까요?”…2차 공공기관 이전, 부동산 영향은",
+            "link": "https://www.mk.co.kr/news/realestate/12243111",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
+            "link": "https://www.yna.co.kr/view/AKR20261224115800052",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "[뉴시스 선정 국내 10대 뉴스]서울 아파트값 상승세 꺾였다…강남3구발 하락 확산",
+            "link": "https://www.newsis.com/view/NISX20261224_0003922694",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "다음주 경제 동향에 대해 생산·소비·투자 반등 여부가 주목받고 있다. 숙박·음식점 업계에서는 사업자대출이 1억원을 넘어서며 부채로 운영을 이어가고 있다. 경제활동을 중단한 청년 중 40%는 1년 이내에 다시 활동을 재개할 것으로 나타났다. 먼데이 키즈 이진성은 '풀대출'을 통해 6층 규모의 사옥을 매입하며 생계형 건물주로 활동 중이다. 올해 물가 동향도 공개될 예정이다.",
+        "lineEn": "Attention is focused on whether production, consumption, and investment will rebound in next week's economic trends. In the accommodation and food service industry, business loan amounts have exceeded 100,000,000 won, continuing operations through debt. Among young people who have stopped economic activities, 40% are expected to resume activities within one year. Monday Kids Lee Jin-sung is currently operating as a livelihood-type building owner, having purchased a six-story office building through a full loan. This year's inflation trends are also expected to be disclosed.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
+            "link": "https://www.yna.co.kr/view/AKR20261226016600002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "빚으로 버티는 사장님들…숙박·음식점 사업자대출 1억원 넘었다",
+            "link": "https://www.newsis.com/view/NISX20261225_0003923990",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "일할 생각 없어 쉰다?…'쉬었음' 청년 40%는 1년 내 경제활동 재개",
+            "link": "https://www.newsis.com/view/NISX20261224_0003923617",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "먼데이 키즈 이진성, '풀대출' 6층 사옥 매입…\"생계형 건물주\"",
+            "link": "https://www.newsis.com/view/NISX20261222_0003919745",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "내년 코스피 5000~7000선 전망에 대해 논의되고 있으며, 중국 증시는 미국 반도체 수출통제 우려로 인해 하락했고, 원/달러 환율은 1,334.1원으로 보합 상태를 유지하고 있다.",
+        "lineEn": "Discussions are ongoing regarding the expectation that the KOSPI will reach between 5,000 and 7,000 next year, the Chinese stock market has fallen due to concerns over U.S. semiconductor export controls, and the won/dollar exchange rate remains stable at 1,334.1 won.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "\"내년 코스피 5000~7000선 전망\"…연초 증시 주요 변수는",
+            "link": "https://www.newsis.com/view/NISX20261225_0003923889",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[올댓차이나] 中 증시, 미국 반도체 수출통제 우려에 반락…창업판 2.18%↓",
+            "link": "https://www.newsis.com/view/NISX20261225_0003924104",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+            "link": "https://www.yna.co.kr/view/AKR20261225043000002",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
