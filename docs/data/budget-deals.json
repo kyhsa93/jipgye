@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:01:38.103Z",
+  "updatedAt": "2026-12-26T02:56:16.764Z",
   "periods": [
     "202610",
     "202611",
@@ -9,7 +9,7 @@
     {
       "min10k": 0,
       "max10k": 30000,
-      "count": 804,
+      "count": 802,
       "districts": [
         {
           "name": "동대문구",
@@ -167,7 +167,7 @@
         }
       ],
       "facts": {
-        "total": 804,
+        "total": 802,
         "span": {
           "min": {
             "district": "동대문구",
@@ -190,17 +190,17 @@
           "max": 90
         },
         "smallHeavy": {
-          "share": 0.9950248756218906
+          "share": 0.9950124688279302
         },
         "fresh": {
-          "share": 0.6305970149253731,
+          "share": 0.6321695760598504,
           "years": 5
         },
         "directHeavy": {
-          "share": 0.6616915422885572
+          "share": 0.6620947630922693
         }
       },
-      "direct": 532
+      "direct": 531
     },
     {
       "min10k": 30000,
@@ -401,7 +401,7 @@
     {
       "min10k": 40000,
       "max10k": 50000,
-      "count": 681,
+      "count": 680,
       "districts": [
         {
           "name": "금천구",
@@ -559,7 +559,7 @@
         }
       ],
       "facts": {
-        "total": 681,
+        "total": 680,
         "span": {
           "min": {
             "district": "용산구",
@@ -601,14 +601,14 @@
           "districtCount": 11
         },
         "smallHeavy": {
-          "share": 0.8296622613803231
+          "share": 0.8294117647058824
         },
         "old": {
-          "share": 0.40381791483113066,
+          "share": 0.40441176470588236,
           "years": 30
         },
         "directHeavy": {
-          "share": 0.14831130690161526
+          "share": 0.14852941176470588
         }
       },
       "direct": 101
@@ -831,7 +831,7 @@
     {
       "min10k": 60000,
       "max10k": 70000,
-      "count": 818,
+      "count": 817,
       "districts": [
         {
           "name": "노원구",
@@ -913,17 +913,6 @@
         {
           "district": "강동구",
           "dong": "길동",
-          "apt": "중앙하이츠강동",
-          "area": 44.28,
-          "floor": 6,
-          "amount10k": 67380,
-          "date": "2026-12-21",
-          "buildYear": 2024,
-          "direct": true
-        },
-        {
-          "district": "강동구",
-          "dong": "길동",
           "apt": "한건",
           "area": 79.77,
           "floor": 5,
@@ -986,10 +975,21 @@
           "date": "2026-12-18",
           "buildYear": 2025,
           "direct": true
+        },
+        {
+          "district": "중랑구",
+          "dong": "면목동",
+          "apt": "늘푸른동아",
+          "area": 47.81,
+          "floor": 14,
+          "amount10k": 67400,
+          "date": "2026-12-17",
+          "buildYear": 2002,
+          "direct": false
         }
       ],
       "facts": {
-        "total": 818,
+        "total": 817,
         "span": {
           "min": {
             "district": "용산구",
@@ -1031,14 +1031,14 @@
           "districtCount": 16
         },
         "smallHeavy": {
-          "share": 0.6198044009779952
+          "share": 0.6193390452876377
         },
         "old": {
-          "share": 0.42053789731051344,
+          "share": 0.42105263157894735,
           "years": 30
         }
       },
-      "direct": 65
+      "direct": 64
     },
     {
       "min10k": 70000,
@@ -2687,7 +2687,7 @@
     {
       "min10k": 150000,
       "max10k": 160000,
-      "count": 267,
+      "count": 266,
       "districts": [
         {
           "name": "강동구",
@@ -2698,12 +2698,12 @@
           "count": 41
         },
         {
-          "name": "동대문구",
+          "name": "서대문구",
           "count": 38
         },
         {
-          "name": "서대문구",
-          "count": 38
+          "name": "동대문구",
+          "count": 36
         },
         {
           "name": "강서구",
@@ -2845,7 +2845,7 @@
         }
       ],
       "facts": {
-        "total": 267,
+        "total": 266,
         "span": {
           "min": {
             "district": "송파구",

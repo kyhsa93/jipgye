@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T03:03:12.021Z",
-  "asOf": "2026-12-25",
+  "updatedAt": "2026-12-26T02:57:33.892Z",
+  "asOf": "2026-12-26",
   "trackedFrom": "2026-08-18",
   "basis": "unique-arrival-key",
   "comparable": false,
@@ -8,58 +8,58 @@
     "2026-12-15"
   ],
   "current": {
-    "from": "2026-12-19",
-    "to": "2026-12-25",
-    "sale": 816,
-    "jeonse": 2477,
-    "wolse": 2996,
-    "cancelArrived": 20,
-    "cancelDated": 16,
-    "direct": 156,
-    "directShare": 19.1,
-    "records": 169,
-    "judged": 556,
+    "from": "2026-12-20",
+    "to": "2026-12-26",
+    "sale": 716,
+    "jeonse": 2123,
+    "wolse": 2499,
+    "cancelArrived": 17,
+    "cancelDated": 15,
+    "direct": 151,
+    "directShare": 21.1,
+    "records": 143,
+    "judged": 473,
     "districts": [
-      "11350",
       "11230",
+      "11350",
       "11380"
     ],
     "months": {
       "sale": {
-        "202611": 165,
-        "202612": 651
+        "202611": 136,
+        "202612": 580
       },
       "rent": {
-        "202611": 1114,
-        "202612": 4359
+        "202611": 907,
+        "202612": 3715
       }
     }
   },
   "previous": {
-    "from": "2026-12-12",
-    "to": "2026-12-18",
-    "sale": 868,
-    "jeonse": 2185,
-    "wolse": 2525,
-    "cancelArrived": 18,
-    "cancelDated": 16,
-    "direct": 180,
-    "directShare": 20.7,
-    "records": 155,
-    "judged": 528,
+    "from": "2026-12-13",
+    "to": "2026-12-19",
+    "sale": 832,
+    "jeonse": 2113,
+    "wolse": 2590,
+    "cancelArrived": 17,
+    "cancelDated": 15,
+    "direct": 179,
+    "directShare": 21.5,
+    "records": 151,
+    "judged": 505,
     "districts": [
       "11650",
-      "11545",
-      "11350"
+      "11350",
+      "11545"
     ],
     "months": {
       "sale": {
-        "202611": 329,
-        "202612": 539
+        "202611": 283,
+        "202612": 549
       },
       "rent": {
-        "202611": 1119,
-        "202612": 3591
+        "202611": 1008,
+        "202612": 3695
       }
     }
   }

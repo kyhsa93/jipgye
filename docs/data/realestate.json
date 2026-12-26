@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T03:01:29.445Z",
+  "updatedAt": "2026-12-26T02:56:09.829Z",
   "window": {
     "basis": "arrival",
     "from": "2026-12-21",
-    "to": "2026-12-25",
+    "to": "2026-12-26",
     "until": "2026-12-28",
     "weeks": 1,
     "districtFrom": "2026-11-30",
@@ -11,28 +11,28 @@
   },
   "overall": {
     "sale": {
-      "avgPricePerM2": 15854762.851155113,
-      "avgPricePerPyeong10k": 5241,
-      "transactionCount": 837,
+      "avgPricePerM2": 15839660.330149092,
+      "avgPricePerPyeong10k": 5236,
+      "transactionCount": 835,
       "concentration": {
         "rows": 132,
-        "share": 0.1577,
+        "share": 0.1581,
         "without": {
-          "avgPricePerPyeong10k": 5312,
-          "transactionCount": 705
+          "avgPricePerPyeong10k": 5306,
+          "transactionCount": 703
         }
       },
       "changeWithheld": {
         "reason": "concentration-note",
         "text": {
           "ko": {
-            "cell": "837건 · 한 단지·한 계약일 132건을 빼면 5,312만원(705건)",
-            "detail": "한 단지·한 계약일 132건을 빼면 5,312만원(705건)",
+            "cell": "835건 · 한 단지·한 계약일 132건을 빼면 5,306만원(703건)",
+            "detail": "한 단지·한 계약일 132건을 빼면 5,306만원(703건)",
             "ratio": "매매 표본에 한 단지·한 계약일 132건이 들어 있어, 빼면 57.8%"
           },
           "en": {
-            "cell": "837 filings · excluding 132 from one complex on one contract date: ₩53.1M (705 filings)",
-            "detail": "excluding 132 from one complex on one contract date: ₩53.1M (705 filings)",
+            "cell": "835 filings · excluding 132 from one complex on one contract date: ₩53.1M (703 filings)",
+            "detail": "excluding 132 from one complex on one contract date: ₩53.1M (703 filings)",
             "ratio": "the sale sample includes 132 from one complex on one contract date; without them 57.8%"
           }
         }
@@ -50,9 +50,9 @@
     },
     "wolse": {
       "avgConvertedPerPyeong10k": 3341,
-      "avgDeposit10k": 24820,
+      "avgDeposit10k": 24851,
       "avgMonthlyRent10k": 149,
-      "transactionCount": 1343
+      "transactionCount": 1347
     }
   },
   "districts": [
@@ -208,29 +208,29 @@
       "code": "11230",
       "name": "동대문구",
       "sale": {
-        "avgPricePerM2": 14312097.290967721,
-        "avgPricePerPyeong10k": 4731,
-        "transactionCount": 234,
+        "avgPricePerM2": 14267162.909725068,
+        "avgPricePerPyeong10k": 4716,
+        "transactionCount": 233,
         "concentration": {
           "rows": 73,
-          "share": 0.312,
+          "share": 0.3133,
           "without": {
-            "avgPricePerPyeong10k": 4749,
-            "transactionCount": 161
+            "avgPricePerPyeong10k": 4731,
+            "transactionCount": 160
           }
         },
         "changeWithheld": {
           "reason": "concentration-note",
           "text": {
             "ko": {
-              "cell": "234건 · 한 단지·한 계약일 73건을 빼면 4,749만원(161건)",
-              "detail": "한 단지·한 계약일 73건을 빼면 4,749만원(161건)",
-              "ratio": "매매 표본에 한 단지·한 계약일 73건이 들어 있어, 빼면 60.8%"
+              "cell": "233건 · 한 단지·한 계약일 73건을 빼면 4,731만원(160건)",
+              "detail": "한 단지·한 계약일 73건을 빼면 4,731만원(160건)",
+              "ratio": "매매 표본에 한 단지·한 계약일 73건이 들어 있어, 빼면 61.0%"
             },
             "en": {
-              "cell": "234 filings · excluding 73 from one complex on one contract date: ₩47.5M (161 filings)",
-              "detail": "excluding 73 from one complex on one contract date: ₩47.5M (161 filings)",
-              "ratio": "the sale sample includes 73 from one complex on one contract date; without them 60.8%"
+              "cell": "233 filings · excluding 73 from one complex on one contract date: ₩47.3M (160 filings)",
+              "detail": "excluding 73 from one complex on one contract date: ₩47.3M (160 filings)",
+              "ratio": "the sale sample includes 73 from one complex on one contract date; without them 61.0%"
             }
           }
         }
@@ -246,10 +246,10 @@
         "transactionCount": 209
       },
       "wolse": {
-        "avgConvertedPerPyeong10k": 3038,
-        "avgDeposit10k": 18067,
+        "avgConvertedPerPyeong10k": 3046,
+        "avgDeposit10k": 18234,
         "avgMonthlyRent10k": 105,
-        "transactionCount": 231
+        "transactionCount": 233
       }
     },
     {
@@ -281,7 +281,7 @@
       "code": "11290",
       "name": "성북구",
       "sale": {
-        "avgPricePerM2": 13900956.2159128,
+        "avgPricePerM2": 13900956.215912804,
         "avgPricePerPyeong10k": 4595,
         "transactionCount": 165,
         "concentration": {
@@ -477,29 +477,29 @@
       "code": "11440",
       "name": "마포구",
       "sale": {
-        "avgPricePerM2": 18452501.016424417,
-        "avgPricePerPyeong10k": 6100,
-        "transactionCount": 215,
+        "avgPricePerM2": 18477720.124670807,
+        "avgPricePerPyeong10k": 6108,
+        "transactionCount": 214,
         "concentration": {
           "rows": 132,
-          "share": 0.614,
+          "share": 0.6168,
           "without": {
-            "avgPricePerPyeong10k": 6983,
-            "transactionCount": 83
+            "avgPricePerPyeong10k": 7001,
+            "transactionCount": 82
           }
         },
         "changeWithheld": {
           "reason": "concentration-note",
           "text": {
             "ko": {
-              "cell": "215건 · 한 단지·한 계약일 132건을 빼면 6,983만원(83건)",
-              "detail": "한 단지·한 계약일 132건을 빼면 6,983만원(83건)",
-              "ratio": "매매 표본에 한 단지·한 계약일 132건이 들어 있어, 빼면 50.2%"
+              "cell": "214건 · 한 단지·한 계약일 132건을 빼면 7,001만원(82건)",
+              "detail": "한 단지·한 계약일 132건을 빼면 7,001만원(82건)",
+              "ratio": "매매 표본에 한 단지·한 계약일 132건이 들어 있어, 빼면 50.1%"
             },
             "en": {
-              "cell": "215 filings · excluding 132 from one complex on one contract date: ₩69.8M (83 filings)",
-              "detail": "excluding 132 from one complex on one contract date: ₩69.8M (83 filings)",
-              "ratio": "the sale sample includes 132 from one complex on one contract date; without them 50.2%"
+              "cell": "214 filings · excluding 132 from one complex on one contract date: ₩70M (82 filings)",
+              "detail": "excluding 132 from one complex on one contract date: ₩70M (82 filings)",
+              "ratio": "the sale sample includes 132 from one complex on one contract date; without them 50.1%"
             }
           }
         }
@@ -540,10 +540,10 @@
         "transactionCount": 191
       },
       "wolse": {
-        "avgConvertedPerPyeong10k": 2952,
-        "avgDeposit10k": 30631,
-        "avgMonthlyRent10k": 131,
-        "transactionCount": 168
+        "avgConvertedPerPyeong10k": 2943,
+        "avgDeposit10k": 30486,
+        "avgMonthlyRent10k": 130,
+        "transactionCount": 169
       }
     },
     {
@@ -821,28 +821,28 @@
       "code": "11740",
       "name": "강동구",
       "sale": {
-        "avgPricePerM2": 19078678.676064294,
-        "avgPricePerPyeong10k": 6307,
-        "transactionCount": 206,
+        "avgPricePerM2": 19092613.31361031,
+        "avgPricePerPyeong10k": 6312,
+        "transactionCount": 205,
         "concentration": {
           "rows": 53,
-          "share": 0.2573,
+          "share": 0.2585,
           "without": {
-            "avgPricePerPyeong10k": 6713,
-            "transactionCount": 153
+            "avgPricePerPyeong10k": 6719,
+            "transactionCount": 152
           }
         },
         "changeWithheld": {
           "reason": "concentration-note",
           "text": {
             "ko": {
-              "cell": "206건 · 한 단지·한 계약일 53건을 빼면 6,713만원(153건)",
-              "detail": "한 단지·한 계약일 53건을 빼면 6,713만원(153건)",
+              "cell": "205건 · 한 단지·한 계약일 53건을 빼면 6,719만원(152건)",
+              "detail": "한 단지·한 계약일 53건을 빼면 6,719만원(152건)",
               "ratio": "매매 표본에 한 단지·한 계약일 53건이 들어 있어, 빼면 49.6%"
             },
             "en": {
-              "cell": "206 filings · excluding 53 from one complex on one contract date: ₩67.1M (153 filings)",
-              "detail": "excluding 53 from one complex on one contract date: ₩67.1M (153 filings)",
+              "cell": "205 filings · excluding 53 from one complex on one contract date: ₩67.2M (152 filings)",
+              "detail": "excluding 53 from one complex on one contract date: ₩67.2M (152 filings)",
               "ratio": "the sale sample includes 53 from one complex on one contract date; without them 49.6%"
             }
           }
