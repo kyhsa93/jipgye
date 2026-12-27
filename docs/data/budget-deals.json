@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:56:16.764Z",
+  "updatedAt": "2026-12-27T02:30:14.152Z",
   "periods": [
     "202610",
     "202611",
@@ -9,7 +9,7 @@
     {
       "min10k": 0,
       "max10k": 30000,
-      "count": 802,
+      "count": 801,
       "districts": [
         {
           "name": "동대문구",
@@ -21,7 +21,7 @@
         },
         {
           "name": "강동구",
-          "count": 103
+          "count": 101
         },
         {
           "name": "성북구",
@@ -167,7 +167,7 @@
         }
       ],
       "facts": {
-        "total": 802,
+        "total": 801,
         "span": {
           "min": {
             "district": "동대문구",
@@ -190,14 +190,14 @@
           "max": 90
         },
         "smallHeavy": {
-          "share": 0.9950124688279302
+          "share": 0.9950062421972534
         },
         "fresh": {
-          "share": 0.6321695760598504,
+          "share": 0.6329588014981273,
           "years": 5
         },
         "directHeavy": {
-          "share": 0.6620947630922693
+          "share": 0.6629213483146067
         }
       },
       "direct": 531
@@ -616,7 +616,7 @@
     {
       "min10k": 50000,
       "max10k": 60000,
-      "count": 678,
+      "count": 677,
       "districts": [
         {
           "name": "노원구",
@@ -636,7 +636,7 @@
         },
         {
           "name": "구로구",
-          "count": 67
+          "count": 65
         }
       ],
       "deals": [
@@ -774,7 +774,7 @@
         }
       ],
       "facts": {
-        "total": 678,
+        "total": 677,
         "span": {
           "min": {
             "district": "서초구",
@@ -792,7 +792,7 @@
           }
         },
         "standard": {
-          "count": 120,
+          "count": 119,
           "min": 80,
           "max": 90,
           "districts": [
@@ -816,14 +816,14 @@
           "districtCount": 14
         },
         "smallHeavy": {
-          "share": 0.6902654867256637
+          "share": 0.691285081240768
         },
         "old": {
-          "share": 0.504424778761062,
+          "share": 0.5051698670605613,
           "years": 30
         },
         "directHeavy": {
-          "share": 0.10029498525073746
+          "share": 0.10044313146233383
         }
       },
       "direct": 68
@@ -2687,7 +2687,7 @@
     {
       "min10k": 150000,
       "max10k": 160000,
-      "count": 266,
+      "count": 267,
       "districts": [
         {
           "name": "강동구",
@@ -2698,12 +2698,12 @@
           "count": 41
         },
         {
-          "name": "서대문구",
+          "name": "동대문구",
           "count": 38
         },
         {
-          "name": "동대문구",
-          "count": 36
+          "name": "서대문구",
+          "count": 38
         },
         {
           "name": "강서구",
@@ -2845,7 +2845,7 @@
         }
       ],
       "facts": {
-        "total": 266,
+        "total": 267,
         "span": {
           "min": {
             "district": "송파구",
@@ -3516,7 +3516,7 @@
     {
       "min10k": 190000,
       "max10k": 200000,
-      "count": 149,
+      "count": 150,
       "districts": [
         {
           "name": "송파구",
@@ -3674,7 +3674,7 @@
         }
       ],
       "facts": {
-        "total": 149,
+        "total": 150,
         "span": {
           "min": {
             "district": "송파구",
@@ -3692,7 +3692,7 @@
           }
         },
         "standard": {
-          "count": 60,
+          "count": 61,
           "min": 80,
           "max": 90,
           "districts": [
@@ -3713,7 +3713,7 @@
               "count": 6
             }
           ],
-          "districtCount": 13
+          "districtCount": 14
         }
       },
       "direct": 1

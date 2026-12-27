@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T02:57:33.892Z",
-  "asOf": "2026-12-26",
+  "updatedAt": "2026-12-27T02:31:49.495Z",
+  "asOf": "2026-12-27",
   "trackedFrom": "2026-08-18",
   "basis": "unique-arrival-key",
   "comparable": false,
@@ -8,17 +8,17 @@
     "2026-12-15"
   ],
   "current": {
-    "from": "2026-12-20",
-    "to": "2026-12-26",
-    "sale": 716,
-    "jeonse": 2123,
-    "wolse": 2499,
-    "cancelArrived": 17,
+    "from": "2026-12-21",
+    "to": "2026-12-27",
+    "sale": 713,
+    "jeonse": 2125,
+    "wolse": 2495,
+    "cancelArrived": 16,
     "cancelDated": 15,
     "direct": 151,
-    "directShare": 21.1,
-    "records": 143,
-    "judged": 473,
+    "directShare": 21.2,
+    "records": 142,
+    "judged": 469,
     "districts": [
       "11230",
       "11350",
@@ -26,27 +26,27 @@
     ],
     "months": {
       "sale": {
-        "202611": 136,
-        "202612": 580
+        "202611": 137,
+        "202612": 576
       },
       "rent": {
-        "202611": 907,
-        "202612": 3715
+        "202611": 909,
+        "202612": 3711
       }
     }
   },
   "previous": {
-    "from": "2026-12-13",
-    "to": "2026-12-19",
-    "sale": 832,
-    "jeonse": 2113,
-    "wolse": 2590,
-    "cancelArrived": 17,
+    "from": "2026-12-14",
+    "to": "2026-12-20",
+    "sale": 837,
+    "jeonse": 2093,
+    "wolse": 2557,
+    "cancelArrived": 18,
     "cancelDated": 15,
     "direct": 179,
-    "directShare": 21.5,
-    "records": 151,
-    "judged": 505,
+    "directShare": 21.4,
+    "records": 152,
+    "judged": 509,
     "districts": [
       "11650",
       "11350",
@@ -55,11 +55,11 @@
     "months": {
       "sale": {
         "202611": 283,
-        "202612": 549
+        "202612": 554
       },
       "rent": {
-        "202611": 1008,
-        "202612": 3695
+        "202611": 966,
+        "202612": 3684
       }
     }
   }
