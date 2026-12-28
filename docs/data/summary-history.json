@@ -14098,5 +14098,139 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 금리·예금·투자상품: 국고채 금리가 상승하며 3년물은 장중 연 3.464%를 기록했다. 디지털엑스는 내년 비트코인의 우위가 지속될 것으로 전망하고 있다. 이는 금리와 AI가 주요 변수로 작용할 것으로 보인다. 엔화는 미국 금리 인상 지속 가능성에 따라 1달러=161엔대 후반으로 하락 출발했다. 각 기사는 서로 다른 주제를 다루고 있으며, 구체적인 수치와 전망만을 포함하고 있다.\n- 부동산: 오세훈은 부동산 문제를 해결하기 위해 재초환을 전면 재검토해야 한다고 주장했다. 서울시는 오피스텔의 매매·전세·월세 가격을 한눈에 확인할 수 있도록 주택 정보 공개를 확대했다. 서울 재건축 부담금은 4조3595억원으로 집계되었다. HUG는 든든전세 900가구의 입주자 모집을 진행 중이며, 내달 8일까지 신청이 가능하다. 서울시는 주택 정보 공개를 통해 부동산 시장의 투명성을 높이고자 한다.\n- 증시·환율: 중국 증시는 미중 반도체 갈등 우려로 인해 상하이 증시가 0.08% 하락했고, 코스피는 장중 1% 안팎 하락세를 지속했으나 코스닥은 강세를 보였으며, 뉴욕증시는 올해 마지막 거래 주간에 FOMC 의사록과 산타 랠리가 주목받고 있으며, 일본 증시는 반도체주 부진으로 인해 약세를 보이고 있다.\n- 기타 경제 소식: 서민금융진흥원이 ‘사회공헌 한눈에’ 서비스를 새롭게 시작했다. 농협경제지주는 하나로유통을 흡수합병하고 별도 법인을 출범시켰다. 이는 농협경제지주가 별도 법인 출범을 11년 만에 진행한 것이다. 오늘은 경제 관련 주요일정이 발표되었다. 각 기관은 오늘 발표한 내용에 따라 활동을 이어가고 있다.",
+      "en": "- Rates, Deposits & Investment Products: The 3-year government bond rate reached 3.464% annually during the day as interest rates rose. DigitalEx expects Bitcoin's dominance to continue next year. This is expected to be influenced by interest rates and AI. The yen started to fall to the low 161 yen per dollar, depending on the sustainability of U.S. interest rate hikes. Each article covers different topics and includes only specific figures and forecasts.\n- Real Estate: Oh Sehun argued that the government should comprehensively re-examine the real estate tax to resolve the real estate issue. Seoul has expanded the disclosure of housing information to allow easy confirmation of the sale, lease, and monthly rent prices of office apartments. The reconstruction burden fee in Seoul was calculated as 4,359,500,000,000 won. HUG is currently recruiting residents for 900 units of the Dudden lease housing, and applications can be submitted until the 8th of next month. Seoul aims to increase the transparency of the real estate market through the disclosure of housing information.\n- Stocks & FX: The Chinese stock market fell 0.08% on the Shanghai market due to concerns over the US-China semiconductor conflict, the KOSPI continued to decline by about 1% during the day, but the KOSDAQ showed strength. The New York stock market is receiving attention for the FOMC minutes and Santa rally during the last trading week of the year, while the Japanese stock market is showing weakness due to poor performance in the semiconductor sector.\n- Other Economic News: The SME Financial Promotion Institute has launched a new service called 'Social Contribution at a Glance.' The Rural Credit Economic Holding Company has absorbed and merged with Hanaro Distribution and established a separate corporation. This is the first time in 11 years that the Rural Credit Economic Holding Company has established a separate corporation. Today, major economic schedules were announced. Each institution is continuing its activities according to the content announced today."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "국고채 금리가 상승하며 3년물은 장중 연 3.464%를 기록했다. 디지털엑스는 내년 비트코인의 우위가 지속될 것으로 전망하고 있다. 이는 금리와 AI가 주요 변수로 작용할 것으로 보인다. 엔화는 미국 금리 인상 지속 가능성에 따라 1달러=161엔대 후반으로 하락 출발했다. 각 기사는 서로 다른 주제를 다루고 있으며, 구체적인 수치와 전망만을 포함하고 있다.",
+        "lineEn": "The 3-year government bond rate reached 3.464% annually during the day as interest rates rose. DigitalEx expects Bitcoin's dominance to continue next year. This is expected to be influenced by interest rates and AI. The yen started to fall to the low 161 yen per dollar, depending on the sustainability of U.S. interest rate hikes. Each article covers different topics and includes only specific figures and forecasts.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "국고채 금리 대체로 상승…3년물 장중 연 3.464%",
+            "link": "https://www.yna.co.kr/view/AKR20261228078600008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "디지털엑스 \"내년 비트코인 우위 지속…금리·AI 핵심 변수\"",
+            "link": "https://www.yna.co.kr/view/AKR20261228062400002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "엔화, 美 금리인상 계속 관측에 1달러=161엔대 후반 하락 출발",
+            "link": "https://www.newsis.com/view/NISX20261228_0003925395",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "오세훈은 부동산 문제를 해결하기 위해 재초환을 전면 재검토해야 한다고 주장했다. 서울시는 오피스텔의 매매·전세·월세 가격을 한눈에 확인할 수 있도록 주택 정보 공개를 확대했다. 서울 재건축 부담금은 4조3595억원으로 집계되었다. HUG는 든든전세 900가구의 입주자 모집을 진행 중이며, 내달 8일까지 신청이 가능하다. 서울시는 주택 정보 공개를 통해 부동산 시장의 투명성을 높이고자 한다.",
+        "lineEn": "Oh Sehun argued that the government should comprehensively re-examine the real estate tax to resolve the real estate issue. Seoul has expanded the disclosure of housing information to allow easy confirmation of the sale, lease, and monthly rent prices of office apartments. The reconstruction burden fee in Seoul was calculated as 4,359,500,000,000 won. HUG is currently recruiting residents for 900 units of the Dudden lease housing, and applications can be submitted until the 8th of next month. Seoul aims to increase the transparency of the real estate market through the disclosure of housing information.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "오세훈 \"재초환 손봐야…부동산문제 서울시 핑계대는 정부 한심\"(종합)",
+            "link": "https://www.yna.co.kr/view/AKR20261227045351004",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "서울시 오피스텔 매매·전세·월세 가격도 한눈에 확인한다… 주택 정보 공개 확대",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/28/42DNCWT36VGA3LFIJKNR7CPBZA/",
+            "source": "조선비즈 부동산"
+          },
+          {
+            "title": "오피스텔 공급·가격 한눈에…서울시, 주택정보 공개 확대",
+            "link": "https://www.yna.co.kr/view/AKR20261228051800004",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "서울 재건축 부담금 4조3595억원… 오세훈 “재초환 전면 재검토해야”",
+            "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/28/YVONGAW5KJFUBAQN5PTIJEBNDI/",
+            "source": "조선비즈 부동산"
+          },
+          {
+            "title": "HUG, 든든전세 900가구 입주자 모집…내달 8일까지",
+            "link": "https://www.yna.co.kr/view/AKR20261228062900003",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "중국 증시는 미중 반도체 갈등 우려로 인해 상하이 증시가 0.08% 하락했고, 코스피는 장중 1% 안팎 하락세를 지속했으나 코스닥은 강세를 보였으며, 뉴욕증시는 올해 마지막 거래 주간에 FOMC 의사록과 산타 랠리가 주목받고 있으며, 일본 증시는 반도체주 부진으로 인해 약세를 보이고 있다.",
+        "lineEn": "The Chinese stock market fell 0.08% on the Shanghai market due to concerns over the US-China semiconductor conflict, the KOSPI continued to decline by about 1% during the day, but the KOSDAQ showed strength. The New York stock market is receiving attention for the FOMC minutes and Santa rally during the last trading week of the year, while the Japanese stock market is showing weakness due to poor performance in the semiconductor sector.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "[올댓차이나] 中 증시, 미중 반도체 갈등 우려에 속락…상하이 0.08%↓",
+            "link": "https://www.newsis.com/view/NISX20261228_0003925693",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "코스피, 장중 1% 안팎 하락세 지속…코스닥은 강세",
+            "link": "https://www.yna.co.kr/view/AKR20261228071800008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "[주간 뉴욕증시] 올해 마지막 거래 주간…FOMC 의사록·산타 랠리 주목",
+            "link": "https://www.newsis.com/view/NISX20261228_0003925223",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "日 증시, 반도체주 부진에 약세…연말 투자심리 위축",
+            "link": "https://www.newsis.com/view/NISX20261228_0003925273",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "서민금융진흥원이 ‘사회공헌 한눈에’ 서비스를 새롭게 시작했다. 농협경제지주는 하나로유통을 흡수합병하고 별도 법인을 출범시켰다. 이는 농협경제지주가 별도 법인 출범을 11년 만에 진행한 것이다. 오늘은 경제 관련 주요일정이 발표되었다. 각 기관은 오늘 발표한 내용에 따라 활동을 이어가고 있다.",
+        "lineEn": "The SME Financial Promotion Institute has launched a new service called 'Social Contribution at a Glance.' The Rural Credit Economic Holding Company has absorbed and merged with Hanaro Distribution and established a separate corporation. This is the first time in 11 years that the Rural Credit Economic Holding Company has established a separate corporation. Today, major economic schedules were announced. Each institution is continuing its activities according to the content announced today.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "[경제스냅] 서민금융진흥원, '사회공헌 한눈에' 서비스 개시",
+            "link": "https://www.yna.co.kr/view/AKR20261228050800002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "농협경제지주, 하나로유통 흡수합병…별도 법인 출범 11년 만",
+            "link": "https://www.newsis.com/view/NISX20261228_0003925153",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[오늘의 주요일정]경제(12월28일 월요일)",
+            "link": "https://www.newsis.com/view/NISX20261227_0003924731",
+            "source": "뉴시스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]

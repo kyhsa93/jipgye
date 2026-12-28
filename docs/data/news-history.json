@@ -35864,7 +35864,8 @@
         "source": "연합뉴스 경제",
         "category": "rates",
         "preview": "(서울=연합뉴스) 28일 국고채 금리가 대체로 상승하고 있다.",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Government bond rates rise overall...3-year bond hits 3.464% annually during trading"
       },
       {
         "title": "오세훈 \"재초환 손봐야…부동산문제 서울시 핑계대는 정부 한심\"(종합)",
@@ -35873,7 +35874,20 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(서울=연합뉴스) 김준태 기자 = 오세훈 서울시장은 28일 부동산 문제 해결을 위해 재건축초과이익환수제(재초환)를 재검토해야 한다고 정부에 촉구...",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-sale.html",
+            "label": "서울 전체 아파트 매매 (84㎡ 환산)",
+            "labelEn": "Seoul apartment sale (scaled to 84㎡)",
+            "value": "14억 1,863만원",
+            "valueEn": "₩1,419M",
+            "note": "전 면적 평균 · 최근 4주 계약 3,745건",
+            "noteEn": "All-size average · 3,745 deals in the last 4 weeks"
+          }
+        ],
+        "titleEn": "Oh Sehun says \"must fix reclassification... government's use of Seoul's real estate issues as an excuse is shameful\" (Comprehensive)"
       },
       {
         "title": "서울시 오피스텔 매매·전세·월세 가격도 한눈에 확인한다… 주택 정보 공개 확대",
@@ -35882,7 +35896,20 @@
         "source": "조선비즈 부동산",
         "category": "realestate",
         "preview": "서울시는 서울시청 서울갤러리에서 제공하는 ‘서울의 모든 집, 한눈에’ 현황 정보를 기존 5종에서 7종으로 늘린다고 28일 밝혔다. 서울시는 지난 9월부터 서울갤러리 ‘내친구서울 1관’에서 주택공급 관련 주요 통계와…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-jeonse.html",
+            "label": "서울 전체 아파트 전세 (84㎡ 환산)",
+            "labelEn": "Seoul apartment jeonse (scaled to 84㎡)",
+            "value": "7억 5,950만원",
+            "valueEn": "₩760M",
+            "note": "전 면적 평균 · 최근 4주 계약 3,814건",
+            "noteEn": "All-size average · 3,814 deals in the last 4 weeks"
+          }
+        ],
+        "titleEn": "Seoul Office Tower Sales, Lease, and Monthly Rent Prices Now Easier to Compare... Expansion of Housing Information Disclosure"
       },
       {
         "title": "[올댓차이나] 中 증시, 미중 반도체 갈등 우려에 속락…상하이 0.08%↓",
@@ -35891,7 +35918,8 @@
         "source": "뉴시스 경제",
         "category": "stocks",
         "preview": "[서울=뉴시스]이재준 기자 = 중국 증시는 28일 미중 반도체 규제를 둘러싼 갈등 우려로 관련주를 중심으로 매도 선행하면서 하락하고 있다. 상하이 종합지수는 이날 지난 25일 대비 9.27 포인트, 0.26% 떨어진…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "[AllChina] China's stock market falls on worries over US-China semiconductor conflict... Shanghai down 0.08%"
       },
       {
         "title": "코스피, 장중 1% 안팎 하락세 지속…코스닥은 강세",
@@ -35900,7 +35928,8 @@
         "source": "연합뉴스 경제",
         "category": "stocks",
         "preview": "(서울=연합뉴스) 조현영 기자 = 코스피가 28일 장중 1% 안팎의 약세를 이어가고 있다.",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Kospi remains down 1% or so during the day...Kosdaq rises strongly"
       },
       {
         "title": "오피스텔 공급·가격 한눈에…서울시, 주택정보 공개 확대",
@@ -35909,7 +35938,20 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(서울=연합뉴스) 김동규 기자 = 서울에서 새로 짓는 도시형생활주택과 준공된 오피스텔의 위치와 규모, 오피스텔 매매·전월세 가격을 온라인에서 한...",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-rent.html",
+            "label": "서울 전체 아파트 월세",
+            "labelEn": "Seoul apartment rent",
+            "value": "보증금 24,169만원 / 월 142만원",
+            "valueEn": "₩241.7M + ₩1.42M/mo",
+            "note": "최근 4주 계약 4,661건",
+            "noteEn": "4,661 deals in the last 4 weeks"
+          }
+        ],
+        "titleEn": "Office-Tel Supply and Prices at a Glance... Seoul Expands Housing Information Disclosure"
       },
       {
         "title": "서울 재건축 부담금 4조3595억원… 오세훈 “재초환 전면 재검토해야”",
@@ -35918,7 +35960,20 @@
         "source": "조선비즈 부동산",
         "category": "realestate",
         "preview": "서울시가 재건축초과이익환수제(재초환) 전면 재검토 및 제도 개선을 촉구했다. 서울시는 28일 오전 서울시청 3층 대회의실에서 ‘전국 재건축정비사업조합 연대(전재연)’와 긴급 간담회를 개최했다. 간담회에는 오세훈 서울…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-sale.html",
+            "label": "서울 전체 아파트 매매 (84㎡ 환산)",
+            "labelEn": "Seoul apartment sale (scaled to 84㎡)",
+            "value": "14억 1,863만원",
+            "valueEn": "₩1,419M",
+            "note": "전 면적 평균 · 최근 4주 계약 3,745건",
+            "noteEn": "All-size average · 3,745 deals in the last 4 weeks"
+          }
+        ],
+        "titleEn": "Seoul reconstruction burden fee 4,000,000,000,000359,500,000,000won... Oh Sehun says \"must fully re-examine re-issuance"
       },
       {
         "title": "HUG, 든든전세 900가구 입주자 모집…내달 8일까지",
@@ -35927,7 +35982,8 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(서울=연합뉴스) 오예진 기자 = 주택도시보증공사(HUG)는 이달 30일부터 내달 8일까지 든든전세주택 900가구에 대한 입주자를 모집한다고 2...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "HUG, Ddeonddon Jeonse 900 Units Recruitment... Until Next Month 8th"
       },
       {
         "title": "디지털엑스 \"내년 비트코인 우위 지속…금리·AI 핵심 변수\"",
@@ -35936,7 +35992,8 @@
         "source": "연합뉴스 경제",
         "category": "rates",
         "preview": "(서울=연합뉴스) 유동현 기자 = 가상자산 거래소 디지털엑스 리서치센터는 내년 가상자산 시장에서 비트코인의 우위가 이어지고 금리와 인공지능(AI...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "DigitalX \"Bitcoin to Maintain Lead Next Year... Interest Rates, AI Key Variables"
       },
       {
         "title": "주택도시보증공사, 든든전세주택 900호 모집… 연간 공급 지난해 2배",
@@ -35945,7 +36002,20 @@
         "source": "조선비즈 부동산",
         "category": "realestate",
         "preview": "주택도시보증공사(HUG)는 오는 30일부터 제13차 든든전세주택 900호 입주자 모집공고를 실시한다고 28일 밝혔다. 올해 마지막 모집인 이번 회차는 직전 회차에 이어 역대 최대 규모로, 서울·인천·경기 부천 등 수…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-jeonse.html",
+            "label": "서울 전체 아파트 전세 (84㎡ 환산)",
+            "labelEn": "Seoul apartment jeonse (scaled to 84㎡)",
+            "value": "7억 5,950만원",
+            "valueEn": "₩760M",
+            "note": "전 면적 평균 · 최근 4주 계약 3,814건",
+            "noteEn": "All-size average · 3,814 deals in the last 4 weeks"
+          }
+        ],
+        "titleEn": "Housing & Urban Development Corporation to recruit 900 sturdy rental homes… annual supply doubles last year's"
       },
       {
         "title": "서울시-전국재건축조합연대 간담회…\"공급막는 재초환 재검토해야\"",
@@ -35954,7 +36024,20 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(서울=연합뉴스) 김준태 기자 = 서울시는 28일 서울시청에서 전국재건축정비사업조합연대(전재연)과 긴급 간담회를 개최했다.",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-sale.html",
+            "label": "서울 전체 아파트 매매 (84㎡ 환산)",
+            "labelEn": "Seoul apartment sale (scaled to 84㎡)",
+            "value": "14억 1,863만원",
+            "valueEn": "₩1,419M",
+            "note": "전 면적 평균 · 최근 4주 계약 3,745건",
+            "noteEn": "All-size average · 3,745 deals in the last 4 weeks"
+          }
+        ],
+        "titleEn": "Seoul City and National Reconstruction Housing Cooperative Alliance Hold Meeting… \"Need to Re-examine Regulations Blocking Supply"
       },
       {
         "title": "[주간 뉴욕증시] 올해 마지막 거래 주간…FOMC 의사록·산타 랠리 주목",
@@ -35963,7 +36046,8 @@
         "source": "뉴시스 경제",
         "category": "stocks",
         "preview": "[서울=뉴시스]박미선 기자 = 이번 주 뉴욕증시는 올해 마지막 거래 주간을 맞아 주요 기업의 실적 발표와 경제지표 일정이 한산한 가운데 미국 연방준비제도(Fed·연준)의 12월 연방공개시장위원회(FOMC) 의사록 공…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Weekly New York Stock Market: Last Trading Week of the Year... Focus on FOMC Minutes and Santa Rally"
       },
       {
         "title": "“구축은 이것 때문에 걱정”…서울 아파트 단지 절반은 CCTV 50대 미만",
@@ -35972,7 +36056,20 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "서울 아파트의 CCTV 설치 대수가 사용승인 시기에 따라 큰 차이를 보이는 것으로 나타났다. 2021년 이후 사용승인된 단지는 10곳 중 6곳 이상이 CCTV를 150대 넘게 설치..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-sale.html",
+            "label": "서울 전체 아파트 매매 (84㎡ 환산)",
+            "labelEn": "Seoul apartment sale (scaled to 84㎡)",
+            "value": "14억 1,863만원",
+            "valueEn": "₩1,419M",
+            "note": "전 면적 평균 · 최근 4주 계약 3,745건",
+            "noteEn": "All-size average · 3,745 deals in the last 4 weeks"
+          }
+        ],
+        "titleEn": "Construction is worried because of this\"… Half of Seoul apartment complexes have fewer than 50 CCTV cameras"
       },
       {
         "title": "[경제스냅] 서민금융진흥원, '사회공헌 한눈에' 서비스 개시",
@@ -35981,7 +36078,8 @@
         "source": "연합뉴스 경제",
         "category": "other",
         "preview": "▲ 서민금융진흥원은 총 135개의 금융권 사회공헌사업 정보를 한 곳에서 확인할 수 있는 '사회공헌 한눈에' 서비스를 개시한다고 28일 밝혔다. ...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "[Finance Snap] Social Contribution Service Launched by the Korea Financial Promotion Agency"
       },
       {
         "title": "1월 전국 아파트 1.6만가구 분양 예정…수도권에 73% 집중",
@@ -35990,7 +36088,8 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스] 박성환 기자 = 내년 1월 전국 아파트 분양시장에서 1만5000가구가 넘는 물량이 쏟아진다. 통상 연초에는 분양시장이 숨 고르기에 들어가지만, 올해 분양을 미뤘던 사업장과 경기 과천 등 대규모 정비사…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "January nationwide apartment sales to reach 16,000 units... 73% concentrated in Seoul area"
       },
       {
         "title": "엔화, 美 금리인상 계속 관측에 1달러=161엔대 후반 하락 출발",
@@ -35999,7 +36098,8 @@
         "source": "뉴시스 경제",
         "category": "rates",
         "preview": "[서울=뉴시스]이재준 기자 = 엔화 환율은 28일 신규 재료가 부족한 가운데 미국이 계속 금리를 인상한다는 관측에 엔 매도, 달러 매수가 선행하면서 1달러=161엔대 후반으로 내려 시작했다. 도쿄 외환시장에서 엔화…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Yen falls to 161 yen per dollar as U.S. rate hikes continue to be observed"
       },
       {
         "title": "대출 규제 뚫고 청약 흥행할까…새해 첫 달 아파트 1만6000가구 쏟아진다",
@@ -36008,7 +36108,20 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "새해 첫 달 전국에서 1만6000가구에 육박하는 아파트가 분양될 전망이다. 28일 직방에 따르면 내년 1월 전국 분양 예정 아파트는 총 23개 단지, 1만5878가구로 집계됐다. ..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-guro.html",
+            "label": "구로구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "구로구 apartment sale (scaled to 84㎡)",
+            "value": "9억 6,227만원",
+            "valueEn": "₩962M",
+            "note": "전 면적 평균 · 최근 4주 계약 186건",
+            "noteEn": "All-size average · 186 deals in the last 4 weeks"
+          }
+        ],
+        "titleEn": "Will apartment applications boom despite loan restrictions? 10,0006000 units to be released in January"
       },
       {
         "title": "日 증시, 반도체주 부진에 약세…연말 투자심리 위축",
@@ -36017,7 +36130,8 @@
         "source": "뉴시스 경제",
         "category": "stocks",
         "preview": "[서울=뉴시스]문은주 기자 = 28일 일본 도쿄증시의 주요 지수가 하락세로 출발했다. 니혼게이자이신문(닛케이)에 따르면 이날 닛케이225지수(닛케이평균주가)는 직전 거래일 종가 대비 143.03포인트 하락한 6만10…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Japan's stock market weakens due to underperformance of semiconductor stocks... investor sentiment subdued ahead of year-end"
       },
       {
         "title": "농협경제지주, 하나로유통 흡수합병…별도 법인 출범 11년 만",
@@ -36026,7 +36140,8 @@
         "source": "뉴시스 경제",
         "category": "other",
         "preview": "[세종=뉴시스]손차민 기자 = 농협경제지주가 소매사업 경쟁력 강화를 위해 2015년 별도 법인으로 출범한 농협하나로유통을 내년 1월1일부로 흡수합병한다고 28일 밝혔다. 유통환경 변화에 발맞춰 소매사업의 경영 효율성…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "NH Agri Economic Holdings to Acquire Hanaro Distribution… Separate Entity to Launch After 11 Years"
       },
       {
         "title": "[12/28, 매경부동산 추천매물] 평택 안중역세권 사옥용 빌딩 급매 15억원 등",
@@ -36035,7 +36150,8 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "[사진]◇아산 용화지구 11.9%대 상가주택 급매가 17억원 ‘주거밀집지역 대로변에 위치한 대지 420㎡, 연면적 756㎡인 건물이 실투자 5억8900만원, 융자 7억원, 보증금 ..",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "[12/28, Maeil Economic & Real Estate Recommended Property] Pyeongtaek Anjung Station Commercial Building for Sale at 1,500,000,000 Won"
       },
       {
         "title": "23년 전 강남에 건물 사더니…최용수 '190억 잭팟' 터졌다[집코노미-핫!부동산]",
@@ -36044,7 +36160,8 @@
         "source": "한국경제 부동산",
         "category": "realestate",
         "preview": null,
-        "dupes": []
+        "dupes": [],
+        "titleEn": "23 Years Ago, Buying a Building in Gangnam Paid Off for Choi Yong-su with a 19,000,000,000 Won Jackpot [Zikkonomi - Hot Real Estate]"
       },
       {
         "title": "[오늘의 주요일정]경제(12월28일 월요일)",
@@ -36053,7 +36170,8 @@
         "source": "뉴시스 경제",
         "category": "other",
         "preview": "[세종=뉴시스] ▲~28일 김정관 산업통상부 장관, 5극3특 현장행보(부산·통영) ▲08:00 권대영 재정경제부 1차관, 주가 누르기 방지 전문가 TF 킥오프 회의(비공개) ▲09:30 김성환 기후에너지환경부 장관,…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "[Today's Major Schedule] Economy (December 28, Monday)"
       },
       {
         "title": "한 달 만에 2억 넘게 빠졌다…은마아파트 집주인들 '울상' [시장톡]",
@@ -36062,7 +36180,8 @@
         "source": "한국경제 부동산",
         "category": "realestate",
         "preview": null,
-        "dupes": []
+        "dupes": [],
+        "titleEn": "More than 200,000,000 won lost in a month... Eunma Apartment owners in despair [Market Talk]"
       },
       {
         "title": "\"폭락도 폭등도 없다\"…전문가가 내다본 내년 서울 집값",
@@ -36071,7 +36190,20 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스]이지영 기자 = 서울 아파트값이 하락 전환한 가운데 내년 주택시장은 급등이나 급락보다는 횡보 또는 약한 상승세를 보일 것이라는 전망이 나왔다. 다만 정부가 추가 대출 규제에 나서거나 미국이 기준금리를…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-sale.html",
+            "label": "서울 전체 아파트 매매 (84㎡ 환산)",
+            "labelEn": "Seoul apartment sale (scaled to 84㎡)",
+            "value": "14억 1,863만원",
+            "valueEn": "₩1,419M",
+            "note": "전 면적 평균 · 최근 4주 계약 3,745건",
+            "noteEn": "All-size average · 3,745 deals in the last 4 weeks"
+          }
+        ],
+        "titleEn": "No crash, no surge\"… Experts' forecast for next year's Seoul housing prices"
       }
     ]
   }
