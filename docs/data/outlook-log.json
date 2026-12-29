@@ -200,6 +200,15 @@
       "indicator": "mort_lvl+1",
       "base": 1.45,
       "with": 0.84
+    },
+    {
+      "origin": "202610",
+      "region": "200",
+      "h": 3,
+      "target": "202701",
+      "indicator": "mort_lvl+1",
+      "base": 2.15,
+      "with": 1.5
     }
   ]
 }

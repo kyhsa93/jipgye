@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:50:45.579Z",
+  "updatedAt": "2026-12-29T04:39:04.597Z",
   "periods": [
     "202610",
     "202611",
@@ -9,11 +9,11 @@
     {
       "min10k": 0,
       "max10k": 30000,
-      "count": 801,
+      "count": 815,
       "districts": [
         {
           "name": "동대문구",
-          "count": 337
+          "count": 339
         },
         {
           "name": "마포구",
@@ -21,18 +21,51 @@
         },
         {
           "name": "강동구",
-          "count": 101
+          "count": 103
         },
         {
           "name": "성북구",
-          "count": 95
+          "count": 97
         },
         {
           "name": "구로구",
-          "count": 45
+          "count": 47
         }
       ],
       "deals": [
+        {
+          "district": "동대문구",
+          "dong": "답십리동",
+          "apt": "현대썬앤빌청계",
+          "area": 14.82,
+          "floor": 7,
+          "amount10k": 12000,
+          "date": "2026-12-28",
+          "buildYear": 2016,
+          "direct": false
+        },
+        {
+          "district": "중구",
+          "dong": "신당동",
+          "apt": "약수역더시티",
+          "area": 18.3,
+          "floor": 6,
+          "amount10k": 23500,
+          "date": "2026-12-25",
+          "buildYear": 2021,
+          "direct": false
+        },
+        {
+          "district": "영등포구",
+          "dong": "대림동",
+          "apt": "온누리",
+          "area": 37.13,
+          "floor": 1,
+          "amount10k": 25000,
+          "date": "2026-12-24",
+          "buildYear": 2007,
+          "direct": false
+        },
         {
           "district": "구로구",
           "dong": "구로동",
@@ -43,6 +76,17 @@
           "date": "2026-12-23",
           "buildYear": 1967,
           "direct": true
+        },
+        {
+          "district": "중구",
+          "dong": "오장동",
+          "apt": "오렌지카운티을지로",
+          "area": 14.54,
+          "floor": 10,
+          "amount10k": 19000,
+          "date": "2026-12-23",
+          "buildYear": 2020,
+          "direct": false
         },
         {
           "district": "강동구",
@@ -120,54 +164,10 @@
           "date": "2026-12-21",
           "buildYear": 2019,
           "direct": false
-        },
-        {
-          "district": "서초구",
-          "dong": "서초동",
-          "apt": "urbanplace",
-          "area": 20.33,
-          "floor": 6,
-          "amount10k": 15800,
-          "date": "2026-12-21",
-          "buildYear": 2014,
-          "direct": false
-        },
-        {
-          "district": "동대문구",
-          "dong": "신설동",
-          "apt": "포레스트힐시티",
-          "area": 15.25,
-          "floor": 17,
-          "amount10k": 14000,
-          "date": "2026-12-21",
-          "buildYear": 2018,
-          "direct": true
-        },
-        {
-          "district": "금천구",
-          "dong": "가산동",
-          "apt": "비즈트위트바이올렛5차",
-          "area": 12.19,
-          "floor": 12,
-          "amount10k": 6800,
-          "date": "2026-12-21",
-          "buildYear": 2014,
-          "direct": false
-        },
-        {
-          "district": "은평구",
-          "dong": "대조동",
-          "apt": "제이타워4",
-          "area": 12.29,
-          "floor": 9,
-          "amount10k": 11450,
-          "date": "2026-12-20",
-          "buildYear": 2013,
-          "direct": true
         }
       ],
       "facts": {
-        "total": 801,
+        "total": 815,
         "span": {
           "min": {
             "district": "동대문구",
@@ -190,22 +190,22 @@
           "max": 90
         },
         "smallHeavy": {
-          "share": 0.9950062421972534
+          "share": 0.9950920245398773
         },
         "fresh": {
-          "share": 0.6329588014981273,
+          "share": 0.6245398773006134,
           "years": 5
         },
         "directHeavy": {
-          "share": 0.6629213483146067
+          "share": 0.652760736196319
         }
       },
-      "direct": 531
+      "direct": 532
     },
     {
       "min10k": 30000,
       "max10k": 40000,
-      "count": 382,
+      "count": 393,
       "districts": [
         {
           "name": "도봉구",
@@ -229,6 +229,17 @@
         }
       ],
       "deals": [
+        {
+          "district": "광진구",
+          "dong": "중곡동",
+          "apt": "라인캐슬1",
+          "area": 29.99,
+          "floor": 5,
+          "amount10k": 39800,
+          "date": "2026-12-24",
+          "buildYear": 2026,
+          "direct": true
+        },
         {
           "district": "도봉구",
           "dong": "도봉동",
@@ -349,21 +360,10 @@
           "date": "2026-12-15",
           "buildYear": 2010,
           "direct": false
-        },
-        {
-          "district": "강서구",
-          "dong": "염창동",
-          "apt": "노블레스3(267-15)",
-          "area": 84.96,
-          "floor": 3,
-          "amount10k": 37000,
-          "date": "2026-12-13",
-          "buildYear": 2007,
-          "direct": true
         }
       ],
       "facts": {
-        "total": 382,
+        "total": 393,
         "span": {
           "min": {
             "district": "영등포구",
@@ -386,22 +386,22 @@
           "max": 90
         },
         "smallHeavy": {
-          "share": 0.9450261780104712
+          "share": 0.9465648854961832
         },
         "fresh": {
-          "share": 0.32722513089005234,
+          "share": 0.3435114503816794,
           "years": 5
         },
         "directHeavy": {
-          "share": 0.3586387434554974
+          "share": 0.37404580152671757
         }
       },
-      "direct": 137
+      "direct": 147
     },
     {
       "min10k": 40000,
       "max10k": 50000,
-      "count": 680,
+      "count": 707,
       "districts": [
         {
           "name": "금천구",
@@ -409,7 +409,7 @@
         },
         {
           "name": "도봉구",
-          "count": 165
+          "count": 173
         },
         {
           "name": "노원구",
@@ -417,14 +417,47 @@
         },
         {
           "name": "서대문구",
-          "count": 91
+          "count": 93
         },
         {
           "name": "은평구",
-          "count": 57
+          "count": 59
         }
       ],
       "deals": [
+        {
+          "district": "은평구",
+          "dong": "갈현동",
+          "apt": "우남",
+          "area": 59.92,
+          "floor": 9,
+          "amount10k": 46000,
+          "date": "2026-12-27",
+          "buildYear": 1998,
+          "direct": false
+        },
+        {
+          "district": "광진구",
+          "dong": "중곡동",
+          "apt": "라인캐슬1",
+          "area": 37.96,
+          "floor": 5,
+          "amount10k": 49750,
+          "date": "2026-12-24",
+          "buildYear": 2026,
+          "direct": true
+        },
+        {
+          "district": "서대문구",
+          "dong": "홍은동",
+          "apt": "유원",
+          "area": 54.54,
+          "floor": 5,
+          "amount10k": 49000,
+          "date": "2026-12-24",
+          "buildYear": 1987,
+          "direct": false
+        },
         {
           "district": "도봉구",
           "dong": "창동",
@@ -523,43 +556,10 @@
           "date": "2026-12-18",
           "buildYear": 1994,
           "direct": false
-        },
-        {
-          "district": "강서구",
-          "dong": "화곡동",
-          "apt": "계명아파트다동",
-          "area": 79.01,
-          "floor": 7,
-          "amount10k": 45500,
-          "date": "2026-12-18",
-          "buildYear": 2002,
-          "direct": false
-        },
-        {
-          "district": "동대문구",
-          "dong": "장안동",
-          "apt": "태솔에버빌3차",
-          "area": 59.6,
-          "floor": 4,
-          "amount10k": 49900,
-          "date": "2026-12-17",
-          "buildYear": 2015,
-          "direct": false
-        },
-        {
-          "district": "노원구",
-          "dong": "상계동",
-          "apt": "상계주공1(고층)",
-          "area": 32.39,
-          "floor": 5,
-          "amount10k": 42000,
-          "date": "2026-12-16",
-          "buildYear": 1988,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 680,
+        "total": 707,
         "span": {
           "min": {
             "district": "용산구",
@@ -601,34 +601,34 @@
           "districtCount": 11
         },
         "smallHeavy": {
-          "share": 0.8294117647058824
+          "share": 0.8330975954738331
         },
         "old": {
-          "share": 0.40441176470588236,
+          "share": 0.3932107496463932,
           "years": 30
         },
         "directHeavy": {
-          "share": 0.14852941176470588
+          "share": 0.16548797736916548
         }
       },
-      "direct": 101
+      "direct": 117
     },
     {
       "min10k": 50000,
       "max10k": 60000,
-      "count": 677,
+      "count": 689,
       "districts": [
         {
           "name": "노원구",
-          "count": 313
+          "count": 311
         },
         {
           "name": "도봉구",
-          "count": 99
+          "count": 103
         },
         {
           "name": "금천구",
-          "count": 90
+          "count": 92
         },
         {
           "name": "은평구",
@@ -636,10 +636,32 @@
         },
         {
           "name": "구로구",
-          "count": 65
+          "count": 67
         }
       ],
       "deals": [
+        {
+          "district": "광진구",
+          "dong": "중곡동",
+          "apt": "라인캐슬1",
+          "area": 37.96,
+          "floor": 6,
+          "amount10k": 50200,
+          "date": "2026-12-24",
+          "buildYear": 2026,
+          "direct": true
+        },
+        {
+          "district": "금천구",
+          "dong": "독산동",
+          "apt": "진도3차아파트",
+          "area": 59.34,
+          "floor": 5,
+          "amount10k": 57000,
+          "date": "2026-12-23",
+          "buildYear": 1999,
+          "direct": false
+        },
         {
           "district": "금천구",
           "dong": "시흥동",
@@ -685,6 +707,39 @@
           "direct": false
         },
         {
+          "district": "서대문구",
+          "dong": "북가좌동",
+          "apt": "요진",
+          "area": 59.04,
+          "floor": 10,
+          "amount10k": 59500,
+          "date": "2026-12-21",
+          "buildYear": 1998,
+          "direct": false
+        },
+        {
+          "district": "강동구",
+          "dong": "성내동",
+          "apt": "탑건위너빌",
+          "area": 63.54,
+          "floor": 3,
+          "amount10k": 59000,
+          "date": "2026-12-21",
+          "buildYear": 2001,
+          "direct": false
+        },
+        {
+          "district": "강서구",
+          "dong": "방화동",
+          "apt": "방화그린",
+          "area": 39.76,
+          "floor": 4,
+          "amount10k": 59000,
+          "date": "2026-12-21",
+          "buildYear": 1993,
+          "direct": false
+        },
+        {
           "district": "강서구",
           "dong": "화곡동",
           "apt": "유림노르웨이숲(919-1)",
@@ -697,6 +752,17 @@
         },
         {
           "district": "도봉구",
+          "dong": "창동",
+          "apt": "창동주공1단지",
+          "area": 49.94,
+          "floor": 7,
+          "amount10k": 57000,
+          "date": "2026-12-21",
+          "buildYear": 1990,
+          "direct": false
+        },
+        {
+          "district": "도봉구",
           "dong": "쌍문동",
           "apt": "금호2",
           "area": 71.98,
@@ -705,76 +771,10 @@
           "date": "2026-12-21",
           "buildYear": 1991,
           "direct": false
-        },
-        {
-          "district": "도봉구",
-          "dong": "도봉동",
-          "apt": "서울가든",
-          "area": 75.33,
-          "floor": 10,
-          "amount10k": 53200,
-          "date": "2026-12-21",
-          "buildYear": 1987,
-          "direct": false
-        },
-        {
-          "district": "중랑구",
-          "dong": "면목동",
-          "apt": "대한",
-          "area": 77.39,
-          "floor": 6,
-          "amount10k": 50000,
-          "date": "2026-12-21",
-          "buildYear": 2003,
-          "direct": false
-        },
-        {
-          "district": "금천구",
-          "dong": "시흥동",
-          "apt": "그린포레아파트",
-          "area": 59.57,
-          "floor": 2,
-          "amount10k": 50000,
-          "date": "2026-12-20",
-          "buildYear": 2025,
-          "direct": true
-        },
-        {
-          "district": "노원구",
-          "dong": "상계동",
-          "apt": "상계주공12(고층)",
-          "area": 41.3,
-          "floor": 13,
-          "amount10k": 59500,
-          "date": "2026-12-19",
-          "buildYear": 1988,
-          "direct": false
-        },
-        {
-          "district": "금천구",
-          "dong": "시흥동",
-          "apt": "금강",
-          "area": 84.65,
-          "floor": 10,
-          "amount10k": 59350,
-          "date": "2026-12-19",
-          "buildYear": 2000,
-          "direct": false
-        },
-        {
-          "district": "서대문구",
-          "dong": "홍은동",
-          "apt": "풍림1차",
-          "area": 56.61,
-          "floor": 4,
-          "amount10k": 58500,
-          "date": "2026-12-19",
-          "buildYear": 1988,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 677,
+        "total": 689,
         "span": {
           "min": {
             "district": "서초구",
@@ -792,13 +792,13 @@
           }
         },
         "standard": {
-          "count": 119,
+          "count": 121,
           "min": 80,
           "max": 90,
           "districts": [
             {
               "name": "도봉구",
-              "count": 27
+              "count": 28
             },
             {
               "name": "금천구",
@@ -816,45 +816,67 @@
           "districtCount": 14
         },
         "smallHeavy": {
-          "share": 0.691285081240768
+          "share": 0.690856313497823
         },
         "old": {
-          "share": 0.5051698670605613,
+          "share": 0.5007256894049347,
           "years": 30
         },
         "directHeavy": {
-          "share": 0.10044313146233383
+          "share": 0.10159651669085631
         }
       },
-      "direct": 68
+      "direct": 70
     },
     {
       "min10k": 60000,
       "max10k": 70000,
-      "count": 817,
+      "count": 833,
       "districts": [
         {
           "name": "노원구",
-          "count": 320
+          "count": 322
         },
         {
           "name": "강서구",
-          "count": 123
+          "count": 125
         },
         {
           "name": "도봉구",
           "count": 114
         },
         {
-          "name": "구로구",
-          "count": 89
+          "name": "중랑구",
+          "count": 102
         },
         {
-          "name": "중랑구",
-          "count": 88
+          "name": "구로구",
+          "count": 89
         }
       ],
       "deals": [
+        {
+          "district": "은평구",
+          "dong": "불광동",
+          "apt": "북한산대창센시티",
+          "area": 59.85,
+          "floor": 6,
+          "amount10k": 66000,
+          "date": "2026-12-28",
+          "buildYear": 2004,
+          "direct": false
+        },
+        {
+          "district": "중랑구",
+          "dong": "신내동",
+          "apt": "새한",
+          "area": 59.57,
+          "floor": 10,
+          "amount10k": 65000,
+          "date": "2026-12-26",
+          "buildYear": 1998,
+          "direct": false
+        },
         {
           "district": "금천구",
           "dong": "시흥동",
@@ -900,6 +922,28 @@
           "direct": false
         },
         {
+          "district": "중랑구",
+          "dong": "신내동",
+          "apt": "다우훼밀리",
+          "area": 59.96,
+          "floor": 10,
+          "amount10k": 60000,
+          "date": "2026-12-22",
+          "buildYear": 1999,
+          "direct": false
+        },
+        {
+          "district": "중랑구",
+          "dong": "신내동",
+          "apt": "신내9진흥",
+          "area": 49.82,
+          "floor": 6,
+          "amount10k": 60000,
+          "date": "2026-12-22",
+          "buildYear": 1996,
+          "direct": false
+        },
+        {
           "district": "강서구",
           "dong": "방화동",
           "apt": "방화3차우림필유",
@@ -913,6 +957,28 @@
         {
           "district": "강동구",
           "dong": "길동",
+          "apt": "중앙하이츠강동",
+          "area": 44.28,
+          "floor": 6,
+          "amount10k": 67380,
+          "date": "2026-12-21",
+          "buildYear": 2024,
+          "direct": true
+        },
+        {
+          "district": "은평구",
+          "dong": "신사동",
+          "apt": "신성",
+          "area": 82.74,
+          "floor": 11,
+          "amount10k": 61000,
+          "date": "2026-12-21",
+          "buildYear": 1988,
+          "direct": false
+        },
+        {
+          "district": "강동구",
+          "dong": "길동",
           "apt": "한건",
           "area": 79.77,
           "floor": 5,
@@ -920,76 +986,10 @@
           "date": "2026-12-20",
           "buildYear": 2001,
           "direct": false
-        },
-        {
-          "district": "강서구",
-          "dong": "공항동",
-          "apt": "더트루엘마곡HQ",
-          "area": 48.33,
-          "floor": 14,
-          "amount10k": 69900,
-          "date": "2026-12-19",
-          "buildYear": 2024,
-          "direct": true
-        },
-        {
-          "district": "은평구",
-          "dong": "역촌동",
-          "apt": "한국리치빌",
-          "area": 84.98,
-          "floor": 4,
-          "amount10k": 67500,
-          "date": "2026-12-19",
-          "buildYear": 2003,
-          "direct": false
-        },
-        {
-          "district": "노원구",
-          "dong": "상계동",
-          "apt": "상계주공10(고층)",
-          "area": 49.94,
-          "floor": 3,
-          "amount10k": 67000,
-          "date": "2026-12-19",
-          "buildYear": 1988,
-          "direct": false
-        },
-        {
-          "district": "도봉구",
-          "dong": "창동",
-          "apt": "창동주공18단지",
-          "area": 45.9,
-          "floor": 12,
-          "amount10k": 60500,
-          "date": "2026-12-19",
-          "buildYear": 1988,
-          "direct": false
-        },
-        {
-          "district": "동대문구",
-          "dong": "용두동",
-          "apt": "힐스테이트청량리메트로블",
-          "area": 48.88,
-          "floor": 6,
-          "amount10k": 67700,
-          "date": "2026-12-18",
-          "buildYear": 2025,
-          "direct": true
-        },
-        {
-          "district": "중랑구",
-          "dong": "면목동",
-          "apt": "늘푸른동아",
-          "area": 47.81,
-          "floor": 14,
-          "amount10k": 67400,
-          "date": "2026-12-17",
-          "buildYear": 2002,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 817,
+        "total": 833,
         "span": {
           "min": {
             "district": "용산구",
@@ -1007,7 +1007,7 @@
           }
         },
         "standard": {
-          "count": 207,
+          "count": 211,
           "min": 80,
           "max": 90,
           "districts": [
@@ -1021,7 +1021,7 @@
             },
             {
               "name": "은평구",
-              "count": 27
+              "count": 28
             },
             {
               "name": "강북구",
@@ -1031,31 +1031,31 @@
           "districtCount": 16
         },
         "smallHeavy": {
-          "share": 0.6193390452876377
+          "share": 0.6194477791116446
         },
         "old": {
-          "share": 0.42105263157894735,
+          "share": 0.4177671068427371,
           "years": 30
         }
       },
-      "direct": 64
+      "direct": 65
     },
     {
       "min10k": 70000,
       "max10k": 80000,
-      "count": 797,
+      "count": 810,
       "districts": [
         {
           "name": "노원구",
-          "count": 314
+          "count": 318
         },
         {
           "name": "구로구",
-          "count": 111
+          "count": 117
         },
         {
           "name": "강서구",
-          "count": 93
+          "count": 95
         },
         {
           "name": "동대문구",
@@ -1063,10 +1063,32 @@
         },
         {
           "name": "관악구",
-          "count": 80
+          "count": 84
         }
       ],
       "deals": [
+        {
+          "district": "구로구",
+          "dong": "구로동",
+          "apt": "월드",
+          "area": 84.94,
+          "floor": 16,
+          "amount10k": 74000,
+          "date": "2026-12-28",
+          "buildYear": 1998,
+          "direct": true
+        },
+        {
+          "district": "관악구",
+          "dong": "봉천동",
+          "apt": "해태보라매타워",
+          "area": 59.94,
+          "floor": 17,
+          "amount10k": 71000,
+          "date": "2026-12-24",
+          "buildYear": 1996,
+          "direct": false
+        },
         {
           "district": "도봉구",
           "dong": "쌍문동",
@@ -1087,6 +1109,17 @@
           "amount10k": 72000,
           "date": "2026-12-23",
           "buildYear": 1985,
+          "direct": false
+        },
+        {
+          "district": "서대문구",
+          "dong": "홍은동",
+          "apt": "HDX휴팰리스",
+          "area": 59.04,
+          "floor": 15,
+          "amount10k": 71700,
+          "date": "2026-12-22",
+          "buildYear": 2018,
           "direct": false
         },
         {
@@ -1165,43 +1198,10 @@
           "date": "2026-12-19",
           "buildYear": 2006,
           "direct": false
-        },
-        {
-          "district": "은평구",
-          "dong": "구산동",
-          "apt": "경남아너스빌",
-          "area": 84.69,
-          "floor": 16,
-          "amount10k": 72500,
-          "date": "2026-12-19",
-          "buildYear": 2004,
-          "direct": false
-        },
-        {
-          "district": "영등포구",
-          "dong": "당산동3가",
-          "apt": "당산계룡리슈빌1단지",
-          "area": 38.77,
-          "floor": 3,
-          "amount10k": 70500,
-          "date": "2026-12-19",
-          "buildYear": 2014,
-          "direct": false
-        },
-        {
-          "district": "중랑구",
-          "dong": "신내동",
-          "apt": "성원",
-          "area": 84.32,
-          "floor": 7,
-          "amount10k": 79600,
-          "date": "2026-12-18",
-          "buildYear": 1994,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 797,
+        "total": 810,
         "span": {
           "min": {
             "district": "용산구",
@@ -1211,21 +1211,21 @@
             "amount10k": 70000
           },
           "max": {
-            "district": "노원구",
-            "dong": "상계동",
-            "apt": "노원IPARK",
-            "area": 137.63,
-            "amount10k": 79200
+            "district": "은평구",
+            "dong": "응암동",
+            "apt": "서강스카이빌",
+            "area": 149.99,
+            "amount10k": 79900
           }
         },
         "standard": {
-          "count": 252,
+          "count": 257,
           "min": 80,
           "max": 90,
           "districts": [
             {
               "name": "노원구",
-              "count": 45
+              "count": 46
             },
             {
               "name": "도봉구",
@@ -1237,38 +1237,38 @@
             },
             {
               "name": "구로구",
-              "count": 20
+              "count": 22
             }
           ],
           "districtCount": 18
         },
         "old": {
-          "share": 0.35257214554579674,
+          "share": 0.3530864197530864,
           "years": 30
         }
       },
-      "direct": 40
+      "direct": 41
     },
     {
       "min10k": 80000,
       "max10k": 90000,
-      "count": 710,
+      "count": 726,
       "districts": [
         {
           "name": "노원구",
-          "count": 189
+          "count": 195
         },
         {
           "name": "구로구",
           "count": 111
         },
         {
-          "name": "강서구",
-          "count": 100
+          "name": "은평구",
+          "count": 104
         },
         {
-          "name": "은평구",
-          "count": 100
+          "name": "강서구",
+          "count": 102
         },
         {
           "name": "성북구",
@@ -1276,6 +1276,39 @@
         }
       ],
       "deals": [
+        {
+          "district": "은평구",
+          "dong": "진관동",
+          "apt": "우물골2단지두산위브(201~203동)BL2-4",
+          "area": 59.89,
+          "floor": 6,
+          "amount10k": 87000,
+          "date": "2026-12-28",
+          "buildYear": 2009,
+          "direct": false
+        },
+        {
+          "district": "은평구",
+          "dong": "역촌동",
+          "apt": "역촌센트레빌",
+          "area": 113.92,
+          "floor": 4,
+          "amount10k": 86000,
+          "date": "2026-12-24",
+          "buildYear": 2011,
+          "direct": false
+        },
+        {
+          "district": "강북구",
+          "dong": "미아동",
+          "apt": "꿈의숲한신더휴",
+          "area": 84.96,
+          "floor": 3,
+          "amount10k": 88000,
+          "date": "2026-12-23",
+          "buildYear": 2022,
+          "direct": false
+        },
         {
           "district": "관악구",
           "dong": "신림동",
@@ -1285,6 +1318,17 @@
           "amount10k": 85000,
           "date": "2026-12-23",
           "buildYear": 2008,
+          "direct": false
+        },
+        {
+          "district": "강서구",
+          "dong": "화곡동",
+          "apt": "초록",
+          "area": 49.77,
+          "floor": 9,
+          "amount10k": 86000,
+          "date": "2026-12-22",
+          "buildYear": 1998,
           "direct": false
         },
         {
@@ -1307,6 +1351,17 @@
           "amount10k": 89800,
           "date": "2026-12-19",
           "buildYear": 2003,
+          "direct": false
+        },
+        {
+          "district": "노원구",
+          "dong": "중계동",
+          "apt": "염광",
+          "area": 84.5,
+          "floor": 2,
+          "amount10k": 88400,
+          "date": "2026-12-19",
+          "buildYear": 1996,
           "direct": false
         },
         {
@@ -1352,65 +1407,10 @@
           "date": "2026-12-19",
           "buildYear": 2008,
           "direct": false
-        },
-        {
-          "district": "금천구",
-          "dong": "독산동",
-          "apt": "금천현대",
-          "area": 84.83,
-          "floor": 16,
-          "amount10k": 81000,
-          "date": "2026-12-19",
-          "buildYear": 2002,
-          "direct": false
-        },
-        {
-          "district": "금천구",
-          "dong": "독산동",
-          "apt": "독산동중앙하이츠빌",
-          "area": 84.88,
-          "floor": 21,
-          "amount10k": 87000,
-          "date": "2026-12-18",
-          "buildYear": 2004,
-          "direct": false
-        },
-        {
-          "district": "은평구",
-          "dong": "구산동",
-          "apt": "갈현1단지e-편한세상",
-          "area": 122.58,
-          "floor": 10,
-          "amount10k": 82000,
-          "date": "2026-12-18",
-          "buildYear": 2004,
-          "direct": false
-        },
-        {
-          "district": "영등포구",
-          "dong": "대림동",
-          "apt": "신대림신동아파밀리에",
-          "area": 59.98,
-          "floor": 7,
-          "amount10k": 85000,
-          "date": "2026-12-16",
-          "buildYear": 2013,
-          "direct": false
-        },
-        {
-          "district": "서대문구",
-          "dong": "연희동",
-          "apt": "대림",
-          "area": 84.74,
-          "floor": 4,
-          "amount10k": 80500,
-          "date": "2026-12-16",
-          "buildYear": 1993,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 710,
+        "total": 726,
         "span": {
           "min": {
             "district": "송파구",
@@ -1428,13 +1428,13 @@
           }
         },
         "standard": {
-          "count": 286,
+          "count": 293,
           "min": 80,
           "max": 90,
           "districts": [
             {
               "name": "노원구",
-              "count": 40
+              "count": 42
             },
             {
               "name": "구로구",
@@ -1442,14 +1442,14 @@
             },
             {
               "name": "중랑구",
-              "count": 27
+              "count": 28
             },
             {
               "name": "은평구",
               "count": 25
             }
           ],
-          "districtCount": 21
+          "districtCount": 22
         }
       },
       "direct": 17
@@ -1457,15 +1457,15 @@
     {
       "min10k": 90000,
       "max10k": 100000,
-      "count": 534,
+      "count": 542,
       "districts": [
         {
           "name": "노원구",
-          "count": 96
+          "count": 100
         },
         {
           "name": "은평구",
-          "count": 95
+          "count": 97
         },
         {
           "name": "성북구",
@@ -1473,7 +1473,7 @@
         },
         {
           "name": "강서구",
-          "count": 82
+          "count": 84
         },
         {
           "name": "동대문구",
@@ -1481,6 +1481,17 @@
         }
       ],
       "deals": [
+        {
+          "district": "서대문구",
+          "dong": "홍은동",
+          "apt": "북한산두산위브",
+          "area": 59.93,
+          "floor": 12,
+          "amount10k": 91000,
+          "date": "2026-12-25",
+          "buildYear": 2020,
+          "direct": false
+        },
         {
           "district": "영등포구",
           "dong": "대림동",
@@ -1601,21 +1612,10 @@
           "date": "2026-12-12",
           "buildYear": 2008,
           "direct": false
-        },
-        {
-          "district": "관악구",
-          "dong": "봉천동",
-          "apt": "대우디오슈페리움1단지",
-          "area": 78.4,
-          "floor": 5,
-          "amount10k": 95500,
-          "date": "2026-12-12",
-          "buildYear": 2007,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 534,
+        "total": 542,
         "span": {
           "min": {
             "district": "송파구",
@@ -1633,13 +1633,13 @@
           }
         },
         "standard": {
-          "count": 209,
+          "count": 213,
           "min": 80,
           "max": 90,
           "districts": [
             {
               "name": "노원구",
-              "count": 32
+              "count": 33
             },
             {
               "name": "은평구",
@@ -1650,7 +1650,7 @@
               "count": 19
             },
             {
-              "name": "성북구",
+              "name": "강서구",
               "count": 19
             }
           ],
@@ -1662,15 +1662,15 @@
     {
       "min10k": 100000,
       "max10k": 110000,
-      "count": 527,
+      "count": 534,
       "districts": [
         {
           "name": "노원구",
-          "count": 116
+          "count": 118
         },
         {
           "name": "강서구",
-          "count": 101
+          "count": 103
         },
         {
           "name": "은평구",
@@ -1678,11 +1678,11 @@
         },
         {
           "name": "동대문구",
-          "count": 75
+          "count": 77
         },
         {
           "name": "성북구",
-          "count": 68
+          "count": 70
         }
       ],
       "deals": [
@@ -1720,6 +1720,28 @@
           "direct": false
         },
         {
+          "district": "서대문구",
+          "dong": "홍제동",
+          "apt": "홍제한양",
+          "area": 60.06,
+          "floor": 4,
+          "amount10k": 105000,
+          "date": "2026-12-19",
+          "buildYear": 1993,
+          "direct": false
+        },
+        {
+          "district": "노원구",
+          "dong": "월계동",
+          "apt": "동신",
+          "area": 71.77,
+          "floor": 8,
+          "amount10k": 103000,
+          "date": "2026-12-19",
+          "buildYear": 1983,
+          "direct": false
+        },
+        {
           "district": "강동구",
           "dong": "성내동",
           "apt": "성내동대성",
@@ -1739,6 +1761,17 @@
           "amount10k": 108000,
           "date": "2026-12-18",
           "buildYear": 1992,
+          "direct": false
+        },
+        {
+          "district": "동대문구",
+          "dong": "답십리동",
+          "apt": "두산",
+          "area": 59.96,
+          "floor": 4,
+          "amount10k": 107000,
+          "date": "2026-12-18",
+          "buildYear": 2000,
           "direct": false
         },
         {
@@ -1784,43 +1817,10 @@
           "date": "2026-12-15",
           "buildYear": 1999,
           "direct": false
-        },
-        {
-          "district": "서대문구",
-          "dong": "홍제동",
-          "apt": "홍제한양",
-          "area": 60.06,
-          "floor": 6,
-          "amount10k": 102000,
-          "date": "2026-12-15",
-          "buildYear": 1993,
-          "direct": false
-        },
-        {
-          "district": "은평구",
-          "dong": "진관동",
-          "apt": "박석고개1단지힐스테이트(116~131동)BL2-1",
-          "area": 59.85,
-          "floor": 11,
-          "amount10k": 106000,
-          "date": "2026-12-14",
-          "buildYear": 2009,
-          "direct": false
-        },
-        {
-          "district": "양천구",
-          "dong": "신월동",
-          "apt": "신목동파라곤",
-          "area": 74.63,
-          "floor": 17,
-          "amount10k": 105000,
-          "date": "2026-12-14",
-          "buildYear": 2024,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 527,
+        "total": 534,
         "span": {
           "min": {
             "district": "강남구",
@@ -1838,7 +1838,7 @@
           }
         },
         "standard": {
-          "count": 170,
+          "count": 171,
           "min": 80,
           "max": 90,
           "districts": [
@@ -1867,7 +1867,7 @@
     {
       "min10k": 110000,
       "max10k": 120000,
-      "count": 451,
+      "count": 457,
       "districts": [
         {
           "name": "강서구",
@@ -1947,6 +1947,17 @@
           "direct": false
         },
         {
+          "district": "영등포구",
+          "dong": "문래동2가",
+          "apt": "남성",
+          "area": 58.52,
+          "floor": 3,
+          "amount10k": 110100,
+          "date": "2026-12-19",
+          "buildYear": 1983,
+          "direct": false
+        },
+        {
           "district": "서대문구",
           "dong": "북가좌동",
           "apt": "DMC아이파크",
@@ -1980,6 +1991,17 @@
           "direct": false
         },
         {
+          "district": "영등포구",
+          "dong": "양평동3가",
+          "apt": "양평역미소지움",
+          "area": 59.34,
+          "floor": 16,
+          "amount10k": 110000,
+          "date": "2026-12-16",
+          "buildYear": 2018,
+          "direct": false
+        },
+        {
           "district": "노원구",
           "dong": "월계동",
           "apt": "삼호3",
@@ -2000,32 +2022,10 @@
           "date": "2026-12-14",
           "buildYear": 2002,
           "direct": false
-        },
-        {
-          "district": "성북구",
-          "dong": "하월곡동",
-          "apt": "월곡두산위브",
-          "area": 84.77,
-          "floor": 6,
-          "amount10k": 111500,
-          "date": "2026-12-14",
-          "buildYear": 2003,
-          "direct": false
-        },
-        {
-          "district": "성북구",
-          "dong": "종암동",
-          "apt": "래미안세레니티",
-          "area": 59.97,
-          "floor": 6,
-          "amount10k": 118000,
-          "date": "2026-12-12",
-          "buildYear": 2009,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 451,
+        "total": 457,
         "span": {
           "min": {
             "district": "송파구",
@@ -2043,7 +2043,7 @@
           }
         },
         "standard": {
-          "count": 140,
+          "count": 142,
           "min": 80,
           "max": 90,
           "districts": [
@@ -2072,7 +2072,7 @@
     {
       "min10k": 120000,
       "max10k": 130000,
-      "count": 444,
+      "count": 452,
       "districts": [
         {
           "name": "강서구",
@@ -2080,7 +2080,7 @@
         },
         {
           "name": "관악구",
-          "count": 69
+          "count": 71
         },
         {
           "name": "성북구",
@@ -2092,7 +2092,7 @@
         },
         {
           "name": "은평구",
-          "count": 54
+          "count": 56
         }
       ],
       "deals": [
@@ -2119,6 +2119,17 @@
           "direct": false
         },
         {
+          "district": "서초구",
+          "dong": "방배동",
+          "apt": "서초훼미리하우스",
+          "area": 59.57,
+          "floor": 3,
+          "amount10k": 120000,
+          "date": "2026-12-21",
+          "buildYear": 2017,
+          "direct": false
+        },
+        {
           "district": "양천구",
           "dong": "목동",
           "apt": "래디앙아파트",
@@ -2141,6 +2152,17 @@
           "direct": false
         },
         {
+          "district": "동작구",
+          "dong": "신대방동",
+          "apt": "동작상떼빌",
+          "area": 84.98,
+          "floor": 5,
+          "amount10k": 121000,
+          "date": "2026-12-19",
+          "buildYear": 2006,
+          "direct": false
+        },
+        {
           "district": "동대문구",
           "dong": "이문동",
           "apt": "래미안이문2차",
@@ -2160,6 +2182,17 @@
           "amount10k": 126500,
           "date": "2026-12-17",
           "buildYear": 1992,
+          "direct": false
+        },
+        {
+          "district": "중랑구",
+          "dong": "면목동",
+          "apt": "한양수자인사가정파크",
+          "area": 74.94,
+          "floor": 11,
+          "amount10k": 128000,
+          "date": "2026-12-16",
+          "buildYear": 2019,
           "direct": false
         },
         {
@@ -2194,43 +2227,10 @@
           "date": "2026-12-16",
           "buildYear": 2026,
           "direct": false
-        },
-        {
-          "district": "강동구",
-          "dong": "강일동",
-          "apt": "강일리버파크5단지",
-          "area": 59.87,
-          "floor": 14,
-          "amount10k": 122000,
-          "date": "2026-12-15",
-          "buildYear": 2009,
-          "direct": false
-        },
-        {
-          "district": "서대문구",
-          "dong": "천연동",
-          "apt": "천연뜨란채",
-          "area": 56.08,
-          "floor": 9,
-          "amount10k": 121000,
-          "date": "2026-12-15",
-          "buildYear": 2006,
-          "direct": false
-        },
-        {
-          "district": "영등포구",
-          "dong": "문래동5가",
-          "apt": "문래두산위브",
-          "area": 65.46,
-          "floor": 4,
-          "amount10k": 120000,
-          "date": "2026-12-15",
-          "buildYear": 1988,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 444,
+        "total": 452,
         "span": {
           "min": {
             "district": "성동구",
@@ -2248,7 +2248,7 @@
           }
         },
         "standard": {
-          "count": 201,
+          "count": 202,
           "min": 80,
           "max": 90,
           "districts": [
@@ -2277,11 +2277,11 @@
     {
       "min10k": 130000,
       "max10k": 140000,
-      "count": 360,
+      "count": 368,
       "districts": [
         {
           "name": "영등포구",
-          "count": 64
+          "count": 68
         },
         {
           "name": "성북구",
@@ -2296,11 +2296,22 @@
           "count": 49
         },
         {
-          "name": "양천구",
-          "count": 32
+          "name": "서대문구",
+          "count": 33
         }
       ],
       "deals": [
+        {
+          "district": "강남구",
+          "dong": "개포동",
+          "apt": "성원대치2단지아파트",
+          "area": 33.18,
+          "floor": 2,
+          "amount10k": 136300,
+          "date": "2026-12-26",
+          "buildYear": 1992,
+          "direct": false
+        },
         {
           "district": "성북구",
           "dong": "길음동",
@@ -2343,6 +2354,17 @@
           "amount10k": 138500,
           "date": "2026-12-19",
           "buildYear": 1995,
+          "direct": false
+        },
+        {
+          "district": "동대문구",
+          "dong": "답십리동",
+          "apt": "답십리대우",
+          "area": 84.99,
+          "floor": 17,
+          "amount10k": 133000,
+          "date": "2026-12-19",
+          "buildYear": 2002,
           "direct": false
         },
         {
@@ -2410,39 +2432,17 @@
           "date": "2026-12-15",
           "buildYear": 1988,
           "direct": false
-        },
-        {
-          "district": "은평구",
-          "dong": "녹번동",
-          "apt": "힐스테이트녹번",
-          "area": 59.94,
-          "floor": 3,
-          "amount10k": 131800,
-          "date": "2026-12-14",
-          "buildYear": 2019,
-          "direct": false
-        },
-        {
-          "district": "금천구",
-          "dong": "독산동",
-          "apt": "금천롯데캐슬골드파크3차",
-          "area": 84.41,
-          "floor": 30,
-          "amount10k": 137500,
-          "date": "2026-12-12",
-          "buildYear": 2018,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 360,
+        "total": 368,
         "span": {
           "min": {
             "district": "강남구",
-            "dong": "논현동",
-            "apt": "신동아(22)",
-            "area": 35.73,
-            "amount10k": 138000
+            "dong": "개포동",
+            "apt": "성원대치2단지아파트",
+            "area": 33.18,
+            "amount10k": 136300
           },
           "max": {
             "district": "은평구",
@@ -2453,13 +2453,13 @@
           }
         },
         "standard": {
-          "count": 173,
+          "count": 178,
           "min": 80,
           "max": 90,
           "districts": [
             {
               "name": "영등포구",
-              "count": 19
+              "count": 20
             },
             {
               "name": "성북구",
@@ -2482,7 +2482,7 @@
     {
       "min10k": 140000,
       "max10k": 150000,
-      "count": 349,
+      "count": 355,
       "districts": [
         {
           "name": "강동구",
@@ -2494,7 +2494,7 @@
         },
         {
           "name": "강서구",
-          "count": 41
+          "count": 45
         },
         {
           "name": "강남구",
@@ -2502,10 +2502,43 @@
         },
         {
           "name": "서대문구",
-          "count": 31
+          "count": 33
         }
       ],
       "deals": [
+        {
+          "district": "서대문구",
+          "dong": "대현동",
+          "apt": "신촌럭키",
+          "area": 83.38,
+          "floor": 12,
+          "amount10k": 140000,
+          "date": "2026-12-24",
+          "buildYear": 1999,
+          "direct": false
+        },
+        {
+          "district": "강서구",
+          "dong": "화곡동",
+          "apt": "우장산아이파크,이편한세상",
+          "area": 59.98,
+          "floor": 12,
+          "amount10k": 143000,
+          "date": "2026-12-21",
+          "buildYear": 2008,
+          "direct": false
+        },
+        {
+          "district": "중구",
+          "dong": "황학동",
+          "apt": "롯데캐슬",
+          "area": 84.97,
+          "floor": 33,
+          "amount10k": 142000,
+          "date": "2026-12-20",
+          "buildYear": 2008,
+          "direct": false
+        },
         {
           "district": "광진구",
           "dong": "자양동",
@@ -2515,6 +2548,17 @@
           "amount10k": 144000,
           "date": "2026-12-19",
           "buildYear": 2003,
+          "direct": false
+        },
+        {
+          "district": "동대문구",
+          "dong": "답십리동",
+          "apt": "두산위브",
+          "area": 59.91,
+          "floor": 12,
+          "amount10k": 140000,
+          "date": "2026-12-19",
+          "buildYear": 2007,
           "direct": false
         },
         {
@@ -2551,6 +2595,17 @@
           "direct": false
         },
         {
+          "district": "강서구",
+          "dong": "내발산동",
+          "apt": "마곡수명산파크1단지",
+          "area": 84.68,
+          "floor": 10,
+          "amount10k": 147500,
+          "date": "2026-12-12",
+          "buildYear": 2007,
+          "direct": false
+        },
+        {
           "district": "노원구",
           "dong": "중계동",
           "apt": "청구3",
@@ -2582,65 +2637,10 @@
           "date": "2026-12-10",
           "buildYear": 2025,
           "direct": false
-        },
-        {
-          "district": "성북구",
-          "dong": "장위동",
-          "apt": "래미안장위퍼스트하이",
-          "area": 84.94,
-          "floor": 10,
-          "amount10k": 146000,
-          "date": "2026-12-10",
-          "buildYear": 2020,
-          "direct": false
-        },
-        {
-          "district": "강서구",
-          "dong": "등촌동",
-          "apt": "등촌동아이파크",
-          "area": 134.99,
-          "floor": 13,
-          "amount10k": 145000,
-          "date": "2026-12-10",
-          "buildYear": 2004,
-          "direct": false
-        },
-        {
-          "district": "강동구",
-          "dong": "상일동",
-          "apt": "고덕리엔파크3단지",
-          "area": 84.87,
-          "floor": 9,
-          "amount10k": 141000,
-          "date": "2026-12-10",
-          "buildYear": 2011,
-          "direct": false
-        },
-        {
-          "district": "서대문구",
-          "dong": "남가좌동",
-          "apt": "DMC에코자이",
-          "area": 59.79,
-          "floor": 9,
-          "amount10k": 140000,
-          "date": "2026-12-10",
-          "buildYear": 2019,
-          "direct": false
-        },
-        {
-          "district": "성동구",
-          "dong": "성수동2가",
-          "apt": "금호타운2차아파트",
-          "area": 84.94,
-          "floor": 9,
-          "amount10k": 145000,
-          "date": "2026-12-09",
-          "buildYear": 1997,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 349,
+        "total": 355,
         "span": {
           "min": {
             "district": "송파구",
@@ -2658,7 +2658,7 @@
           }
         },
         "standard": {
-          "count": 132,
+          "count": 136,
           "min": 80,
           "max": 90,
           "districts": [
@@ -2675,7 +2675,7 @@
               "count": 13
             },
             {
-              "name": "송파구",
+              "name": "서대문구",
               "count": 9
             }
           ],
@@ -2687,30 +2687,41 @@
     {
       "min10k": 150000,
       "max10k": 160000,
-      "count": 267,
+      "count": 277,
       "districts": [
         {
           "name": "강동구",
           "count": 45
         },
         {
+          "name": "동대문구",
+          "count": 42
+        },
+        {
           "name": "영등포구",
           "count": 41
         },
         {
-          "name": "동대문구",
-          "count": 38
-        },
-        {
           "name": "서대문구",
-          "count": 38
+          "count": 40
         },
         {
-          "name": "강서구",
-          "count": 32
+          "name": "동작구",
+          "count": 33
         }
       ],
       "deals": [
+        {
+          "district": "서초구",
+          "dong": "서초동",
+          "apt": "브라운스톤서초(1677-1)",
+          "area": 80.09,
+          "floor": 12,
+          "amount10k": 150000,
+          "date": "2026-12-23",
+          "buildYear": 2006,
+          "direct": true
+        },
         {
           "district": "영등포구",
           "dong": "영등포동7가",
@@ -2723,6 +2734,17 @@
           "direct": false
         },
         {
+          "district": "동대문구",
+          "dong": "용두동",
+          "apt": "래미안 허브리츠",
+          "area": 59.98,
+          "floor": 13,
+          "amount10k": 150000,
+          "date": "2026-12-19",
+          "buildYear": 2011,
+          "direct": false
+        },
+        {
           "district": "서초구",
           "dong": "방배동",
           "apt": "세양아르비채102동",
@@ -2731,6 +2753,17 @@
           "amount10k": 153500,
           "date": "2026-12-18",
           "buildYear": 2006,
+          "direct": false
+        },
+        {
+          "district": "중구",
+          "dong": "신당동",
+          "apt": "남산타운",
+          "area": 59.94,
+          "floor": 7,
+          "amount10k": 158000,
+          "date": "2026-12-17",
+          "buildYear": 2002,
           "direct": false
         },
         {
@@ -2753,6 +2786,17 @@
           "amount10k": 150500,
           "date": "2026-12-17",
           "buildYear": 2000,
+          "direct": false
+        },
+        {
+          "district": "강남구",
+          "dong": "대치동",
+          "apt": "청원",
+          "area": 80.23,
+          "floor": 5,
+          "amount10k": 150000,
+          "date": "2026-12-17",
+          "buildYear": 2005,
           "direct": false
         },
         {
@@ -2798,54 +2842,10 @@
           "date": "2026-12-12",
           "buildYear": 1999,
           "direct": false
-        },
-        {
-          "district": "송파구",
-          "dong": "거여동",
-          "apt": "송파레이크힐",
-          "area": 74.9,
-          "floor": 1,
-          "amount10k": 152000,
-          "date": "2026-12-11",
-          "buildYear": 2021,
-          "direct": false
-        },
-        {
-          "district": "송파구",
-          "dong": "가락동",
-          "apt": "대림",
-          "area": 68.78,
-          "floor": 3,
-          "amount10k": 154000,
-          "date": "2026-12-10",
-          "buildYear": 1988,
-          "direct": false
-        },
-        {
-          "district": "영등포구",
-          "dong": "양평동5가",
-          "apt": "양평한신",
-          "area": 84.87,
-          "floor": 20,
-          "amount10k": 159000,
-          "date": "2026-12-09",
-          "buildYear": 1996,
-          "direct": false
-        },
-        {
-          "district": "성동구",
-          "dong": "행당동",
-          "apt": "행당한진타운",
-          "area": 59.96,
-          "floor": 25,
-          "amount10k": 158000,
-          "date": "2026-12-09",
-          "buildYear": 2000,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 267,
+        "total": 277,
         "span": {
           "min": {
             "district": "송파구",
@@ -2863,13 +2863,13 @@
           }
         },
         "standard": {
-          "count": 109,
+          "count": 113,
           "min": 80,
           "max": 90,
           "districts": [
             {
               "name": "서대문구",
-              "count": 21
+              "count": 22
             },
             {
               "name": "강동구",
@@ -2881,18 +2881,18 @@
             },
             {
               "name": "동작구",
-              "count": 9
+              "count": 10
             }
           ],
-          "districtCount": 19
+          "districtCount": 20
         }
       },
-      "direct": 2
+      "direct": 3
     },
     {
       "min10k": 160000,
       "max10k": 170000,
-      "count": 233,
+      "count": 235,
       "districts": [
         {
           "name": "동작구",
@@ -2916,6 +2916,17 @@
         }
       ],
       "deals": [
+        {
+          "district": "서대문구",
+          "dong": "홍제동",
+          "apt": "홍제역해링턴플레이스",
+          "area": 84.95,
+          "floor": 11,
+          "amount10k": 165000,
+          "date": "2026-12-21",
+          "buildYear": 2024,
+          "direct": false
+        },
         {
           "district": "강서구",
           "dong": "내발산동",
@@ -3027,30 +3038,19 @@
           "direct": false
         },
         {
-          "district": "서대문구",
-          "dong": "북가좌동",
-          "apt": "DMC래미안e편한세상",
-          "area": 84.93,
-          "floor": 23,
-          "amount10k": 165000,
-          "date": "2026-12-06",
-          "buildYear": 2012,
-          "direct": false
-        },
-        {
-          "district": "강남구",
-          "dong": "개포동",
-          "apt": "개포자이프레지던스",
-          "area": 39.95,
-          "floor": 1,
-          "amount10k": 168000,
-          "date": "2026-12-05",
-          "buildYear": 2023,
+          "district": "마포구",
+          "dong": "상암동",
+          "apt": "상암월드컵파크6단지",
+          "area": 104.32,
+          "floor": 10,
+          "amount10k": 169000,
+          "date": "2026-12-08",
+          "buildYear": 2005,
           "direct": false
         }
       ],
       "facts": {
-        "total": 233,
+        "total": 235,
         "span": {
           "min": {
             "district": "송파구",
@@ -3068,7 +3068,7 @@
           }
         },
         "standard": {
-          "count": 95,
+          "count": 96,
           "min": 80,
           "max": 90,
           "districts": [
@@ -3081,11 +3081,11 @@
               "count": 14
             },
             {
-              "name": "동대문구",
-              "count": 10
+              "name": "서대문구",
+              "count": 11
             },
             {
-              "name": "서대문구",
+              "name": "동대문구",
               "count": 10
             }
           ],
@@ -3097,7 +3097,7 @@
     {
       "min10k": 170000,
       "max10k": 180000,
-      "count": 222,
+      "count": 226,
       "districts": [
         {
           "name": "서초구",
@@ -3112,15 +3112,26 @@
           "count": 36
         },
         {
-          "name": "강서구",
-          "count": 27
+          "name": "동작구",
+          "count": 28
         },
         {
-          "name": "동작구",
-          "count": 26
+          "name": "강서구",
+          "count": 27
         }
       ],
       "deals": [
+        {
+          "district": "영등포구",
+          "dong": "신길동",
+          "apt": "신길센트럴아이파크",
+          "area": 84.99,
+          "floor": 4,
+          "amount10k": 178000,
+          "date": "2026-12-19",
+          "buildYear": 2019,
+          "direct": false
+        },
         {
           "district": "중구",
           "dong": "신당동",
@@ -3177,6 +3188,17 @@
           "direct": true
         },
         {
+          "district": "동작구",
+          "dong": "대방동",
+          "apt": "대방1차e-편한세상",
+          "area": 84.32,
+          "floor": 3,
+          "amount10k": 174500,
+          "date": "2026-12-14",
+          "buildYear": 2003,
+          "direct": false
+        },
+        {
           "district": "송파구",
           "dong": "문정동",
           "apt": "문정래미안",
@@ -3186,6 +3208,17 @@
           "date": "2026-12-14",
           "buildYear": 2004,
           "direct": true
+        },
+        {
+          "district": "서대문구",
+          "dong": "북아현동",
+          "apt": "e편한세상신촌3단지",
+          "area": 59.97,
+          "floor": 3,
+          "amount10k": 179500,
+          "date": "2026-12-12",
+          "buildYear": 2018,
+          "direct": false
         },
         {
           "district": "중구",
@@ -3219,43 +3252,10 @@
           "date": "2026-12-11",
           "buildYear": 2008,
           "direct": false
-        },
-        {
-          "district": "강동구",
-          "dong": "암사동",
-          "apt": "프라이어팰리스",
-          "area": 84.98,
-          "floor": 8,
-          "amount10k": 175000,
-          "date": "2026-12-11",
-          "buildYear": 2007,
-          "direct": false
-        },
-        {
-          "district": "서대문구",
-          "dong": "냉천동",
-          "apt": "돈의문센트레빌",
-          "area": 84.99,
-          "floor": 1,
-          "amount10k": 175000,
-          "date": "2026-12-08",
-          "buildYear": 2011,
-          "direct": false
-        },
-        {
-          "district": "동작구",
-          "dong": "흑석동",
-          "apt": "해가든",
-          "area": 114.22,
-          "floor": 16,
-          "amount10k": 175000,
-          "date": "2026-12-07",
-          "buildYear": 2010,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 222,
+        "total": 226,
         "span": {
           "min": {
             "district": "강남구",
@@ -3273,7 +3273,7 @@
           }
         },
         "standard": {
-          "count": 89,
+          "count": 92,
           "min": 80,
           "max": 90,
           "districts": [
@@ -3283,7 +3283,7 @@
             },
             {
               "name": "동작구",
-              "count": 11
+              "count": 12
             },
             {
               "name": "강서구",
@@ -3297,7 +3297,7 @@
           "districtCount": 15
         },
         "directHeavy": {
-          "share": 0.16216216216216217
+          "share": 0.1592920353982301
         }
       },
       "direct": 36
@@ -3305,7 +3305,7 @@
     {
       "min10k": 180000,
       "max10k": 190000,
-      "count": 310,
+      "count": 313,
       "districts": [
         {
           "name": "서초구",
@@ -3385,6 +3385,17 @@
           "direct": true
         },
         {
+          "district": "광진구",
+          "dong": "광장동",
+          "apt": "흥화빌라트",
+          "area": 202.1,
+          "floor": 5,
+          "amount10k": 188000,
+          "date": "2026-12-11",
+          "buildYear": 1998,
+          "direct": false
+        },
+        {
           "district": "성동구",
           "dong": "옥수동",
           "apt": "극동",
@@ -3449,21 +3460,10 @@
           "date": "2026-12-05",
           "buildYear": 2007,
           "direct": false
-        },
-        {
-          "district": "강동구",
-          "dong": "명일동",
-          "apt": "래미안솔베뉴",
-          "area": 59.11,
-          "floor": 27,
-          "amount10k": 187000,
-          "date": "2026-12-04",
-          "buildYear": 2019,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 310,
+        "total": 313,
         "span": {
           "min": {
             "district": "송파구",
@@ -3473,15 +3473,15 @@
             "amount10k": 185000
           },
           "max": {
-            "district": "구로구",
-            "dong": "신도림동",
-            "apt": "동아3",
-            "area": 164.82,
-            "amount10k": 180000
+            "district": "광진구",
+            "dong": "광장동",
+            "apt": "흥화빌라트",
+            "area": 202.1,
+            "amount10k": 188000
           }
         },
         "standard": {
-          "count": 71,
+          "count": 73,
           "min": 80,
           "max": 90,
           "districts": [
@@ -3505,10 +3505,10 @@
           "districtCount": 13
         },
         "largeHeavy": {
-          "share": 0.6064516129032258
+          "share": 0.6038338658146964
         },
         "directHeavy": {
-          "share": 0.5193548387096775
+          "share": 0.5143769968051118
         }
       },
       "direct": 161
@@ -3516,7 +3516,7 @@
     {
       "min10k": 190000,
       "max10k": 200000,
-      "count": 150,
+      "count": 151,
       "districts": [
         {
           "name": "송파구",
@@ -3524,7 +3524,7 @@
         },
         {
           "name": "서초구",
-          "count": 24
+          "count": 26
         },
         {
           "name": "강동구",
@@ -3618,6 +3618,17 @@
           "direct": false
         },
         {
+          "district": "서초구",
+          "dong": "우면동",
+          "apt": "서초네이처힐4단지",
+          "area": 84.61,
+          "floor": 7,
+          "amount10k": 198000,
+          "date": "2026-12-04",
+          "buildYear": 2011,
+          "direct": false
+        },
+        {
           "district": "송파구",
           "dong": "장지동",
           "apt": "송파파인타운6단지",
@@ -3660,21 +3671,10 @@
           "date": "2026-12-01",
           "buildYear": 2007,
           "direct": false
-        },
-        {
-          "district": "성북구",
-          "dong": "길음동",
-          "apt": "롯데캐슬클라시아",
-          "area": 84.98,
-          "floor": 29,
-          "amount10k": 199000,
-          "date": "2026-11-28",
-          "buildYear": 2022,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 150,
+        "total": 151,
         "span": {
           "min": {
             "district": "송파구",
@@ -3692,7 +3692,7 @@
           }
         },
         "standard": {
-          "count": 61,
+          "count": 62,
           "min": 80,
           "max": 90,
           "districts": [
@@ -3721,7 +3721,7 @@
     {
       "min10k": 200000,
       "max10k": 210000,
-      "count": 116,
+      "count": 121,
       "districts": [
         {
           "name": "송파구",
@@ -3729,11 +3729,11 @@
         },
         {
           "name": "강동구",
-          "count": 23
+          "count": 27
         },
         {
           "name": "강남구",
-          "count": 20
+          "count": 22
         },
         {
           "name": "서초구",
@@ -3779,6 +3779,28 @@
           "direct": false
         },
         {
+          "district": "강동구",
+          "dong": "상일동",
+          "apt": "고덕자이",
+          "area": 84.45,
+          "floor": 26,
+          "amount10k": 204500,
+          "date": "2026-12-18",
+          "buildYear": 2021,
+          "direct": false
+        },
+        {
+          "district": "강남구",
+          "dong": "세곡동",
+          "apt": "강남엘에이치1단지",
+          "area": 84.84,
+          "floor": 13,
+          "amount10k": 200000,
+          "date": "2026-12-17",
+          "buildYear": 2013,
+          "direct": false
+        },
+        {
           "district": "송파구",
           "dong": "문정동",
           "apt": "문정가락현대1차",
@@ -3798,6 +3820,17 @@
           "amount10k": 208000,
           "date": "2026-12-15",
           "buildYear": 1989,
+          "direct": false
+        },
+        {
+          "district": "동작구",
+          "dong": "대방동",
+          "apt": "대림아파트",
+          "area": 134.25,
+          "floor": 1,
+          "amount10k": 202000,
+          "date": "2026-12-14",
+          "buildYear": 1993,
           "direct": false
         },
         {
@@ -3843,43 +3876,10 @@
           "date": "2026-12-09",
           "buildYear": 2024,
           "direct": false
-        },
-        {
-          "district": "동작구",
-          "dong": "상도동",
-          "apt": "두산위브트레지움2차",
-          "area": 84.86,
-          "floor": 14,
-          "amount10k": 201000,
-          "date": "2026-12-08",
-          "buildYear": 2016,
-          "direct": false
-        },
-        {
-          "district": "서초구",
-          "dong": "내곡동",
-          "apt": "서초더샵포레",
-          "area": 101.95,
-          "floor": 7,
-          "amount10k": 209000,
-          "date": "2026-12-05",
-          "buildYear": 2014,
-          "direct": false
-        },
-        {
-          "district": "송파구",
-          "dong": "방이동",
-          "apt": "리치빌(177-2)",
-          "area": 176.37,
-          "floor": 11,
-          "amount10k": 200000,
-          "date": "2026-11-30",
-          "buildYear": 2004,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 116,
+        "total": 121,
         "span": {
           "min": {
             "district": "송파구",
@@ -3897,13 +3897,13 @@
           }
         },
         "standard": {
-          "count": 58,
+          "count": 61,
           "min": 80,
           "max": 90,
           "districts": [
             {
               "name": "강동구",
-              "count": 11
+              "count": 13
             },
             {
               "name": "서초구",
@@ -3921,12 +3921,12 @@
           "districtCount": 13
         }
       },
-      "direct": 3
+      "direct": 4
     },
     {
       "min10k": 210000,
       "max10k": 220000,
-      "count": 91,
+      "count": 94,
       "districts": [
         {
           "name": "송파구",
@@ -3934,7 +3934,7 @@
         },
         {
           "name": "강동구",
-          "count": 20
+          "count": 22
         },
         {
           "name": "마포구",
@@ -3945,7 +3945,7 @@
           "count": 12
         },
         {
-          "name": "성동구",
+          "name": "동작구",
           "count": 11
         }
       ],
@@ -3995,6 +3995,17 @@
           "direct": false
         },
         {
+          "district": "서초구",
+          "dong": "잠원동",
+          "apt": "신반포16",
+          "area": 52.26,
+          "floor": 8,
+          "amount10k": 216460,
+          "date": "2026-12-07",
+          "buildYear": 1983,
+          "direct": true
+        },
+        {
           "district": "마포구",
           "dong": "현석동",
           "apt": "강변힐스테이트",
@@ -4028,6 +4039,17 @@
           "direct": false
         },
         {
+          "district": "동작구",
+          "dong": "흑석동",
+          "apt": "한강현대",
+          "area": 66.22,
+          "floor": 11,
+          "amount10k": 210000,
+          "date": "2026-12-05",
+          "buildYear": 1988,
+          "direct": false
+        },
+        {
           "district": "송파구",
           "dong": "문정동",
           "apt": "문정래미안",
@@ -4039,24 +4061,13 @@
           "direct": false
         },
         {
-          "district": "서초구",
-          "dong": "잠원동",
-          "apt": "신반포16",
-          "area": 52.26,
-          "floor": 8,
-          "amount10k": 216460,
-          "date": "2026-12-04",
-          "buildYear": 1983,
-          "direct": true
-        },
-        {
           "district": "강동구",
           "dong": "고덕동",
           "apt": "래미안힐스테이트고덕",
-          "area": 84.88,
-          "floor": 24,
+          "area": 84.9,
+          "floor": 10,
           "amount10k": 210000,
-          "date": "2026-11-28",
+          "date": "2026-12-03",
           "buildYear": 2016,
           "direct": false
         },
@@ -4070,21 +4081,10 @@
           "date": "2026-11-27",
           "buildYear": 1984,
           "direct": false
-        },
-        {
-          "district": "용산구",
-          "dong": "이촌동",
-          "apt": "북한강(성원)",
-          "area": 59.55,
-          "floor": 21,
-          "amount10k": 210000,
-          "date": "2026-11-26",
-          "buildYear": 2001,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 91,
+        "total": 94,
         "span": {
           "min": {
             "district": "강남구",
@@ -4102,7 +4102,7 @@
           }
         },
         "standard": {
-          "count": 48,
+          "count": 50,
           "min": 80,
           "max": 90,
           "districts": [
@@ -4112,7 +4112,7 @@
             },
             {
               "name": "강동구",
-              "count": 8
+              "count": 9
             },
             {
               "name": "양천구",
@@ -4336,7 +4336,7 @@
     {
       "min10k": 230000,
       "max10k": 240000,
-      "count": 85,
+      "count": 88,
       "districts": [
         {
           "name": "강동구",
@@ -4351,15 +4351,37 @@
           "count": 16
         },
         {
-          "name": "송파구",
-          "count": 14
+          "name": "양천구",
+          "count": 16
         },
         {
-          "name": "양천구",
-          "count": 14
+          "name": "용산구",
+          "count": 16
         }
       ],
       "deals": [
+        {
+          "district": "용산구",
+          "dong": "이촌동",
+          "apt": "강촌",
+          "area": 59.12,
+          "floor": 20,
+          "amount10k": 238500,
+          "date": "2026-12-21",
+          "buildYear": 1998,
+          "direct": false
+        },
+        {
+          "district": "양천구",
+          "dong": "목동",
+          "apt": "목동신시가지3",
+          "area": 64.98,
+          "floor": 5,
+          "amount10k": 235000,
+          "date": "2026-12-19",
+          "buildYear": 1986,
+          "direct": false
+        },
         {
           "district": "영등포구",
           "dong": "당산동5가",
@@ -4469,32 +4491,10 @@
           "date": "2026-11-25",
           "buildYear": 1998,
           "direct": false
-        },
-        {
-          "district": "서초구",
-          "dong": "방배동",
-          "apt": "방배우성",
-          "area": 84.95,
-          "floor": 7,
-          "amount10k": 230000,
-          "date": "2026-11-25",
-          "buildYear": 1991,
-          "direct": false
-        },
-        {
-          "district": "서초구",
-          "dong": "신원동",
-          "apt": "서초포레스타5단지",
-          "area": 101.35,
-          "floor": 13,
-          "amount10k": 234000,
-          "date": "2026-11-24",
-          "buildYear": 2014,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 85,
+        "total": 88,
         "span": {
           "min": {
             "district": "양천구",
@@ -4512,7 +4512,7 @@
           }
         },
         "standard": {
-          "count": 25,
+          "count": 26,
           "min": 80,
           "max": 90
         }
@@ -4522,7 +4522,7 @@
     {
       "min10k": 240000,
       "max10k": 250000,
-      "count": 60,
+      "count": 61,
       "districts": [
         {
           "name": "송파구",
@@ -4533,15 +4533,15 @@
           "count": 13
         },
         {
+          "name": "강남구",
+          "count": 10
+        },
+        {
           "name": "양천구",
           "count": 10
         },
         {
           "name": "마포구",
-          "count": 9
-        },
-        {
-          "name": "용산구",
           "count": 9
         }
       ],
@@ -4566,6 +4566,17 @@
           "amount10k": 249500,
           "date": "2026-12-12",
           "buildYear": 2019,
+          "direct": false
+        },
+        {
+          "district": "강남구",
+          "dong": "일원동",
+          "apt": "푸른마을아파트101동~111동",
+          "area": 84.93,
+          "floor": 11,
+          "amount10k": 245000,
+          "date": "2026-12-12",
+          "buildYear": 1994,
           "direct": false
         },
         {
@@ -4666,21 +4677,10 @@
           "date": "2026-11-21",
           "buildYear": 1987,
           "direct": false
-        },
-        {
-          "district": "강동구",
-          "dong": "명일동",
-          "apt": "신동아",
-          "area": 127.33,
-          "floor": 10,
-          "amount10k": 245000,
-          "date": "2026-11-21",
-          "buildYear": 1986,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 60,
+        "total": 61,
         "span": {
           "min": {
             "district": "성동구",
@@ -4698,7 +4698,7 @@
           }
         },
         "standard": {
-          "count": 24,
+          "count": 25,
           "min": 80,
           "max": 90
         }
@@ -4708,7 +4708,7 @@
     {
       "min10k": 250000,
       "max10k": 260000,
-      "count": 58,
+      "count": 60,
       "districts": [
         {
           "name": "송파구",
@@ -4716,7 +4716,7 @@
         },
         {
           "name": "강남구",
-          "count": 12
+          "count": 14
         },
         {
           "name": "마포구",
@@ -4741,6 +4741,28 @@
           "amount10k": 250000,
           "date": "2026-12-08",
           "buildYear": 1998,
+          "direct": false
+        },
+        {
+          "district": "강남구",
+          "dong": "일원동",
+          "apt": "푸른마을아파트101동~111동",
+          "area": 84.93,
+          "floor": 5,
+          "amount10k": 250000,
+          "date": "2026-12-04",
+          "buildYear": 1994,
+          "direct": false
+        },
+        {
+          "district": "양천구",
+          "dong": "목동",
+          "apt": "목동신시가지7",
+          "area": 59.39,
+          "floor": 1,
+          "amount10k": 255000,
+          "date": "2026-12-03",
+          "buildYear": 1986,
           "direct": false
         },
         {
@@ -4841,32 +4863,10 @@
           "date": "2026-11-21",
           "buildYear": 2022,
           "direct": false
-        },
-        {
-          "district": "마포구",
-          "dong": "아현동",
-          "apt": "마포래미안푸르지오1단지",
-          "area": 84.89,
-          "floor": 10,
-          "amount10k": 250000,
-          "date": "2026-11-18",
-          "buildYear": 2014,
-          "direct": false
-        },
-        {
-          "district": "강남구",
-          "dong": "역삼동",
-          "apt": "e-편한세상",
-          "area": 59.61,
-          "floor": 1,
-          "amount10k": 250000,
-          "date": "2026-11-16",
-          "buildYear": 2005,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 58,
+        "total": 60,
         "span": {
           "min": {
             "district": "강남구",
@@ -4884,7 +4884,7 @@
           }
         },
         "standard": {
-          "count": 32,
+          "count": 33,
           "min": 80,
           "max": 90,
           "districts": [
@@ -4893,16 +4893,16 @@
               "count": 12
             },
             {
+              "name": "강남구",
+              "count": 5
+            },
+            {
               "name": "마포구",
               "count": 5
             },
             {
               "name": "성동구",
               "count": 5
-            },
-            {
-              "name": "강남구",
-              "count": 4
             }
           ],
           "districtCount": 7
@@ -4913,7 +4913,7 @@
     {
       "min10k": 260000,
       "max10k": 270000,
-      "count": 43,
+      "count": 44,
       "districts": [
         {
           "name": "강남구",
@@ -4928,15 +4928,26 @@
           "count": 5
         },
         {
-          "name": "동작구",
+          "name": "강동구",
           "count": 4
         },
         {
-          "name": "용산구",
+          "name": "동작구",
           "count": 4
         }
       ],
       "deals": [
+        {
+          "district": "강동구",
+          "dong": "둔촌동",
+          "apt": "올림픽파크포레온",
+          "area": 84.98,
+          "floor": 20,
+          "amount10k": 267500,
+          "date": "2026-12-23",
+          "buildYear": 2024,
+          "direct": false
+        },
         {
           "district": "강남구",
           "dong": "역삼동",
@@ -4991,17 +5002,6 @@
           "date": "2026-11-30",
           "buildYear": 1988,
           "direct": false
-        },
-        {
-          "district": "강동구",
-          "dong": "둔촌동",
-          "apt": "올림픽파크포레온",
-          "area": 84.99,
-          "floor": 33,
-          "amount10k": 263599,
-          "date": "2026-11-25",
-          "buildYear": 2024,
-          "direct": true
         },
         {
           "district": "서초구",
@@ -5071,7 +5071,7 @@
         }
       ],
       "facts": {
-        "total": 43,
+        "total": 44,
         "span": {
           "min": {
             "district": "강남구",
@@ -5089,7 +5089,7 @@
           }
         },
         "standard": {
-          "count": 13,
+          "count": 14,
           "min": 80,
           "max": 90
         }
@@ -5099,7 +5099,7 @@
     {
       "min10k": 270000,
       "max10k": 280000,
-      "count": 40,
+      "count": 41,
       "districts": [
         {
           "name": "송파구",
@@ -5179,6 +5179,17 @@
           "direct": false
         },
         {
+          "district": "종로구",
+          "dong": "홍파동",
+          "apt": "경희궁자이(2단지)",
+          "area": 84.84,
+          "floor": 7,
+          "amount10k": 277500,
+          "date": "2026-11-21",
+          "buildYear": 2017,
+          "direct": false
+        },
+        {
           "district": "강동구",
           "dong": "둔촌동",
           "apt": "올림픽파크포레온",
@@ -5243,21 +5254,10 @@
           "date": "2026-11-06",
           "buildYear": 1998,
           "direct": false
-        },
-        {
-          "district": "종로구",
-          "dong": "홍파동",
-          "apt": "경희궁자이(2단지)",
-          "area": 84.61,
-          "floor": 21,
-          "amount10k": 275000,
-          "date": "2026-11-02",
-          "buildYear": 2017,
-          "direct": false
         }
       ],
       "facts": {
-        "total": 40,
+        "total": 41,
         "span": {
           "min": {
             "district": "강남구",
@@ -5275,7 +5275,7 @@
           }
         },
         "standard": {
-          "count": 18,
+          "count": 19,
           "min": 80,
           "max": 90
         }
@@ -5657,11 +5657,11 @@
     {
       "min10k": 300000,
       "max10k": null,
-      "count": 415,
+      "count": 417,
       "districts": [
         {
           "name": "강남구",
-          "count": 260
+          "count": 262
         },
         {
           "name": "송파구",
@@ -5673,7 +5673,7 @@
         },
         {
           "name": "용산구",
-          "count": 43
+          "count": 45
         },
         {
           "name": "영등포구",
@@ -5815,7 +5815,7 @@
         }
       ],
       "facts": {
-        "total": 415,
+        "total": 417,
         "span": {
           "min": {
             "district": "강남구",
@@ -5857,10 +5857,10 @@
           "districtCount": 6
         },
         "largeHeavy": {
-          "share": 0.4674698795180723
+          "share": 0.4676258992805755
         },
         "old": {
-          "share": 0.4602409638554217,
+          "share": 0.460431654676259,
           "years": 30
         }
       },
