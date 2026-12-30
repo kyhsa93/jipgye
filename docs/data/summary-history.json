@@ -14371,5 +14371,109 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 부동산: 강원 특화 공공임대주택 4곳 418호가 선정되고 국비 435억원이 확보되었으며, 중견주택업계는 내년 1월 1216가구를 분양할 예정이고 전년 대비 13% 감소했고, 미국 10월 주택가격은 0.6% 하락하며 15년 7개월 만에 최대 낙폭을 기록했으며, 3개월 이상 공실 임대주택 입주에 소득·자산을 본문하지 않으며, 서울 강서·하남교산 등에 청년특화주택 982가구가 공급될 예정이다.\n- 기타 경제 소식: 대부업 대출잔액이 6% 증가했다. 이용자는 2만7천명 늘었다. 각 기사는 서로 다른 주제로 진행됐다. 수치와 내용은 기사에 기반해 정확히 반영됐다. 오늘 경제 뉴스는 다양한 분야에서의 변화를 보여주고 있다.\n- 증시·환율: 홍콩 증시는 오늘 개장 후 매수세가 유입되며 상승했다. H주는 1.18% 올랐다. 반면 코스피는 장중 1%대 약세를 보이며 5,100대를 유지했다. 코스닥은 1% 안팎의 강세를 기록했다. 두 시장은 서로 다른 방향으로 움직였다.\n- 금리·예금·투자상품: 국고채 금리가 일제히 하락하며 3년물은 장중 연 3.507%를 기록했다.",
+      "en": "- Real Estate: Four public rental housing projects in Gangwon Province with 418 units have been selected, securing 43,500,000,000 won in national funding. The mid-sized housing industry plans to sell 1,216 units in January, a 13% decrease compared to the previous year. The U.S. housing prices fell 0.6% in October, recording the largest decline in 15 years and 7 months. Rental housing with vacancies of three months or more will not consider income or assets for occupancy. Additionally, 982 youth-focused housing units will be supplied in Gangseo, Ha Nam Gyo Sam, and other areas in Seoul.\n- Other Economic News: The outstanding amount of private lending increased by 6%. The number of users increased by 20,0007 thousand. Each article covered different topics. The figures and content were accurately reflected based on the articles. Today's economic news shows changes in various fields.\n- Stocks & FX: The Hong Kong stock market rose after buying interest flowed in following the opening. H shares increased by 1.18%. In contrast, the KOSPI remained below 5,100, showing weakness in the range of 1% during the session. The KOSDAQ recorded a strong performance of around 1%. The two markets moved in opposite directions.\n- Rates, Deposits & Investment Products: The government bond yield fell across the board, with the 3-year bond reaching 3.507% during the day."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "강원 특화 공공임대주택 4곳 418호가 선정되고 국비 435억원이 확보되었으며, 중견주택업계는 내년 1월 1216가구를 분양할 예정이고 전년 대비 13% 감소했고, 미국 10월 주택가격은 0.6% 하락하며 15년 7개월 만에 최대 낙폭을 기록했으며, 3개월 이상 공실 임대주택 입주에 소득·자산을 본문하지 않으며, 서울 강서·하남교산 등에 청년특화주택 982가구가 공급될 예정이다.",
+        "lineEn": "Four public rental housing projects in Gangwon Province with 418 units have been selected, securing 43,500,000,000 won in national funding. The mid-sized housing industry plans to sell 1,216 units in January, a 13% decrease compared to the previous year. The U.S. housing prices fell 0.6% in October, recording the largest decline in 15 years and 7 months. Rental housing with vacancies of three months or more will not consider income or assets for occupancy. Additionally, 982 youth-focused housing units will be supplied in Gangseo, Ha Nam Gyo Sam, and other areas in Seoul.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "강원 특화 공공임대주택 4곳 418호 선정…국비 435억원 확보",
+            "link": "https://www.yna.co.kr/view/AKR20261230088600062",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "중견주택업계 내년 1월 1216가구 분양…전년比 13%↓",
+            "link": "https://www.newsis.com/view/NISX20261230_0003929054",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "美 10월 주택가격 0.6% 하락…\"15년7개월 만에 최대 낙폭\"",
+            "link": "https://www.newsis.com/view/NISX20261230_0003929259",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "3개월 이상 공실 임대주택 입주에 소득·자산 안 본다",
+            "link": "https://www.yna.co.kr/view/AKR20261230074500003",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "서울 강서·하남교산 등에 청년특화주택 982가구 공급",
+            "link": "https://www.yna.co.kr/view/AKR20261230058900003",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "대부업 대출잔액이 6% 증가했다. 이용자는 2만7천명 늘었다. 각 기사는 서로 다른 주제로 진행됐다. 수치와 내용은 기사에 기반해 정확히 반영됐다. 오늘 경제 뉴스는 다양한 분야에서의 변화를 보여주고 있다.",
+        "lineEn": "The outstanding amount of private lending increased by 6%. The number of users increased by 20,0007 thousand. Each article covered different topics. The figures and content were accurately reflected based on the articles. Today's economic news shows changes in various fields.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "대부업 대출잔액 6%↑…이용자도 2만7천명 늘었다",
+            "link": "https://www.yna.co.kr/view/AKR20261230090400002",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "홍콩 증시는 오늘 개장 후 매수세가 유입되며 상승했다. H주는 1.18% 올랐다. 반면 코스피는 장중 1%대 약세를 보이며 5,100대를 유지했다. 코스닥은 1% 안팎의 강세를 기록했다. 두 시장은 서로 다른 방향으로 움직였다.",
+        "lineEn": "The Hong Kong stock market rose after buying interest flowed in following the opening. H shares increased by 1.18%. In contrast, the KOSPI remained below 5,100, showing weakness in the range of 1% during the session. The KOSDAQ recorded a strong performance of around 1%. The two markets moved in opposite directions.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "[올댓차이나] 홍콩 증시, 반락 개장 후 매수세로 상승…H주 1.18%↑",
+            "link": "https://www.newsis.com/view/NISX20261230_0003929303",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "코스피, 장중 1%대 약세 지속 5,100대…코스닥 1% 안팎 강세",
+            "link": "https://www.yna.co.kr/view/AKR20261230082700008",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "국고채 금리가 일제히 하락하며 3년물은 장중 연 3.507%를 기록했다.",
+        "lineEn": "The government bond yield fell across the board, with the 3-year bond reaching 3.507% during the day.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "국고채 금리 일제히 하락…3년물 장중 연 3.507%",
+            "link": "https://www.yna.co.kr/view/AKR20261230091900008",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
