@@ -1,67 +1,67 @@
 {
-  "updatedAt": "2026-12-31T03:51:28.418Z",
+  "updatedAt": "2027-01-01T03:47:44.854Z",
   "periods": {
     "base": [
-      "202508",
       "202509",
-      "202510"
+      "202510",
+      "202511"
     ],
     "recent": [
-      "202608",
       "202609",
-      "202610"
+      "202610",
+      "202611"
     ],
     "months": 12
   },
   "minCells": 30,
   "ageRefYear": 2025,
-  "cells": 3246,
+  "cells": 3168,
   "noBuildYear": 0,
   "price": [
     {
       "key": "upTo6",
       "ko": "6억 이하",
       "en": "up to ₩600M",
-      "cells": 663,
+      "cells": 656,
       "change": 15.5,
-      "low": 13.8,
-      "high": 17.4
+      "low": 14.2,
+      "high": 17.7
     },
     {
       "key": "upTo9",
       "ko": "6억~9억",
       "en": "₩600–900M",
-      "cells": 933,
-      "change": 21.5,
-      "low": 20.3,
-      "high": 22.2
+      "cells": 855,
+      "change": 23.2,
+      "low": 22.1,
+      "high": 23.9
     },
     {
       "key": "upTo15",
       "ko": "9억~15억",
       "en": "₩0.9–1.5B",
-      "cells": 979,
-      "change": 21.8,
-      "low": 21.2,
-      "high": 22.6
+      "cells": 950,
+      "change": 21.4,
+      "low": 20.8,
+      "high": 22
     },
     {
       "key": "upTo25",
       "ko": "15억~25억",
       "en": "₩1.5–2.5B",
-      "cells": 486,
-      "change": 12.2,
-      "low": 11.8,
-      "high": 12.9
+      "cells": 500,
+      "change": 11.1,
+      "low": 10.6,
+      "high": 11.9
     },
     {
       "key": "over25",
       "ko": "25억 초과",
       "en": "above ₩2.5B",
-      "cells": 185,
-      "change": -1.1,
-      "low": -1.8,
-      "high": -0.4
+      "cells": 207,
+      "change": -4,
+      "low": -5,
+      "high": -2.9
     }
   ],
   "age": [
@@ -69,28 +69,28 @@
       "key": "under10",
       "ko": "10년 미만",
       "en": "under 10 years",
-      "cells": 513,
-      "change": 15.1,
-      "low": 14.2,
-      "high": 16.6
+      "cells": 510,
+      "change": 14.3,
+      "low": 13.4,
+      "high": 15.1
     },
     {
       "key": "y10to29",
       "ko": "10~29년",
       "en": "10–29 years",
-      "cells": 1847,
-      "change": 18,
-      "low": 17.3,
-      "high": 18.4
+      "cells": 1806,
+      "change": 17.6,
+      "low": 16.9,
+      "high": 18.3
     },
     {
       "key": "over30",
       "ko": "30년 이상",
       "en": "30 years or more",
-      "cells": 886,
-      "change": 20.6,
-      "low": 19.6,
-      "high": 22
+      "cells": 852,
+      "change": 21,
+      "low": 19.1,
+      "high": 22.2
     }
   ],
   "area": [
@@ -98,37 +98,37 @@
       "key": "upTo60",
       "ko": "60㎡ 이하",
       "en": "up to 60㎡",
-      "cells": 1340,
-      "change": 21.6,
-      "low": 20.7,
-      "high": 22.5
+      "cells": 1326,
+      "change": 21.9,
+      "low": 21.2,
+      "high": 22.8
     },
     {
       "key": "a60to85",
       "ko": "60~85㎡",
       "en": "60–85㎡",
-      "cells": 1450,
-      "change": 16.8,
-      "low": 16.1,
-      "high": 17.3
+      "cells": 1409,
+      "change": 16.5,
+      "low": 15.8,
+      "high": 17
     },
     {
       "key": "a85to135",
       "ko": "85~135㎡",
       "en": "85–135㎡",
-      "cells": 383,
-      "change": 13.2,
-      "low": 12,
-      "high": 14.1
+      "cells": 353,
+      "change": 13.1,
+      "low": 11.8,
+      "high": 14.2
     },
     {
       "key": "over135",
       "ko": "135㎡ 초과",
       "en": "over 135㎡",
-      "cells": 73,
-      "change": 5.3,
-      "low": 1.8,
-      "high": 7.9
+      "cells": 80,
+      "change": 3.2,
+      "low": 0,
+      "high": 5.6
     }
   ],
   "pairs": {
@@ -137,7 +137,7 @@
       "upTo6-upTo15": true,
       "upTo6-upTo25": true,
       "upTo6-over25": true,
-      "upTo9-upTo15": false,
+      "upTo9-upTo15": true,
       "upTo9-upTo25": true,
       "upTo9-over25": true,
       "upTo15-upTo25": true,
@@ -158,29 +158,29 @@
     ],
     "rows": {
       "upTo6": [
-        46,
-        292,
-        325
+        53,
+        297,
+        306
       ],
       "upTo9": [
-        72,
-        632,
-        229
+        60,
+        582,
+        213
       ],
       "upTo15": [
-        205,
-        614,
-        160
+        210,
+        585,
+        155
       ],
       "upTo25": [
-        153,
-        235,
-        98
+        149,
+        259,
+        92
       ],
       "over25": [
-        37,
-        74,
-        74
+        38,
+        83,
+        86
       ]
     }
   }
