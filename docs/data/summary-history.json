@@ -14589,5 +14589,124 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 기타 경제 소식: 박홍근은 민생 문제에 대한 관심이 없으면 경제 성장과 계엄 청산의 의미가 없다고 밝혔다. 오늘 경제 관련 뉴스는 각각 다른 주제로 구성되었다. 각 기사는 제목과 함께 본문 일부가 제공되었다. 오늘의 소식들은 서로 다른 내용을 담고 있다. 기사들은 특정 인물이나 사건에 초점을 맞추고 있다.\n- 부동산: 부동산 시장에서 배리어프리 기능이 강화되며 아파트에 대한 관심이 증가하고 있다. 구로구 온수힐스테이트 59.96㎡ 아파트가 8억 2천만원에 최근 3년 신고가를 기록했다. 강서구 염창동 삼성한마음 84.87㎡ 아파트는 12억 3천만원에 최근 3년 신고가를 기록했다. 강동구 천호롯데아파트 59.99㎡ 아파트는 7억 6500만원에 최근 3년 신고가를 기록했다. 동작구 힐스테이트 상도 센트럴파크 118㎡ 아파트는 22억 1천만원에 최근 3년 신고가를 기록했다.\n- 증시·환율: 증시·환율: 2026년 뉴욕증시는 산타 슬럼프?…마지막 날도 4일째 하락 마감, [속보] 뉴욕증시, 2026 마지막 거래일 하락 마감…나스닥 0.96%↓, [5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\" +1\n- 금리·예금·투자상품: 롤러코스피에 증권사 실적도 '출렁'하며 올해도 순익 24% 급감 전망이고, 5대 금융회장은 \"금리 1∼2차례 더 오를듯…환율 1,300원대\"라고 전망했다.",
+      "en": "- Other Economic News: Park Hong-geun stated that if there is no concern for people's livelihood issues, the meaning of economic growth and the abolition of martial law is nonexistent. Today's economic-related news is composed of different topics. Each article provides a portion of the text along with its title. Today's news contains different contents. The articles focus on specific individuals or events.\n- Real Estate: In the real estate market, there is increasing interest in apartments with enhanced barrier-free features. In Guro District, the Onsu Hills State apartment of 59.96㎡ was recently recorded at a new high price of 820,000,000 won over the past three years. In Yangchung-dong, Gangseo District, the Samsung Hanmaum apartment of 84.87㎡ was recently recorded at a new high price of 1,230,000,000 won over the past three years. In Cheonho Lotte Apartment, Gangdong District, the 59.99㎡ apartment was recently recorded at a new high price of 765,000,000 won over the past three years. In Sangdo Central Park, Dongjak District, the Hills State apartment of 118㎡ was recently recorded at a new high price of 2,210,000,000 won over the past three years.\n- Stocks & FX: Stocks & FX: 2026년 뉴욕증시는 산타 슬럼프?…마지막 날도 4일째 하락 마감, [속보] 뉴욕증시, 2026 마지막 거래일 하락 마감…나스닥 0.96%↓, [5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\" +1\n- Rates, Deposits & Investment Products: Roller Coaster Kospi sees securities firms' performance also fluctuating, with expectations of a sharp 24% drop in net profit this year as well, and the five major financial chairmen forecasted that interest rates will rise one or two more times... exchange rate to 1,300 won."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "박홍근은 민생 문제에 대한 관심이 없으면 경제 성장과 계엄 청산의 의미가 없다고 밝혔다. 오늘 경제 관련 뉴스는 각각 다른 주제로 구성되었다. 각 기사는 제목과 함께 본문 일부가 제공되었다. 오늘의 소식들은 서로 다른 내용을 담고 있다. 기사들은 특정 인물이나 사건에 초점을 맞추고 있다.",
+        "lineEn": "Park Hong-geun stated that if there is no concern for people's livelihood issues, the meaning of economic growth and the abolition of martial law is nonexistent. Today's economic-related news is composed of different topics. Each article provides a portion of the text along with its title. Today's news contains different contents. The articles focus on specific individuals or events.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "박홍근 \"민생 살피지 않으면 경제 성장도 계엄 청산도 의미 없어\"",
+            "link": "https://www.newsis.com/view/NISX20270101_0003932249",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "부동산 시장에서 배리어프리 기능이 강화되며 아파트에 대한 관심이 증가하고 있다. 구로구 온수힐스테이트 59.96㎡ 아파트가 8억 2천만원에 최근 3년 신고가를 기록했다. 강서구 염창동 삼성한마음 84.87㎡ 아파트는 12억 3천만원에 최근 3년 신고가를 기록했다. 강동구 천호롯데아파트 59.99㎡ 아파트는 7억 6500만원에 최근 3년 신고가를 기록했다. 동작구 힐스테이트 상도 센트럴파크 118㎡ 아파트는 22억 1천만원에 최근 3년 신고가를 기록했다.",
+        "lineEn": "In the real estate market, there is increasing interest in apartments with enhanced barrier-free features. In Guro District, the Onsu Hills State apartment of 59.96㎡ was recently recorded at a new high price of 820,000,000 won over the past three years. In Yangchung-dong, Gangseo District, the Samsung Hanmaum apartment of 84.87㎡ was recently recorded at a new high price of 1,230,000,000 won over the past three years. In Cheonho Lotte Apartment, Gangdong District, the 59.99㎡ apartment was recently recorded at a new high price of 765,000,000 won over the past three years. In Sangdo Central Park, Dongjak District, the Hills State apartment of 118㎡ was recently recorded at a new high price of 2,210,000,000 won over the past three years.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "문턱은 낮추고 안내는 쉽게…아파트에 부는 배리어프리 바람[출동!인턴]",
+            "link": "https://www.newsis.com/view/NISX20261229_0003927477",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "구로구 온수힐스테이트 59.96㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12247658",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "강서구 염창동 삼성한마음 84.87㎡ 12억 3천만원… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12247657",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12247660",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "동작구 힐스테이트 상도 센트럴파크 118㎡ 22억 1천만원… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12247659",
+            "source": "매일경제 부동산"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "증시·환율: 2026년 뉴욕증시는 산타 슬럼프?…마지막 날도 4일째 하락 마감, [속보] 뉴욕증시, 2026 마지막 거래일 하락 마감…나스닥 0.96%↓, [5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\" +1",
+        "lineEn": "Stocks & FX: 2026년 뉴욕증시는 산타 슬럼프?…마지막 날도 4일째 하락 마감, [속보] 뉴욕증시, 2026 마지막 거래일 하락 마감…나스닥 0.96%↓, [5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\" +1",
+        "isFallback": true,
+        "fallbackReason": "unverified-number",
+        "degraded": false,
+        "items": [
+          {
+            "title": "2026년 뉴욕증시는 산타 슬럼프?…마지막 날도 4일째 하락 마감",
+            "link": "https://www.newsis.com/view/NISX20270101_0003932072",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[속보] 뉴욕증시, 2026 마지막 거래일 하락 마감…나스닥 0.96%↓",
+            "link": "https://www.newsis.com/view/NISX20270101_0003932070",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "[5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\"",
+            "link": "https://www.yna.co.kr/view/AKR20261231112600002",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
+            "link": "https://www.yna.co.kr/view/AKR20261229128700008",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "롤러코스피에 증권사 실적도 '출렁'하며 올해도 순익 24% 급감 전망이고, 5대 금융회장은 \"금리 1∼2차례 더 오를듯…환율 1,300원대\"라고 전망했다.",
+        "lineEn": "Roller Coaster Kospi sees securities firms' performance also fluctuating, with expectations of a sharp 24% drop in net profit this year as well, and the five major financial chairmen forecasted that interest rates will rise one or two more times... exchange rate to 1,300 won.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+            "link": "https://www.yna.co.kr/view/AKR20261231077600008",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+            "link": "https://www.yna.co.kr/view/AKR20261231142000002",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]
