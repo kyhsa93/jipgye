@@ -14708,5 +14708,109 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "model": "qwen3:14b",
+    "summary": {
+      "ko": "- 부동산: 서울 아파트 청약에서 10건 중 6건이 59㎡ 규모에 몰렸다. 구로구 럭키 59.98㎡ 아파트가 6억9천만원에 거래되며 최근 3년 최고가를 기록했다. 강서구 등촌동 우성 66.9㎡ 아파트는 8억 6300만원에 거래되며 신고가를 나타냈다. 강동구 천호동삼성아파트 114.65㎡는 14억 8500만원에 거래되며 최근 3년 최고가를 기록했다. 구로구 신도림태영타운 59.88㎡ 아파트는 13억 6천만원에 거래되며 신고가를 기록했다.\n- 기타 경제 소식: 신간 경제 에세이 '경제가 이렇게 쉬웠어요?'가 출간되었으며, 박홍근은 민생 살피지 않으면 경제 성장도 계엄 청산도 의미가 없다고 밝혔다.\n- 증시·환율: 다음주 경제 관련 뉴스에서 수출 호황이 이어지고 있는 것으로 나타났다. 외환보유액이 4천500억달러를 넘을 것으로 예상되고 있다. 이는 수출 증가에 따른 유입 자금이 반영된 것으로 보인다. 관련 기사는 수출 호황이 외환보유액 증가에 기여했다고 분석하고 있다. 현재까지 발표된 수치는 외환보유액이 4천500억달러를 넘었다는 내용이다.\n- 금리·예금·투자상품: 금리와 예금, 투자상품 관련 경제 뉴스에서 롤러코스피에 증권사 실적도 영향을 받았다고 보도되었다. 올해 증권사의 순익이 24% 급감할 것으로 전망되고 있다. 이는 금리 변동과 투자 상품 시장의 불확실성 때문이었다. 예금 상품에 대한 수요가 증가하면서 증권사의 수익 구조에 변화가 생겼다. 투자상품 시장의 변동성은 증권사의 실적에 직접적인 영향을 미쳤다.",
+      "en": "- Real Estate: In Seoul apartment applications, 6 out of 10 were concentrated on 59㎡ units. In Guro-gu, the Lucky apartment with 59.98㎡ was traded at 690,000,000 won, setting a new record high price for the past three years. In Dongseong-dong, Gwangan-gu, the Uhsung apartment with 66.9㎡ was traded at 863,000,000 won, showing a new high price. In Cheonho-dong, Gangdong-gu, the Samsung apartment with 114.65㎡ was traded at 1,485,000,000 won, setting a new record high price for the past three years. In Sindorim Taeyoung Town, Guro-gu, the apartment with 59.88㎡ was traded at 1,360,000,000 won, setting a new high price.\n- Other Economic News: A new economic essay titled \"The Economy Was This Easy?\" has been published, and Park Hong-geun stated that if the people's livelihood is not taken care of, economic growth and the resolution of martial law have no meaning.\n- Stocks & FX: Next week's economic news shows that the export boom is continuing. It is expected that foreign exchange reserves will exceed 450,000,000,000 dollars. This appears to be due to inflows of funds from increased exports. Related articles analyze that the export boom has contributed to the increase in foreign exchange reserves. The figures released so far indicate that foreign exchange reserves have exceeded 450,000,000,000 dollars.\n- Rates, Deposits & Investment Products: In economic news related to interest rates, deposits, and investment products, it was reported that the performance of securities companies also affected the Roller Kospi. It is expected that the net profit of securities companies will sharply decrease by 24% this year. This is due to fluctuations in interest rates and uncertainty in the investment product market. As demand for deposit products increased, the revenue structure of securities companies changed. The volatility in the investment product market directly affected the performance of securities companies."
+    },
+    "highlights": [],
+    "categories": [
+      {
+        "key": "realestate",
+        "name": "부동산",
+        "nameEn": "Real Estate",
+        "lineKo": "서울 아파트 청약에서 10건 중 6건이 59㎡ 규모에 몰렸다. 구로구 럭키 59.98㎡ 아파트가 6억9천만원에 거래되며 최근 3년 최고가를 기록했다. 강서구 등촌동 우성 66.9㎡ 아파트는 8억 6300만원에 거래되며 신고가를 나타냈다. 강동구 천호동삼성아파트 114.65㎡는 14억 8500만원에 거래되며 최근 3년 최고가를 기록했다. 구로구 신도림태영타운 59.88㎡ 아파트는 13억 6천만원에 거래되며 신고가를 기록했다.",
+        "lineEn": "In Seoul apartment applications, 6 out of 10 were concentrated on 59㎡ units. In Guro-gu, the Lucky apartment with 59.98㎡ was traded at 690,000,000 won, setting a new record high price for the past three years. In Dongseong-dong, Gwangan-gu, the Uhsung apartment with 66.9㎡ was traded at 863,000,000 won, showing a new high price. In Cheonho-dong, Gangdong-gu, the Samsung apartment with 114.65㎡ was traded at 1,485,000,000 won, setting a new record high price for the past three years. In Sindorim Taeyoung Town, Guro-gu, the apartment with 59.88㎡ was traded at 1,360,000,000 won, setting a new high price.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "'국평' 바뀌나…서울 아파트 청약 10건 중 6건 59㎡에 몰렸다",
+            "link": "https://www.newsis.com/view/NISX20261231_0003931819",
+            "source": "뉴시스 경제"
+          },
+          {
+            "title": "구로구 럭키 59.98㎡ 6억9천만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12247951",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12247950",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "강동구 천호동삼성아파트 114.65㎡ 14억 8500만원 거래…최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12247954",
+            "source": "매일경제 부동산"
+          },
+          {
+            "title": "구로구 신도림태영타운 59.88㎡ 13억 6천만원… 최근 3년 신고가 [MAI부동산]",
+            "link": "https://www.mk.co.kr/news/realestate/12247952",
+            "source": "매일경제 부동산"
+          }
+        ]
+      },
+      {
+        "key": "other",
+        "name": "기타 경제 소식",
+        "nameEn": "Other Economic News",
+        "lineKo": "신간 경제 에세이 '경제가 이렇게 쉬웠어요?'가 출간되었으며, 박홍근은 민생 살피지 않으면 경제 성장도 계엄 청산도 의미가 없다고 밝혔다.",
+        "lineEn": "A new economic essay titled \"The Economy Was This Easy?\" has been published, and Park Hong-geun stated that if the people's livelihood is not taken care of, economic growth and the resolution of martial law have no meaning.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": true,
+        "items": [
+          {
+            "title": "[신간] 일상의 언어로 쓴 경제 에세이…'경제가 이렇게 쉬웠어요?'",
+            "link": "https://www.yna.co.kr/view/AKR20261231112200005",
+            "source": "연합뉴스 경제"
+          },
+          {
+            "title": "박홍근 \"민생 살피지 않으면 경제 성장도 계엄 청산도 의미 없어\"",
+            "link": "https://www.newsis.com/view/NISX20270101_0003932249",
+            "source": "뉴시스 경제"
+          }
+        ]
+      },
+      {
+        "key": "stocks",
+        "name": "증시·환율",
+        "nameEn": "Stocks & FX",
+        "lineKo": "다음주 경제 관련 뉴스에서 수출 호황이 이어지고 있는 것으로 나타났다. 외환보유액이 4천500억달러를 넘을 것으로 예상되고 있다. 이는 수출 증가에 따른 유입 자금이 반영된 것으로 보인다. 관련 기사는 수출 호황이 외환보유액 증가에 기여했다고 분석하고 있다. 현재까지 발표된 수치는 외환보유액이 4천500억달러를 넘었다는 내용이다.",
+        "lineEn": "Next week's economic news shows that the export boom is continuing. It is expected that foreign exchange reserves will exceed 450,000,000,000 dollars. This appears to be due to inflows of funds from increased exports. Related articles analyze that the export boom has contributed to the increase in foreign exchange reserves. The figures released so far indicate that foreign exchange reserves have exceeded 450,000,000,000 dollars.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "[다음주 경제] 수출 호황에 외환보유액 4천500억달러 넘었나",
+            "link": "https://www.yna.co.kr/view/AKR20270102010400002",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      },
+      {
+        "key": "rates",
+        "name": "금리·예금·투자상품",
+        "nameEn": "Rates, Deposits & Investment Products",
+        "lineKo": "금리와 예금, 투자상품 관련 경제 뉴스에서 롤러코스피에 증권사 실적도 영향을 받았다고 보도되었다. 올해 증권사의 순익이 24% 급감할 것으로 전망되고 있다. 이는 금리 변동과 투자 상품 시장의 불확실성 때문이었다. 예금 상품에 대한 수요가 증가하면서 증권사의 수익 구조에 변화가 생겼다. 투자상품 시장의 변동성은 증권사의 실적에 직접적인 영향을 미쳤다.",
+        "lineEn": "In economic news related to interest rates, deposits, and investment products, it was reported that the performance of securities companies also affected the Roller Kospi. It is expected that the net profit of securities companies will sharply decrease by 24% this year. This is due to fluctuations in interest rates and uncertainty in the investment product market. As demand for deposit products increased, the revenue structure of securities companies changed. The volatility in the investment product market directly affected the performance of securities companies.",
+        "isFallback": false,
+        "fallbackReason": null,
+        "degraded": false,
+        "items": [
+          {
+            "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+            "link": "https://www.yna.co.kr/view/AKR20261231077600008",
+            "source": "연합뉴스 경제"
+          }
+        ]
+      }
+    ]
   }
 ]

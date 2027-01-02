@@ -37683,7 +37683,20 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스]이종성 기자 = 서울 아파트 청약시장에서 '국민평형'으로 불리는 전용면적 84㎡의 입지가 흔들리고 있다. 올해 서울 아파트 1순위 청약 신청 10건 중 6건이 전용 59㎡에 몰린 반면 84㎡는 1건에…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-sale.html",
+            "label": "서울 전체 아파트 매매 (84㎡ 환산)",
+            "labelEn": "Seoul apartment sale (scaled to 84㎡)",
+            "value": "12억 926만원",
+            "valueEn": "₩1,209M",
+            "note": "전 면적 평균 · 12/28~1/2 들어온 신고 1,250건 · 한 단지·한 계약일 338건을 빼면 12억 9,540만원(912건)",
+            "noteEn": "All-size average · 1,250 filings arrived Dec 28–Jan 2 · excluding 338 from one complex on one contract date: ₩1,295M (912 filings)"
+          }
+        ],
+        "titleEn": "Kupyoong\" changes? 6 out of 10 Seoul apartment applications concentrated on 59㎡ units"
       },
       {
         "title": "구로구 럭키 59.98㎡ 6억9천만원 거래… 최근 3년 신고가 [MAI부동산]",
@@ -37692,7 +37705,30 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 구로구 구로동 럭키 전용 59.98㎡가 6억 9,000만 원에 거래되며 동일 단지·동일 전용면적 기준..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-guro.html",
+            "label": "구로구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "구로구 apartment sale (scaled to 84㎡)",
+            "value": "9억 9,734만원",
+            "valueEn": "₩997M",
+            "note": "전 면적 평균 · 12/7~1/2 들어온 신고 107건",
+            "noteEn": "All-size average · 107 filings arrived Dec 7–Jan 2"
+          },
+          {
+            "kind": "record-high",
+            "href": "./record-high.html#breakdown-section",
+            "label": "구로구 아파트 신고가 다음 거래",
+            "labelEn": "Guro-gu apartments: next sale after a record high",
+            "value": "그 값 이상 39.5%",
+            "valueEn": "39.5% matched or beat it",
+            "note": "신고가 874건 중 · 아무 거래 뒤는 60.6% · 관련 숫자 →",
+            "noteEn": "of 874 record highs · 60.6% after any sale · Related numbers →"
+          }
+        ],
+        "titleEn": "Guro-gu Lucky 59.98㎡ 690,000,000won transaction... 3-year high price [MAI Real Estate]"
       },
       {
         "title": "강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가 [MAI부동산]",
@@ -37701,7 +37737,30 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 강서구 등촌동 우성아파트 전용 66.9㎡가 8억 6,300만 원에 거래되며 최근 3년 내 신고가를 기..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-gangseo.html",
+            "label": "강서구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "강서구 apartment sale (scaled to 84㎡)",
+            "value": "11억 5,640만원",
+            "valueEn": "₩1,156M",
+            "note": "전 면적 평균 · 12/7~1/2 들어온 신고 196건",
+            "noteEn": "All-size average · 196 filings arrived Dec 7–Jan 2"
+          },
+          {
+            "kind": "record-high",
+            "href": "./record-high.html#breakdown-section",
+            "label": "강서구 아파트 신고가 다음 거래",
+            "labelEn": "Gangseo-gu apartments: next sale after a record high",
+            "value": "그 값 이상 42.2%",
+            "valueEn": "42.2% matched or beat it",
+            "note": "신고가 1,093건 중 · 아무 거래 뒤는 59.1% · 관련 숫자 →",
+            "noteEn": "of 1,093 record highs · 59.1% after any sale · Related numbers →"
+          }
+        ],
+        "titleEn": "Gangseo-gu Dongsun-dong Ussung 66.9㎡ traded for 863,000,000 won... new high price in 3 years [MAI Real Estate]"
       },
       {
         "title": "강동구 천호동삼성아파트 114.65㎡ 14억 8500만원 거래…최근 3년 신고가 [MAI부동산]",
@@ -37710,7 +37769,30 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 강동구 천호동삼성아파트 전용 114.65㎡가 14억 8500만원에 거래되며 동일 단지·동일 전용면적 ..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-gangdong.html",
+            "label": "강동구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "강동구 apartment sale (scaled to 84㎡)",
+            "value": "16억 6,714만원",
+            "valueEn": "₩1,667M",
+            "note": "전 면적 평균 · 12/7~1/2 들어온 신고 116건",
+            "noteEn": "All-size average · 116 filings arrived Dec 7–Jan 2"
+          },
+          {
+            "kind": "record-high",
+            "href": "./record-high.html#breakdown-section",
+            "label": "강동구 아파트 신고가 다음 거래",
+            "labelEn": "Gangdong-gu apartments: next sale after a record high",
+            "value": "그 값 이상 46.5%",
+            "valueEn": "46.5% matched or beat it",
+            "note": "신고가 884건 중 · 아무 거래 뒤는 62.2% · 관련 숫자 →",
+            "noteEn": "of 884 record highs · 62.2% after any sale · Related numbers →"
+          }
+        ],
+        "titleEn": "Gangdong-gu Cheonho-dong Samsung Apartment 114.65㎡ traded for 1,485,000,000 won... new high in 3 years [MAI Real Estate]"
       },
       {
         "title": "구로구 신도림태영타운 59.88㎡ 13억 6천만원… 최근 3년 신고가 [MAI부동산]",
@@ -37719,7 +37801,30 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "MAI 부동산 2027년 1월 1일 국토교통부 실거래가 시스템에 신규 등록된 서울 구로구 구로동 신도림태영타운 전용 59.88㎡ 거래가 13억 6천만원에 체결되며 동일 면적 기준 ..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-guro.html",
+            "label": "구로구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "구로구 apartment sale (scaled to 84㎡)",
+            "value": "9억 9,734만원",
+            "valueEn": "₩997M",
+            "note": "전 면적 평균 · 12/7~1/2 들어온 신고 107건",
+            "noteEn": "All-size average · 107 filings arrived Dec 7–Jan 2"
+          },
+          {
+            "kind": "record-high",
+            "href": "./record-high.html#breakdown-section",
+            "label": "구로구 아파트 신고가 다음 거래",
+            "labelEn": "Guro-gu apartments: next sale after a record high",
+            "value": "그 값 이상 39.5%",
+            "valueEn": "39.5% matched or beat it",
+            "note": "신고가 874건 중 · 아무 거래 뒤는 60.6% · 관련 숫자 →",
+            "noteEn": "of 874 record highs · 60.6% after any sale · Related numbers →"
+          }
+        ],
+        "titleEn": "Guro-gu Sindorim Taeyoung Town 59.88㎡ 1,360,000,000 won... Highest price in 3 years [MAI Real Estate]"
       },
       {
         "title": "영등포구 문래힐스테이트 137.82㎡ 21억 5500만원 거래… 최근 3년 신고가 [MAI부동산]",
@@ -37728,7 +37833,30 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 영등포구 문래동3가 문래힐스테이트 전용 137.82㎡가 21억 5500만원에 거래되며 최근 3년 신고..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-yeongdeungpo.html",
+            "label": "영등포구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "영등포구 apartment sale (scaled to 84㎡)",
+            "value": "14억 7,327만원",
+            "valueEn": "₩1,473M",
+            "note": "전 면적 평균 · 12/7~1/2 들어온 신고 112건",
+            "noteEn": "All-size average · 112 filings arrived Dec 7–Jan 2"
+          },
+          {
+            "kind": "record-high",
+            "href": "./record-high.html#breakdown-section",
+            "label": "영등포구 아파트 신고가 다음 거래",
+            "labelEn": "Yeongdeungpo-gu apartments: next sale after a record high",
+            "value": "그 값 이상 52.9%",
+            "valueEn": "52.9% matched or beat it",
+            "note": "신고가 985건 중 · 아무 거래 뒤는 63.4% · 관련 숫자 →",
+            "noteEn": "of 985 record highs · 63.4% after any sale · Related numbers →"
+          }
+        ],
+        "titleEn": "Yongdingpo District Moonrae Hills State 137.82㎡ 2,155,000,000won transaction... 3-year high price [MAI Real Estate]"
       },
       {
         "title": "노원구 월계주공2단지 59.97㎡, 7억 2500만원 `최근 3년 신고가` [MAI부동산]",
@@ -37737,7 +37865,30 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "MAI 부동산 서울 노원구 월계동 주공2단지에서 전용 59.97㎡ 아파트가 7억 2,500만 원에 거래되며 최근 3년 내 신고가를 기록했다. 항목 내용 항목 내용 준공 1992년 ..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-nowon.html",
+            "label": "노원구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "노원구 apartment sale (scaled to 84㎡)",
+            "value": "9억 9,785만원",
+            "valueEn": "₩998M",
+            "note": "전 면적 평균 · 12/7~1/2 들어온 신고 653건 · 한 단지·한 계약일 338건을 빼면 10억 267만원(315건)",
+            "noteEn": "All-size average · 653 filings arrived Dec 7–Jan 2 · excluding 338 from one complex on one contract date: ₩1,003M (315 filings)"
+          },
+          {
+            "kind": "record-high",
+            "href": "./record-high.html#breakdown-section",
+            "label": "노원구 아파트 신고가 다음 거래",
+            "labelEn": "Nowon-gu apartments: next sale after a record high",
+            "value": "그 값 이상 36.6%",
+            "valueEn": "36.6% matched or beat it",
+            "note": "신고가 1,660건 중 · 아무 거래 뒤는 58.6% · 관련 숫자 →",
+            "noteEn": "of 1,660 record highs · 58.6% after any sale · Related numbers →"
+          }
+        ],
+        "titleEn": "Nowon-gu Wallyejeongong 2-danji 59.97㎡, 725,000,000 won \"Recent 3-Year High Price\" [MAI Real Estate]"
       },
       {
         "title": "광진구 광장동 현대3 59.67㎡ 17억 9천만원… 최근 3년 신고가 [MAI부동산]",
@@ -37746,7 +37897,30 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "MAI 부동산 2027년 1월 1일 국토교통부 실거래가 시스템에 신규 등록된 서울 광진구 광장동 현대3단지아파트 전용 59.67㎡가 17억 9천만원에 거래되며 최근 3년 내 신고가..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-gwangjin.html",
+            "label": "광진구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "광진구 apartment sale (scaled to 84㎡)",
+            "value": "14억 4,963만원",
+            "valueEn": "₩1,450M",
+            "note": "전 면적 평균 · 12/7~1/2 들어온 신고 57건 · 한 단지·한 계약일 28건을 빼면 16억 184만원(29건)",
+            "noteEn": "All-size average · 57 filings arrived Dec 7–Jan 2 · excluding 28 from one complex on one contract date: ₩1,602M (29 filings)"
+          },
+          {
+            "kind": "record-high",
+            "href": "./record-high.html#breakdown-section",
+            "label": "광진구 아파트 신고가 다음 거래",
+            "labelEn": "Gwangjin-gu apartments: next sale after a record high",
+            "value": "그 값 이상 55.5%",
+            "valueEn": "55.5% matched or beat it",
+            "note": "신고가 265건 중 · 아무 거래 뒤는 65.4% · 관련 숫자 →",
+            "noteEn": "of 265 record highs · 65.4% after any sale · Related numbers →"
+          }
+        ],
+        "titleEn": "Gwangjin-gu, Gwangjang-dong Hyundai 3 59.67㎡ 1,790,000,000 won… Recent 3-year new high [MAI Real Estate]"
       },
       {
         "title": "동대문구 휘경베스트빌현대 59.92㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
@@ -37755,7 +37929,30 @@
         "source": "매일경제 부동산",
         "category": "realestate",
         "preview": "MAI 부동산 서울 동대문구 휘경동 휘경베스트빌현대에서 전용 59.92㎡가 8억 2천만원에 거래되며 최근 3년 내 신고가를 기록했다. 항목 내용 항목 내용 준공 2000년 5월 세..",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-dongdaemun.html",
+            "label": "동대문구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "동대문구 apartment sale (scaled to 84㎡)",
+            "value": "12억 3,187만원",
+            "valueEn": "₩1,232M",
+            "note": "전 면적 평균 · 12/7~1/2 들어온 신고 227건 · 한 단지·한 계약일 73건을 빼면 12억 4,534만원(154건)",
+            "noteEn": "All-size average · 227 filings arrived Dec 7–Jan 2 · excluding 73 from one complex on one contract date: ₩1,245M (154 filings)"
+          },
+          {
+            "kind": "record-high",
+            "href": "./record-high.html#breakdown-section",
+            "label": "동대문구 아파트 신고가 다음 거래",
+            "labelEn": "Dongdaemun-gu apartments: next sale after a record high",
+            "value": "그 값 이상 45.9%",
+            "valueEn": "45.9% matched or beat it",
+            "note": "신고가 937건 중 · 아무 거래 뒤는 61.4% · 관련 숫자 →",
+            "noteEn": "of 937 record highs · 61.4% after any sale · Related numbers →"
+          }
+        ],
+        "titleEn": "Dongdaemun-gu Hwiyang Bestville Hyundai 59.92㎡ 820,000,000won... Recent 3-Year High Price [MAI Real Estate]"
       },
       {
         "title": "한 달에 4000만원…지난해 서울 월세 최고가는 '나인원한남'",
@@ -37764,7 +37961,20 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스]강주연 인턴 기자 = 지난해 서울 아파트 월세 최고가는 용산구 한남동 '나인원한남'에서 나왔다. 월세 1000만원 이상 계약이 전년 대비 17% 증가한 가운데 서울·경기·인천의 아파트 평균 월세도 모두…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-yongsan.html",
+            "label": "용산구 아파트 월세",
+            "labelEn": "용산구 apartment rent",
+            "value": "보증금 23,184만원 / 월 157만원",
+            "valueEn": "₩231.8M + ₩1.57M/mo",
+            "note": "12/7~1/2 들어온 신고 277건",
+            "noteEn": "277 filings arrived Dec 7–Jan 2"
+          }
+        ],
+        "titleEn": "40,000,000 won a month... last year's highest rent in Seoul was 'Nine One Hanam"
       },
       {
         "title": "[신간] 일상의 언어로 쓴 경제 에세이…'경제가 이렇게 쉬웠어요?'",
@@ -37773,7 +37983,8 @@
         "source": "연합뉴스 경제",
         "category": "other",
         "preview": "(서울=연합뉴스) 박상현 기자 = ▲ 경제가 이렇게 쉬웠어요? = 이윤희 지음.",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "[New Release] An economics essay written in everyday language... 'Economics Was This Easy?"
       },
       {
         "title": "[다음주 경제] 수출 호황에 외환보유액 4천500억달러 넘었나",
@@ -37782,7 +37993,8 @@
         "source": "연합뉴스 경제",
         "category": "stocks",
         "preview": "(세종=연합뉴스) 이대희 배영경 채새롬 기자 = 다음 주(1월 4∼10일)에는 한국의 외환보유액이 공개된다. 최근 해외 교역 성적표도 나온다.",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "[Next Week's Economy] Foreign Exchange Reserves May Exceed 4,500,000,000,000 Dollars Due to Export Boom"
       },
       {
         "title": "[부동산캘린더] 새해 첫주 디에이치 반포124 등 전국 2천83가구 청약",
@@ -37791,7 +38003,20 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(세종=연합뉴스) 오진송 기자 = 새해 첫 주 서울 서초구 반포동 '디에이치 반포124'를 포함해 전국에서 2천여가구가 공급된다.",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-seocho.html",
+            "label": "서초구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "서초구 apartment sale (scaled to 84㎡)",
+            "value": "15억 2,891만원",
+            "valueEn": "₩1,529M",
+            "note": "전 면적 평균 · 12/7~1/2 들어온 신고 267건 · 한 단지·한 계약일 175건을 빼면 19억 4,030만원(92건)",
+            "noteEn": "All-size average · 267 filings arrived Dec 7–Jan 2 · excluding 175 from one complex on one contract date: ₩1,940M (92 filings)"
+          }
+        ],
+        "titleEn": "Real Estate Calendar: First Week of New Year Sees Applications for 2,830 Units Nationwide, Including Daeheung Banpo 124"
       },
       {
         "title": "반포부터 노원 백사마을까지… 올해 서울 아파트 청약 어디 노릴까",
@@ -37800,7 +38025,20 @@
         "source": "조선비즈 부동산",
         "category": "realestate",
         "preview": "올해 서울에선 아파트 1만7000여 가구가 일반분양될 예정이다. 이달 서초구 반포동 ‘디에이치 반포124’가 1801가구에 대한 청약을 받는다. 하반기엔 노원구 중계본동 백사마을을 재개발하는 ‘네이처시티자이’가 13…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-nowon.html",
+            "label": "노원구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "노원구 apartment sale (scaled to 84㎡)",
+            "value": "9억 9,785만원",
+            "valueEn": "₩998M",
+            "note": "전 면적 평균 · 12/7~1/2 들어온 신고 653건 · 한 단지·한 계약일 338건을 빼면 10억 267만원(315건)",
+            "noteEn": "All-size average · 653 filings arrived Dec 7–Jan 2 · excluding 338 from one complex on one contract date: ₩1,003M (315 filings)"
+          }
+        ],
+        "titleEn": "From Banpo to Nowon Baeksamaeul... Where to Apply for Seoul Apartment Housing This Year?"
       },
       {
         "title": "새 아파트 줄고 이주 수요 늘고…전월세 시장 '살얼음판'[집값 3대 변수➁]",
@@ -37809,7 +38047,20 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스]이연희 기자 = 올해 서울 아파트 입주 물량이 전년 대비 31.5% 급감하는 것으로 나타났다. 계약갱신청구권을 소진한 전세 매물이 약 3만3000가구 쏟아져 나오는 데다 재건축·재개발 등 정비사업 본격…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-jeonse.html",
+            "label": "서울 전체 아파트 전세 (84㎡ 환산)",
+            "labelEn": "Seoul apartment jeonse (scaled to 84㎡)",
+            "value": "8억 2,760만원",
+            "valueEn": "₩828M",
+            "note": "전 면적 평균 · 12/28~1/2 들어온 신고 972건",
+            "noteEn": "All-size average · 972 filings arrived Dec 28–Jan 2"
+          }
+        ],
+        "titleEn": "New apartments declining, relocation demand rising... rental market turns to 'thin ice'[3 major factors affecting home prices②]"
       },
       {
         "title": "\"압구정 65억→37억 호가에도 안 팔려…상반기 서울 집값 추가 하락 확률 80%\"",
@@ -37818,7 +38069,20 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스] 김종민 기자 = 서울 강남권과 한강변 아파트에서 시작된 집값 하락세가 올봄과 여름까지 이어질 가능성이 크다는 진단이 나왔다. 증시 급락에 따른 자금 유출과 한·미 기준금리 인상 압박이 겹치며 본격적인…",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./district-gangnam.html",
+            "label": "강남구 아파트 매매 (84㎡ 환산)",
+            "labelEn": "강남구 apartment sale (scaled to 84㎡)",
+            "value": "29억 7,931만원",
+            "valueEn": "₩2,979M",
+            "note": "전 면적 평균 · 12/7~1/2 들어온 신고 137건",
+            "noteEn": "All-size average · 137 filings arrived Dec 7–Jan 2"
+          }
+        ],
+        "titleEn": "Apgujeong 6,500,000,000→3,700,000,000 won asking price still doesn't sell... Probability of additional decline in Seoul housing prices in first half 80%"
       },
       {
         "title": "\"압구정현대 100채 살 돈 벌었지만\"…심형래의 강남 부동산 잔혹사",
@@ -37827,7 +38091,8 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스]박지혁 기자 = 개그맨 겸 영화감독 심형래가 인공지능(AI) 기술을 접목해 대표작 '디워'(2007)의 확장판을 선보일 것으로 알려진 가운데 과거 천문학적인 수입을 올렸던 전성기와 강남 초고가 부동산…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Apgujeong Hyundai 100 Houses Worth of Money Earned But... Shim Hyung-rae's Gangnam Real Estate Tragedy"
       },
       {
         "title": "박홍근 \"민생 살피지 않으면 경제 성장도 계엄 청산도 의미 없어\"",
@@ -37836,7 +38101,8 @@
         "source": "뉴시스 경제",
         "category": "other",
         "preview": "[세종=뉴시스]박광온 기자 = 박홍근 기획예산처 장관은 1일 \"민생을 살피지 않는다면 경제 성장도, 계엄 청산도 국민께 아무 의미가 없다\"며 \"민생에 온전히 집중해야 한다\"고 강조했다. 박홍근 장관은 이날 자신의 소…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Park Hong-geun: \"If you don't look after people's livelihood, economic growth and ending martial law mean nothing"
       },
       {
         "title": "문턱은 낮추고 안내는 쉽게…아파트에 부는 배리어프리 바람[출동!인턴]",
@@ -37845,7 +38111,8 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스] 강세훈 기자, 동희준 인턴기자 = 아파트 단지 안에서 만난 작은 턱 하나. 누군가에게는 아무렇지 않게 넘을 수 있는 높이지만, 휠체어를 탄 사람에게는 누군가의 도움 없이는 넘기 어려운 장벽이 될 수…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Lowering the threshold and making guidance easy... Barrier-free wind blowing through apartments [On Duty! Intern]"
       },
       {
         "title": "[신년사] 홍지선 국토장관 \"주택공급 전격전…공공·민간 역량 총동원\"",
@@ -37854,7 +38121,8 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(서울=연합뉴스) 임기창 기자 = 홍지선 국토교통부 장관은 새해 공공과 민간의 공급역량을 총동원해 주택 공급에 속도를 내며 주거 안정에 힘쓰겠다...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "New Year Address: Hong Jisun, Minister of Land, \"Urgent Housing Supply Battle... Mobilizing Public and Private Sector Capabilities"
       },
       {
         "title": "\"부자들도 집 처분 애먹어\"…'갈아타기' 고리 끊긴 부동산 시장",
@@ -37863,7 +38131,8 @@
         "source": "뉴시스 경제",
         "category": "realestate",
         "preview": "[서울=뉴시스]진민아 인턴 기자 = 높은 집값과 대출 부담으로 부동산 시장의 매수세가 위축되면서 자산가들조차 보유 주택을 처분하는 데 어려움을 겪고 있다는 분석이 나왔다. 집값 상승에 대한 기대보다 자신의 자금 여력…",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Wealthy People Also Struggling to Sell Homes\"… Real Estate Market Sees End of 'Galatagi' Cycle"
       },
       {
         "title": "진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립",
@@ -37872,7 +38141,8 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(진주=연합뉴스) 박정헌 기자 = 경남 진주시는 국토교통부 주관 '2026년 하반기 특화주택 공모사업'에서 '청년특화주택' 부문에 최종 선정됐다...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Jinju City selects youth-specialized housing project... 124 youth public rental housing units to be built"
       },
       {
         "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
@@ -37881,7 +38151,8 @@
         "source": "연합뉴스 경제",
         "category": "rates",
         "preview": "(서울=연합뉴스) 곽윤아 기자 = 지난해 상반기 8조원에 육박했던 국내 5대 증권사의 합산 지배주주 순이익이 하반기에는 2조원 안팎에 그칠 것으...",
-        "dupes": []
+        "dupes": [],
+        "titleEn": "Roller Coaster Kospi: Brokerage Firms' Performance Also Swings… Profit Expected to Drop 24% This Year"
       },
       {
         "title": "[5대 금융회장 전망] ③ 가계대출 숨통…서울 아파트값 전망 엇갈려",
@@ -37890,7 +38161,20 @@
         "source": "연합뉴스 경제",
         "category": "realestate",
         "preview": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장들의 올해 서울 아파트값 전망이 소폭 하락에서 보합, 상승까지 엇갈렸다....",
-        "dupes": []
+        "dupes": [],
+        "context": [
+          {
+            "kind": "realestate",
+            "href": "./apartment-sale.html",
+            "label": "서울 전체 아파트 매매 (84㎡ 환산)",
+            "labelEn": "Seoul apartment sale (scaled to 84㎡)",
+            "value": "12억 926만원",
+            "valueEn": "₩1,209M",
+            "note": "전 면적 평균 · 12/28~1/2 들어온 신고 1,250건 · 한 단지·한 계약일 338건을 빼면 12억 9,540만원(912건)",
+            "noteEn": "All-size average · 1,250 filings arrived Dec 28–Jan 2 · excluding 338 from one complex on one contract date: ₩1,295M (912 filings)"
+          }
+        ],
+        "titleEn": "[Five Financial CEOs' Outlook] ③ Household Loans Ease, Outlook for Seoul Apartment Prices Diverges"
       }
     ]
   }
